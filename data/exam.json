@@ -2808,5 +2808,502 @@
     ],
     "written": "2026-11-28",
     "checked": "2026-11-28"
+  },
+  {
+    "id": "logic-condizioni-necessarie-sufficienti",
+    "no": 3,
+    "subject": "논리",
+    "stage": "기초",
+    "title": "필요 조건과 충분 조건 — condizione necessaria, sufficiente, se e solo se",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "logic-insiemi-venn",
+      "logic-proposizioni-negazione"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "폴리테크니코 학교 페이지에 따르면 TOLD의 **논리**(Logica) 영역에서는 주어진 조건이 **필요한지**(necessaria) **충분한지**(sufficiente) 알아보는 능력도 봐요. 오늘은 이 두 말을 정확히 구별하는 법을 공부해요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Nel test di Logica bisogna capire se una condizione è necessaria o sufficiente.",
+            "ko": "논리 시험에서는 어떤 조건이 필요 조건인지 충분 조건인지 알아내야 해요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "text": "폴리테크니코 코모 캠퍼스의 논리 수업 자료도 목표 가운데 하나로 '필요 조건과 충분 조건을 구별하는 것'(distinguere tra condizione necessaria e condizione sufficiente)을 적어 두었어요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Se … allora — 만약 …라면 (implicazione)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "'만약 p라면 q이다'(se p, allora q)처럼 두 명제를 잇는 것을 **함의**(implicazione)라고 하고 p → q라고 써요. 이탈리아어 위키백과에 따르면 앞의 명제를 **전건**(antecedente), 뒤의 명제를 **후건**(conseguente)이라고 해요.",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "p → q는 **p가 참인데 q가 거짓인 경우에만 거짓**이고, 나머지 세 경우에는 모두 참이에요. p가 거짓이면 q가 무엇이든 p → q는 참이에요.",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "p → q è falsa solo se p è vera e q è falsa.",
+            "ko": "p → q는 p가 참이고 q가 거짓일 때만 거짓이에요.",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 예로 '비가 오면 하늘에 구름이 있다'는, 비가 오는데 구름이 없는 경우에만 거짓이 돼요.",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Se piove, allora ci sono nuvole in cielo.",
+            "ko": "비가 오면 하늘에 구름이 있어요.",
+            "cites": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La condizione sufficiente — 충분 조건",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A가 B의 **충분 조건**(condizione sufficiente)이라는 말은 **A가 참이면 B도 반드시 참**이라는 뜻이에요. 곧 A → B예요. A 하나만 있어도 B가 되기에 '충분하다'는 뜻이에요.",
+            "cites": [
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "A è condizione sufficiente per B se, quando A è vera, anche B è vera.",
+            "ko": "A가 참일 때 B도 참이면, A는 B의 충분 조건이에요.",
+            "cites": [
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "하지만 충분 조건이 아니어도 B는 참이 될 수 있어요. 트레카니 수학 백과의 예로, 더하는 수가 모두 0이면 합은 0이지만, 합이 0이 되는 다른 경우(예: 크기가 같고 부호가 반대인 수의 짝)도 있어요. 이탈리아어 위키백과의 예로, 6으로 나누어떨어지면 짝수이지만 6으로 나누어떨어지지 않는 짝수도 있어요.",
+            "cites": [
+              3,
+              4
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La divisibilità per 6 è sufficiente perché un numero sia pari, ma non è necessaria.",
+            "ko": "6으로 나누어떨어지는 것은 어떤 수가 짝수이기에 충분하지만, 꼭 필요하지는 않아요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La condizione necessaria — 필요 조건",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A가 B의 **필요 조건**(condizione necessaria)이라는 말은 **A가 없으면 B는 일어날 수 없다**는 뜻이에요. 다르게 말하면 B가 참이면 A도 반드시 참이에요. 곧 B → A예요.",
+            "cites": [
+              2,
+              3,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se A non è vera, B non può essere vera.",
+            "ko": "A가 참이 아니면 B도 참일 수 없어요. (A는 B의 필요 조건)",
+            "cites": [
+              2,
+              3,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "폴리테크니코 코모 캠퍼스 자료의 예로, **산소**(ossigeno)는 **연소**(combustione)의 필요 조건이에요. 산소가 없으면 불이 탈 수 없으니까요. 하지만 산소가 있어도 불이 타지 않을 수 있으니 충분 조건은 아니에요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "it",
+            "it": "L'ossigeno è condizione necessaria, ma non sufficiente, per la combustione.",
+            "ko": "산소는 연소의 필요 조건이지만 충분 조건은 아니에요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 필요 조건인지 알아보려면 'A가 참이 아니면 B도 참이 아닌가?'를 물으면 돼요. 이것은 **대우**(contrapposizione)로 'B가 참일 때마다 A도 참이다'와 같아요. 스탠퍼드 철학 백과도 대우는 원래 식과 논리적으로 같다고 설명해요.",
+            "cites": [
+              3,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Due facce della stessa implicazione — 같은 함의의 두 얼굴",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "p → q 하나에 두 가지 읽는 법이 있어요. **p는 q의 충분 조건**이고, 동시에 **q는 p의 필요 조건**이에요. 같은 관계를 앞에서 보느냐 뒤에서 보느냐의 차이예요.",
+            "cites": [
+              2,
+              4,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se p → q, p è condizione sufficiente per q e q è condizione necessaria per p.",
+            "ko": "p → q이면 p는 q의 충분 조건이고, q는 p의 필요 조건이에요.",
+            "cites": [
+              2,
+              4,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 예로 **정사각형**(quadrato)은 모두 **직사각형**(rettangolo)이에요. 그래서 정사각형인 것은 직사각형이기에 충분하고, 직사각형인 것은 정사각형이기에 필요해요. 하지만 정사각형이 아닌 직사각형도 있으니 직사각형인 것만으로는 정사각형이기에 충분하지 않아요. 지난 시간의 벤 다이어그램으로 보면, 정사각형의 집합이 직사각형의 집합 안에 들어 있는 모양이에요.",
+            "cites": [
+              3,
+              7
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Essere un quadrato è sufficiente per essere un rettangolo, ma non è necessario.",
+            "ko": "정사각형인 것은 직사각형이기에 충분하지만, 꼭 필요하지는 않아요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "폴리테크니코 코모 캠퍼스 자료의 예로 p를 'n은 짝수다', q를 'n의 끝자리는 2다'라고 하면, q는 p의 충분 조건이고 p는 q의 필요 조건이에요. 하지만 p는 q의 충분 조건이 아니에요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**'Q solo se P'**(P일 때만 Q)라는 말도 조심해요. 이탈리아어 위키백과에 따르면 이것은 'Q이면 P'라는 뜻이고, P가 Q의 **필요 조건**이라는 말이에요. 스탠퍼드 철학 백과도 'only if'(solo se)는 필요 조건을 나타낸다고 설명해요.",
+            "cites": [
+              3,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "스탠퍼드 철학 백과에 따르면, 일상 언어(영어의 if)에서는 이 '표준 이론'이 늘 맞지는 않는다고 반대하는 학자들도 있어요. 시험 문제에서는 위의 논리적인 뜻으로 풀면 돼요.",
+            "cites": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Se e solo se — 필요충분조건",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A가 B의 필요 조건이면서 충분 조건이면 **필요충분조건**(condizione necessaria e sufficiente)이라고 해요. A → B이고 B → A라는 뜻이고, '**A이면 그리고 그때만 B**'(se e solo se), 기호로 A ⇔ B라고 써요.",
+            "cites": [
+              3,
+              4,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "A è condizione necessaria e sufficiente per B quando A ⇒ B e B ⇒ A.",
+            "ko": "A ⇒ B이고 B ⇒ A일 때, A는 B의 필요충분조건이에요.",
+            "cites": [
+              4,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 수학 백과의 예로, 삼각형에서 '**직각 삼각형이다**'는 '**피타고라스 정리가 성립한다**'의 필요충분조건이에요. 직각 삼각형이면 피타고라스 정리가 성립하고, 거꾸로 피타고라스 정리가 성립하면 그 삼각형은 직각 삼각형이에요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "필요충분조건인 두 명제는 서로 **동치**(equivalenti)라고 해요. 언제나 같은 진리값을 가진다는 뜻이에요.",
+            "cites": [
+              2,
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 'se e solo se'를 줄여서 **sse**라고 쓰기도 해요(영어로는 iff).",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "condizione",
+                "ko": "조건"
+              },
+              {
+                "it": "condizione necessaria",
+                "ko": "필요 조건"
+              },
+              {
+                "it": "condizione sufficiente",
+                "ko": "충분 조건"
+              },
+              {
+                "it": "condizione necessaria e sufficiente",
+                "ko": "필요충분조건"
+              },
+              {
+                "it": "implicazione (→)",
+                "ko": "함의, '~이면 ~이다'"
+              },
+              {
+                "it": "se … allora …",
+                "ko": "만약 …라면 …이다"
+              },
+              {
+                "it": "antecedente",
+                "ko": "전건 (함의의 앞부분)"
+              },
+              {
+                "it": "conseguente",
+                "ko": "후건 (함의의 뒷부분)"
+              },
+              {
+                "it": "solo se",
+                "ko": "…일 때만"
+              },
+              {
+                "it": "se e solo se (sse, ⇔)",
+                "ko": "…이면 그리고 그때만"
+              },
+              {
+                "it": "equivalente",
+                "ko": "동치인, 같은 진리값을 가지는"
+              }
+            ],
+            "cites": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학교 페이지에 따르면 TOLD는 객관식(risposta multipla) 문제로 되어 있어요. 여기서는 문제와 보기를 이탈리아어로 냈고, 정답은 하나예요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Supponiamo vera la frase «Se piove, allora ci sono nuvole in cielo». Quale affermazione è corretta?",
+            "choices": [
+              "La pioggia è condizione necessaria perché ci siano nuvole",
+              "Le nuvole sono condizione sufficiente perché piova",
+              "Le nuvole sono condizione necessaria perché piova",
+              "La pioggia è condizione necessaria e sufficiente perché ci siano nuvole",
+              "L'assenza di nuvole è condizione sufficiente perché piova"
+            ],
+            "answer": 3,
+            "explain": "'비가 온다 → 구름이 있다'에서 앞(비)은 **충분 조건**(sufficiente), 뒤(구름)는 **필요 조건**(necessaria)이에요. 그래서 정답은 C예요. 이탈리아어 위키백과도 '비가 오기 위한 필요 조건은 하늘에 구름이 있는 것'이라고 적었어요. A와 B는 '구름 → 비'라는 거꾸로 된 함의라 이 문장에서 나오지 않아요. D는 양쪽 방향이 모두 필요해서 틀리고, E는 '구름이 없다 → 비가 온다'인데, 원래 문장의 대우는 '구름이 없으면 비가 오지 않는다'라서 서로 어긋나요.",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "La presenza dell'ossigeno è condizione necessaria perché avvenga la combustione. Che cosa segue da questa frase?",
+            "choices": [
+              "Se c'è ossigeno, avviene sempre la combustione",
+              "Se non c'è ossigeno, la combustione non avviene",
+              "Se non avviene la combustione, non c'è ossigeno",
+              "L'ossigeno è condizione sufficiente per la combustione",
+              "Se avviene la combustione, non c'è ossigeno"
+            ],
+            "answer": 2,
+            "explain": "**필요 조건**(condizione necessaria)은 '그것이 없으면 일이 일어날 수 없는 것'이에요. 그래서 '산소가 없으면 연소가 일어나지 않는다'(B)가 정답이에요. 폴리테크니코 코모 캠퍼스 자료에 따르면 산소가 있어도 연소가 일어나지 않을 수 있으니 A와 D는 틀려요. C는 '연소가 없다 → 산소가 없다'인데, 산소가 있어도 불이 안 탈 수 있으니 나오지 않아요. E는 반대로 '연소가 있으면 산소가 있다'가 맞아요.",
+            "cites": [
+              2,
+              6
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Siano p: «n è un numero pari» e q: «l'ultima cifra di n è 2». Quale affermazione è vera?",
+            "choices": [
+              "p è condizione sufficiente per q",
+              "q è condizione necessaria per p",
+              "q è condizione sufficiente per p",
+              "p e q sono equivalenti",
+              "p non è condizione necessaria per q"
+            ],
+            "answer": 3,
+            "explain": "하나씩 따져요. 끝자리가 2인 수는 언제나 짝수라서 q → p가 참이에요. 그러니 q는 p의 **충분 조건**(sufficiente)이고 C가 정답이에요. A: 4는 짝수인데 끝자리가 2가 아니라서 p → q는 거짓이에요. B는 'p → q'와 같은 말이라 역시 거짓이에요. D: 한쪽 방향(p → q)이 거짓이니 동치가 아니에요. E: q → p가 참이니 p는 q의 필요 조건이 맞아서, E는 거짓이에요. 이 예는 폴리테크니코 코모 캠퍼스 자료에 있어요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Siano A: «il triangolo è rettangolo» e B: «nel triangolo vale il teorema di Pitagora». Quale affermazione è corretta?",
+            "choices": [
+              "A è condizione sufficiente ma non necessaria per B",
+              "A è condizione necessaria ma non sufficiente per B",
+              "A è condizione necessaria e sufficiente per B",
+              "A non è né necessaria né sufficiente per B",
+              "Da B non discende A"
+            ],
+            "answer": 3,
+            "explain": "트레카니 수학 백과에 따르면 직각 삼각형이면 피타고라스 정리가 성립하고(A → B), 거꾸로 피타고라스 정리가 성립하면 직각 삼각형이에요(B → A). 두 방향이 모두 참이니 A는 B의 **필요충분조건**(condizione necessaria e sufficiente)이고 정답은 C예요. 보기 A·B·D는 참인 방향(A → B 또는 B → A)을 하나 이상 '성립하지 않는다'고 말해서 틀리고, 보기 E는 B → A가 참이라서 틀려요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Che cosa significa la frase «Q solo se P»?",
+            "choices": [
+              "Se P, allora Q",
+              "Se Q, allora P",
+              "P se e solo se Q",
+              "Se non Q, allora non P",
+              "Se P, allora non Q"
+            ],
+            "answer": 2,
+            "explain": "이탈리아어 위키백과에 따르면 'Q **solo se** P'는 'Q이면 P'라는 뜻이고, P가 Q의 필요 조건이라는 말이에요. 그래서 정답은 B예요. A는 방향이 거꾸로예요. D('Q가 아니면 P가 아니다')는 A의 대우라서 A와 같은 뜻이고 역시 틀려요. C는 양쪽 방향을 모두 말해서 너무 강하고, E는 전혀 다른 내용이에요.",
+            "cites": [
+              3,
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/in-cosa-consiste-il-told-e-come-prepararsi",
+        "title": "Politecnico di Milano — TOLD Design: struttura, contenuti e preparazione (2026/27)"
+      },
+      {
+        "n": 2,
+        "url": "https://www.polo-como.polimi.it/uploads/media/Logica_01.pdf",
+        "title": "Politecnico di Milano, Polo di Como — Sesto modulo: Logica (PDF)"
+      },
+      {
+        "n": 3,
+        "url": "https://it.wikipedia.org/wiki/Condizione_necessaria_e_sufficiente",
+        "title": "Wikipedia (italiano) — Condizione necessaria e sufficiente"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/enciclopedia/condizione-necessaria-e-sufficiente_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — condizione necessaria e sufficiente"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/vocabolario/sufficiente/",
+        "title": "Treccani Vocabolario — sufficiente"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/vocabolario/necessario/",
+        "title": "Treccani Vocabolario — necessario"
+      },
+      {
+        "n": 7,
+        "url": "https://it.wikipedia.org/wiki/Implicazione_logica",
+        "title": "Wikipedia (italiano) — Implicazione logica"
+      },
+      {
+        "n": 8,
+        "url": "https://it.wikipedia.org/wiki/Se_e_solo_se",
+        "title": "Wikipedia (italiano) — Se e solo se"
+      },
+      {
+        "n": 9,
+        "url": "https://plato.stanford.edu/entries/necessary-sufficient/",
+        "title": "Stanford Encyclopedia of Philosophy — Necessary and Sufficient Conditions"
+      }
+    ],
+    "written": "2026-11-29",
+    "checked": "2026-11-29"
   }
 ]
