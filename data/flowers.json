@@ -3229,5 +3229,157 @@
       "https://en.wikipedia.org/wiki/Iris_unguicularis"
     ],
     "checked": "2026-11-15"
+  },
+  {
+    "id": "colchicum-autumnale",
+    "name": "콜키쿰",
+    "latin": "Colchicum autumnale",
+    "aka": ["Autumn crocus", "Meadow saffron", "Naked ladies"],
+    "family": "콜키쿰과",
+    "origin": "유럽 (영국·아일랜드, 포르투갈에서 우크라이나까지 유럽 본토)",
+    "note": "가을에 잎보다 꽃이 먼저 땅에서 올라와 피어 'naked ladies'라고도 불린다. 꽃은 한 송이씩 피고 지름 4~7cm이며, 화피 6장, 주황색 꽃밥의 수술 6개, 흰 암술대 3개가 있다. 크로커스를 닮았지만 다른 과이고, 'meadow saffron'이라는 이름과 달리 사프란이 나는 식물이 아니다. 알줄기에 콜히친이 있어 식물 전체에 강한 독이 있다.",
+    "colors": ["분홍"],
+    "seasons": ["가을"],
+    "moods": ["우수", "그리움", "신비"],
+    "meanings": [
+      {
+        "text": "위험한 아름다움",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/colchicum/", "https://greensnap.co.jp/columns/colchicum_language"]
+      },
+      {
+        "text": "나의 가장 좋은 날들은 지나갔다",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/colchicum/", "https://greensnap.co.jp/columns/colchicum_language"]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/colchicum-autumnale.jpg",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_(autumn_crocus,_meadow_saffron),_flowers_(SaatPilot).jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Colchicum_autumnale", "https://www.rhs.org.uk/plants/4190/colchicum-autumnale/details"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "aster-amellus",
+    "name": "아스터 아멜루스",
+    "latin": "Aster amellus",
+    "aka": ["European Michaelmas daisy"],
+    "family": "국화과",
+    "origin": "피레네·알프스에서 카르파티아에 이르는 유럽의 산지, 튀르키예, 캅카스, 시베리아, 중앙아시아",
+    "note": "7월부터 10월까지 연보라(라일락색) 꽃이 핀다. 키는 평균 20~50cm이고 곧은 줄기가 갈라지며 잎은 짙은 초록이다. 석회질의 바위 땅, 덤불 가장자리, 아고산 풀밭에서 자란다. 아스터속과 국화과의 기준이 되는 종이며, 영어 이름은 미카엘 축일 무렵에 꽃이 피는 데서 왔다. 종소명 amellus는 베르길리우스의 시 『농경시』에 처음 나온다.",
+    "colors": ["보라"],
+    "seasons": ["여름", "가을"],
+    "moods": ["소박함", "맑음", "생명력"],
+    "meanings": [],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/aster-amellus.jpg",
+      "author": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aster_amellus_RF.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Aster_amellus"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "viburnum-tinus",
+    "name": "로러스티너스",
+    "latin": "Viburnum tinus",
+    "aka": ["Laurustinus", "Laurustine"],
+    "family": "비부르눔과(Viburnaceae)",
+    "origin": "지중해 지역 (남유럽과 북아프리카)",
+    "note": "겨울에 붉은 분홍빛 꽃봉오리에서 작은 흰색~연분홍 꽃이 피어 지름 5~10cm의 빽빽한 꽃차례를 이룬다. 꽃에는 향기가 있는데, 비가 온 뒤 아주 강해져 불쾌하다고 여기는 사람도 있다. 높이 2~7m의 늘푸른 떨기나무로, 열매는 금속빛 도는 짙은 파란색이며 이 색은 열매 속 작은 지방 알갱이가 만드는 구조색이다.",
+    "colors": ["흰색", "연분홍"],
+    "seasons": ["겨울"],
+    "moods": ["고요함", "순수", "차가움"],
+    "meanings": [],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/viburnum-tinus.jpg",
+      "author": "Relativity",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Viburnum_tinus_flowers_1.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Viburnum_tinus"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "erica-carnea",
+    "name": "에리카 카르네아",
+    "latin": "Erica carnea",
+    "aka": ["Winter heath", "Spring heath", "Alpine heath", "Erica herbacea"],
+    "family": "진달래과",
+    "origin": "중부·동부·남부 유럽의 산지",
+    "note": "늦겨울에서 이른 봄에, 흔히 아직 눈에 덮여 있을 때부터 꽃이 핀다. 길이 4~6mm의 가는 종 모양 꽃이 총상꽃차례로 달리며 짙은 붉은 분홍이고 드물게 흰색이다. 키 10~25cm로 낮게 퍼지는 늘푸른 반관목이고 바늘 같은 잎이 네 장씩 돌려난다. 종소명 carnea는 '살빛 분홍'이라는 뜻이다.",
+    "colors": ["분홍", "흰색"],
+    "seasons": ["겨울", "봄"],
+    "moods": ["생명력", "단단함", "소박함"],
+    "meanings": [],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/erica-carnea.jpg",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Erica_carnea_kz06.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Erica_carnea"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "daphne-odora",
+    "name": "서향",
+    "latin": "Daphne odora",
+    "aka": ["천리향", "Winter daphne", "Jinchōge"],
+    "family": "팥꽃나무과",
+    "origin": "중국 (이후 일본과 한국으로 퍼짐)",
+    "note": "늦겨울에서 이른 봄에 향기가 아주 강한 꽃이 두상꽃차례로 모여 핀다. 꽃받침통 윗부분이 네 갈래로 갈라져 꽃잎처럼 보이며, 바깥은 분홍색이고 안쪽은 흰색이다. 잎에 윤기가 나는 늘푸른 떨기나무이고 열매는 드물게 빨갛게 맺는다. 종소명 odora는 '향기로운'이라는 뜻이고, 한국에서는 천리향이라고도 부른다. 식물 전체에 독이 있다.",
+    "colors": ["분홍", "흰색"],
+    "seasons": ["겨울", "봄"],
+    "moods": ["따뜻함", "그리움", "우아함"],
+    "meanings": [
+      {
+        "text": "영광",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/jinchouge/", "https://oggi.jp/6747579"]
+      },
+      {
+        "text": "불사",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/jinchouge/", "https://oggi.jp/6747579"]
+      },
+      {
+        "text": "불멸",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/jinchouge/", "https://oggi.jp/6747579"]
+      },
+      {
+        "text": "영원",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/jinchouge/", "https://oggi.jp/6747579"]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/daphne-odora.jpg",
+      "author": "Herbythyme",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Daphne_Odora_flower.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Daphne_odora", "https://ko.wikipedia.org/wiki/서향", "https://www.rhs.org.uk/plants/31151/daphne-odora/details"],
+    "checked": "2026-11-29"
   }
 ]

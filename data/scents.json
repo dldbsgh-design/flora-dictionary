@@ -1019,5 +1019,91 @@
       "https://en.wikipedia.org/wiki/Helional"
     ],
     "checked": "2026-11-15"
+  },
+  {
+    "id": "muscone",
+    "name": "머스콘",
+    "nameEn": "Muscone",
+    "material": "3-메틸사이클로펜타데카논. 사향노루 천연 머스크의 주된 향 성분인 거대고리 케톤으로, 오늘날 향료에 쓰는 것은 거의 모두 합성품이다",
+    "family": "머스크",
+    "notes": ["베이스"],
+    "description": "부드럽고 달콤하며 멀리 퍼지는 머스크 향에 따뜻하고 동물적인 느낌이 있고, 파우더리하며 살짝 지방(왁스) 같은 뉘앙스가 있다.",
+    "moods": ["따뜻함", "관능", "섬세함"],
+    "kind": "합성",
+    "pairs": [],
+    "flowers": [],
+    "photo": null,
+    "sources": ["https://www.scentspiracy.com/fragrance-ingredients/p/muscone", "https://en.wikipedia.org/wiki/Muscone"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "ethylene-brassylate",
+    "name": "에틸렌 브라실레이트",
+    "nameEn": "Ethylene brassylate (Musk T)",
+    "material": "1,4-다이옥사사이클로헵타데칸-5,17-다이온. 합성 거대고리 머스크",
+    "family": "머스크",
+    "notes": [],
+    "description": "부드럽고 깨끗하며 달콤한 머스크 향에 따뜻하고 파우더리한 플로럴 느낌이 있고, 은은한 바닐라, 희미한 붉은 과일과 앰브레트 같은 면, 크리미한 느낌이 있다.",
+    "moods": ["순수", "따뜻함", "섬세함"],
+    "kind": "합성",
+    "pairs": [],
+    "flowers": [],
+    "photo": null,
+    "sources": ["https://www.scentspiracy.com/fragrance-ingredients/p/ethylene-brassylate"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "safraleine",
+    "name": "사프랄레인",
+    "nameEn": "Safraleine",
+    "material": "Givaudan이 개발한 합성 인데논 유도체 (2,3,3-트라이메틸-2H-인덴-1-온)",
+    "family": "레더",
+    "notes": [],
+    "description": "따뜻하고 강한 스파이시-가죽 향에 사프란 같은 느낌, 담배 같은 밑바탕, 로즈 케톤 같은 꽃 느낌과 허브 뉘앙스가 있고 벨벳 같은 질감을 준다.",
+    "moods": ["따뜻함", "관능", "강렬함"],
+    "kind": "합성",
+    "pairs": [],
+    "flowers": [],
+    "photo": null,
+    "sources": ["https://www.scentspiracy.com/fragrance-ingredients/p/safraleine"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "castoreum",
+    "name": "카스토리움",
+    "nameEn": "Castoreum",
+    "material": "다 자란 비버의 해리낭(castor sac) 분비물. 말린 해리낭을 알코올로 우려 만든 레지노이드를 향료로 쓴다",
+    "family": "레더",
+    "notes": [],
+    "description": "가죽 같고 스모키하며 동물적인 향에 페놀, 오래된 나무, 탄 듯한 수지 느낌이 있다.",
+    "moods": ["강렬함", "관능", "단단함"],
+    "kind": "천연",
+    "pairs": [],
+    "flowers": [],
+    "photo": {
+      "file": "images/scents/castoreum.jpg",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Castoreum_01.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Castoreum", "https://www.thegoodscentscompany.com/odor/castoreum.html"],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "maltol",
+    "name": "말톨",
+    "nameEn": "Maltol (Veltol)",
+    "material": "3-하이드록시-2-메틸-4-피론. 낙엽송 껍질과 소나무 잎에 들어 있고 맥아를 볶거나 빵을 구울 때 생기는 화합물로, 향료에는 합성품을 쓴다",
+    "family": "구르망",
+    "notes": [],
+    "description": "강하게 달콤하고 따뜻한 캐러멜 향에 파인애플·딸기 느낌과 구운 설탕의 뉘앙스가 있어 솜사탕을 떠올리게 한다.",
+    "moods": ["장난스러움", "따뜻함", "명랑"],
+    "kind": "합성",
+    "pairs": [],
+    "flowers": [],
+    "photo": null,
+    "sources": ["https://www.scentspiracy.com/fragrance-ingredients/p/maltol", "https://en.wikipedia.org/wiki/Maltol"],
+    "checked": "2026-11-29"
   }
 ]
