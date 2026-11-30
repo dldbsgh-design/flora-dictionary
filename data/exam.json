@@ -3305,5 +3305,565 @@
     ],
     "written": "2026-11-29",
     "checked": "2026-11-29"
+  },
+  {
+    "id": "design-liberty-art-nouveau",
+    "no": 6,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "아르누보와 리버티 — Art Nouveau, Liberty, stile floreale, Torino 1902",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "design-arts-and-crafts"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa studiamo — 무엇을 배우나",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "지난 디자인사 글에서는 영국의 미술 공예 운동을 배웠어요. 강의 페이지에 따르면 1주 차를 마치면 **프랑스의 아르누보**(l'Art Nouveau francese), 독일의 유겐트슈틸, 카탈루냐의 모데르니스모, **이탈리아의 리버티**(il Liberty italiano)를 알 수 있어야 해요. 오늘은 이 양식을 공부해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Che cos'è l'Art Nouveau — 아르누보란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**아르누보**(Art Nouveau, '새로운 미술')는 19세기 말부터 20세기 초까지 퍼진 미술 운동이에요. 트레카니 백과사전은 **1890~1910년** 사이 유럽과 미국에 퍼졌고 특히 **응용 미술**(arti applicate)과 건축에 관련된 운동이라고 적었어요. 이탈리아어 위키백과는 1800년대 말부터 1900년대 첫 10년 사이에 생겨 미술, 건축, 응용 미술에 영향을 주었다고 적었고, 영어 위키백과도 1890~1910년에 유행했다고 적었어요.",
+            "cites": [
+              2,
+              3,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'Art Nouveau è un movimento artistico della fine dell'Ottocento e dell'inizio del Novecento.",
+            "ko": "아르누보는 19세기(Ottocento) 말과 20세기(Novecento) 초의 미술 운동이에요.",
+            "cites": [
+              2,
+              3,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "나라마다 이름이 달라요. 트레카니 백과사전과 이탈리아어 위키백과에 따르면 영국에서는 **모던 스타일**(Modern Style), 독일에서는 **유겐트슈틸**(Jugendstil), 오스트리아에서는 **제체시온 양식**(Sezessionstil), 스페인에서는 **모데르니스모**(Modernismo), 이탈리아에서는 **리버티**(Liberty)라고 불렀어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "In Italia l'Art Nouveau si chiama Liberty o stile floreale.",
+            "ko": "이탈리아에서는 아르누보를 리버티(Liberty) 또는 꽃 양식(stile floreale)이라고 불러요.",
+            "cites": [
+              2,
+              5,
+              6
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "L'origine dei nomi — 이름은 어디서 왔나",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**리버티**라는 이름은 아서 라젠비 리버티(Arthur Lasenby Liberty)가 런던에 연 가게에서 왔어요. 트레카니는 이 가게가 **동양**(Estremo Oriente) 물건을 파는 곳이었다고 적었고, 영어 위키백과는 일본과 동양의 장식품과 옷감을 들여와 팔았다고 적었어요. 가게를 연 해는 자료마다 달라요. 트레카니는 **1875년**, 영어 위키백과는 **1874년**이라고 적었어요.",
+            "cites": [
+              4,
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il nome Liberty viene da un negozio di Londra.",
+            "ko": "리버티라는 이름은 런던의 한 가게(negozio)에서 왔어요.",
+            "cites": [
+              4,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**아르누보**라는 이름은 파리의 화랑에서 널리 퍼졌어요. 트레카니와 영어 위키백과에 따르면 지크프리트 빙(Siegfried Bing)이 **1895년** 파리에 연 가게 겸 화랑(Maison de l'Art Nouveau)에서 이름이 왔어요. 다만 이 말을 처음 쓴 때는 자료마다 달라요. 이탈리아어 위키백과는 1894년 벨기에 잡지 『L'Art moderne』에서 처음 쓰였다고 적었고, 영어 위키백과는 1880년대에 같은 잡지에서 처음 쓰였다고 적었어요.",
+            "cites": [
+              2,
+              3,
+              7
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le forme — 모양과 재료",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "아르누보의 가장 큰 특징은 **곡선**과 **자연**이에요. 트레카니 사전은 구불구불하고 우아한 곡선, 꽃과 식물에서 온 무늬를 특징으로 적었어요. 이탈리아어 위키백과는 자연을 가장 큰 영감으로 삼았고 **채찍 같은**(a frusta) 물결 모양 선을 썼다고 적었어요. 영어 위키백과도 채찍 곡선(whiplash lines)을 특징으로 꼽았어요.",
+            "cites": [
+              2,
+              5,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Lo stile usa linee curve e motivi di fiori e piante.",
+            "ko": "이 양식은 곡선(linee curve)과 꽃(fiori)·식물(piante) 무늬를 써요.",
+            "cites": [
+              2,
+              5,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "재료로는 **유리**(vetro)와 **철**(ferro)이 중요했어요. 이탈리아어 위키백과는 유리와 단조 철(ferro battuto)을 주요 재료로 적었고, 영어 위키백과는 철, 유리, 도자기 같은 새로운 재료를 썼다고 적었어요.",
+            "cites": [
+              2,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Arts and Crafts e macchine — 미술 공예 운동과 기계",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "아르누보는 지난 글의 미술 공예 운동과 이어져요. 이탈리아어 위키백과는 아르누보가 미술 공예 운동의 원칙에서 출발했다고 적었고, 트레카니는 러스킨과 모리스의 생각이 이 운동의 바탕이 되었다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "다른 점도 있어요. 이탈리아어 위키백과에 따르면 아르누보는 미술 공예 운동과 달리 **기계를 거부하지 않고** 작품을 만드는 데 썼으며, 근대 디자인과 근대 건축으로 가는 길을 열었어요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "In Europa — 유럽의 아르누보",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "벨기에 브뤼셀의 건축가 **빅토르 오르타**(Victor Horta)가 중요해요. 트레카니는 오르타가 1893년 브뤼셀 rue de Turin에 지은 집을 이 양식의 첫 건축 표현으로 적었고, 영어 위키백과는 오르타의 **타셀 저택**(Hôtel Tassel, 브뤼셀)이 1893년에 완성되었다고 적었어요.",
+            "cites": [
+              3,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "두 위키백과에 따르면 프랑스에서는 **엑토르 기마르**(Hector Guimard)가 파리 **지하철역**(영어 위키백과는 특히 입구)을 이 양식으로 디자인했어요. 영어 위키백과에 따르면 아르누보는 **1900년 파리 만국 박람회**에서 가장 높이 올랐고, 이탈리아어 위키백과도 이 박람회에서 새 양식이 모든 분야에서 승리했다고 적었어요.",
+            "cites": [
+              2,
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "트레카니에 따르면 스페인에서는 **안토니 가우디**(A. Gaudí), 영국에서는 매킨토시(Ch. R. Mackintosh)와 글래스고 학파, 오스트리아에서는 오토 바그너(O. Wagner)와 요제프 호프만(J. Hoffmann), 미국에서는 유리 공예의 **티파니**(L. C. Tiffany)가 활동했어요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il Liberty in Italia — 이탈리아의 리버티",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아 리버티의 가장 큰 행사는 **1902년 토리노**의 **국제 근대 장식 미술 박람회**(Esposizione internazionale d'arte decorativa moderna)예요. 트레카니는 이 박람회가 이탈리아 아르누보의 **정점**(apice)이었다고 적었고, 이탈리아어 위키백과는 리버티와 아르누보의 진열장이자 이탈리아 리버티 성공의 **절정**(culmine)이었다고 적었어요. 영어 위키백과도 이 양식을 대표하는 행사로 적었어요.",
+            "cites": [
+              3,
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'esposizione di Torino del 1902 è stata il momento più alto del Liberty in Italia.",
+            "ko": "1902년 토리노 박람회(esposizione)는 이탈리아 리버티의 가장 높은 순간이었어요.",
+            "cites": [
+              3,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 박람회는 토리노의 **발렌티노 공원**(parco del Valentino)에서 열렸어요. 열린 기간은 같은 쪽 안에서도 '4월~11월'과 '4월~10월'로 다르게 적혀 있어요. 또 조직 위원회 규칙은 옛 양식을 그냥 흉내 낸 작품은 받지 않는다고 정했어요.",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "트레카니와 영어 위키백과는 리버티의 이탈리아 건축가로 **라이몬도 다론코**(Raimondo D'Aronco), **에르네스토 바질레**(Ernesto Basile), **피에트로 페노글리오**(Pietro Fenoglio), **주세페 소마루가**(Giuseppe Sommaruga)를 꼽았어요. 트레카니는 팔레르모에서 바질레가 가구 회사 골리아-뒤크로(Golia-Ducrot)와 함께 일했다고 적었어요.",
+            "cites": [
+              3,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "가구에서는 **카를로 부가티**(Carlo Bugatti)가 있어요. 이탈리아어 위키백과는 그를 아르누보 가구 디자이너 가운데 한 사람으로 적었고, 영어 위키백과는 그의 코브라 의자를 1902년 작품으로 적었어요. 트레카니에 따르면 밀라노의 리코르디(Ricordi) 회사는 두도비치(Dudovich), 메틀리코비츠(Metlicovitz) 같은 화가와 함께 **포스터**를 만들었어요.",
+            "cites": [
+              2,
+              3,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Palazzo Castiglioni — 카스틸리오니 저택",
+        "blocks": [
+          {
+            "type": "it",
+            "it": "Il Palazzo Castiglioni a Milano è di Giuseppe Sommaruga.",
+            "ko": "두 위키백과에 따르면, 밀라노의 카스틸리오니 저택(palazzo)은 주세페 소마루가의 작품이에요.",
+            "cites": [
+              6,
+              9
+            ]
+          },
+          {
+            "type": "p",
+            "text": "카스틸리오니 저택은 밀라노 **베네치아 거리**(corso Venezia) 47번지에 있어요. 지은 해는 자료마다 달라요. 이탈리아어 위키백과는 **1901~1904년**, 영어 위키백과는 **1901~1903년**이라고 적었어요.",
+            "cites": [
+              6,
+              9
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이 건물은 밀라노 리버티의 예술적 **선언**(manifesto)으로 여겨져요. 같은 쪽에 따르면 건물의 여성 조각상 두 개 때문에 밀라노 사람들이 이 집을 농담으로 '카 디 차프'(Ca' di ciapp, 엉덩이의 집)라고 불렀고, 1903년 공사 가림막(ponteggi)이 걷힌 뒤 사람들의 항의로 조각상은 다른 곳으로 옮겨졌어요.",
+            "cites": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La fine — 끝과 그다음",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "영어 위키백과에 따르면 1914년 **제1차 세계 대전**이 시작될 무렵 아르누보는 거의 힘을 잃었어요. 이탈리아어 위키백과는 1차 대전 뒤 아르데코(Art Déco) 같은 다른 양식이 그 자리를 이었다고 적었어요.",
+            "cites": [
+              2,
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "강의 1주 차의 제목은 「Dalla rivoluzione Industriale alla Deutsche Werkbund」예요. 다음 디자인사 글에서는 1주 차의 마지막 주제인 **독일 공작 연맹**(Deutscher Werkbund)을 배울 예정이에요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "stile (남성)",
+                "ko": "양식, 스타일"
+              },
+              {
+                "it": "linea (여성)",
+                "ko": "선"
+              },
+              {
+                "it": "curva (여성)",
+                "ko": "곡선, 굽은 곳"
+              },
+              {
+                "it": "fiore (남성)",
+                "ko": "꽃"
+              },
+              {
+                "it": "pianta (여성)",
+                "ko": "식물, 나무"
+              }
+            ],
+            "cites": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "ferro (남성)",
+                "ko": "철"
+              },
+              {
+                "it": "vetro (남성)",
+                "ko": "유리"
+              },
+              {
+                "it": "frusta (여성)",
+                "ko": "채찍"
+              },
+              {
+                "it": "magazzino (남성)",
+                "ko": "창고, 가게, 백화점"
+              },
+              {
+                "it": "esposizione (여성)",
+                "ko": "전시, 박람회"
+              }
+            ],
+            "cites": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "강의가 이탈리아어로 진행되니, 문제와 보기도 이탈리아어로 냈어요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Come si chiama l'Art Nouveau in Italia?",
+            "choices": [
+              "Jugendstil",
+              "Liberty",
+              "Modern Style",
+              "Modernismo",
+              "Sezessionstil"
+            ],
+            "answer": 2,
+            "explain": "이탈리아에서는 아르누보를 **리버티**(Liberty) 또는 stile floreale라고 불러요. Jugendstil은 독일, Modern Style은 영국, Modernismo는 스페인, Sezessionstil은 오스트리아의 이름이에요.",
+            "cites": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Da dove viene il nome Liberty?",
+            "choices": [
+              "Da un pittore francese",
+              "Da una rivista tedesca",
+              "Da un negozio di Londra",
+              "Da una città italiana",
+              "Da un'esposizione di Parigi"
+            ],
+            "answer": 3,
+            "explain": "리버티(Liberty)라는 이름은 아서 라젠비 리버티가 연 **런던의 가게**(un negozio di Londra)에서 왔어요.",
+            "cites": [
+              4,
+              6
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale città si è tenuta l'Esposizione internazionale d'arte decorativa moderna del 1902?",
+            "choices": [
+              "Milano",
+              "Roma",
+              "Palermo",
+              "Torino",
+              "Venezia"
+            ],
+            "answer": 4,
+            "explain": "1902년 국제 근대 장식 미술 박람회(esposizione)는 **토리노**(Torino)에서 열렸어요. 트레카니는 이 박람회를 이탈리아 아르누보의 정점이라고 적었어요.",
+            "cites": [
+              3,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale linea è tipica dell'Art Nouveau?",
+            "choices": [
+              "La linea retta",
+              "La linea curva «a colpo di frusta»",
+              "La linea spezzata",
+              "La linea tratteggiata",
+              "La linea verticale"
+            ],
+            "answer": 2,
+            "explain": "아르누보는 **채찍처럼 휘는 곡선**(linea curva «a colpo di frusta»)으로 유명해요. 트레카니는 이 양식의 다른 이름으로 '채찍질 양식'(stile colpo di frusta)도 적었어요.",
+            "cites": [
+              2,
+              3,
+              7
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha progettato il Palazzo Castiglioni a Milano?",
+            "choices": [
+              "Victor Horta",
+              "Hector Guimard",
+              "Giuseppe Sommaruga",
+              "Antoni Gaudí",
+              "William Morris"
+            ],
+            "answer": 3,
+            "explain": "밀라노의 카스틸리오니 저택(Palazzo Castiglioni)은 **주세페 소마루가**(Giuseppe Sommaruga)가 설계했어요.",
+            "cites": [
+              6,
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.pok.polimi.it/course/view.php?id=115",
+        "title": "Politecnico di Milano (POK) — Introduzione alla Storia del Design"
+      },
+      {
+        "n": 2,
+        "url": "https://it.wikipedia.org/wiki/Art_Nouveau",
+        "title": "Wikipedia (italiano) — Art Nouveau"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/art-nouveau/",
+        "title": "Treccani Enciclopedia — Art nouveau"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/enciclopedia/liberty/",
+        "title": "Treccani Enciclopedia — Liberty"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/vocabolario/liberty/",
+        "title": "Treccani Vocabolario — liberty"
+      },
+      {
+        "n": 6,
+        "url": "https://en.wikipedia.org/wiki/Liberty_style",
+        "title": "Wikipedia (English) — Liberty style"
+      },
+      {
+        "n": 7,
+        "url": "https://en.wikipedia.org/wiki/Art_Nouveau",
+        "title": "Wikipedia (English) — Art Nouveau"
+      },
+      {
+        "n": 8,
+        "url": "https://it.wikipedia.org/wiki/Esposizione_internazionale_d%27arte_decorativa_moderna",
+        "title": "Wikipedia (italiano) — Esposizione internazionale d'arte decorativa moderna"
+      },
+      {
+        "n": 9,
+        "url": "https://it.wikipedia.org/wiki/Palazzo_Castiglioni",
+        "title": "Wikipedia (italiano) — Palazzo Castiglioni"
+      },
+      {
+        "n": 10,
+        "url": "https://en.wiktionary.org/wiki/stile",
+        "title": "Wiktionary — stile"
+      },
+      {
+        "n": 11,
+        "url": "https://en.wiktionary.org/wiki/linea",
+        "title": "Wiktionary — linea"
+      },
+      {
+        "n": 12,
+        "url": "https://en.wiktionary.org/wiki/curva",
+        "title": "Wiktionary — curva"
+      },
+      {
+        "n": 13,
+        "url": "https://en.wiktionary.org/wiki/fiore",
+        "title": "Wiktionary — fiore"
+      },
+      {
+        "n": 14,
+        "url": "https://en.wiktionary.org/wiki/pianta",
+        "title": "Wiktionary — pianta"
+      },
+      {
+        "n": 15,
+        "url": "https://en.wiktionary.org/wiki/ferro",
+        "title": "Wiktionary — ferro"
+      },
+      {
+        "n": 16,
+        "url": "https://en.wiktionary.org/wiki/vetro",
+        "title": "Wiktionary — vetro"
+      },
+      {
+        "n": 17,
+        "url": "https://en.wiktionary.org/wiki/frusta",
+        "title": "Wiktionary — frusta"
+      },
+      {
+        "n": 18,
+        "url": "https://en.wiktionary.org/wiki/magazzino",
+        "title": "Wiktionary — magazzino"
+      },
+      {
+        "n": 19,
+        "url": "https://en.wiktionary.org/wiki/esposizione",
+        "title": "Wiktionary — esposizione"
+      }
+    ],
+    "written": "2026-11-30",
+    "checked": "2026-11-30"
   }
 ]
