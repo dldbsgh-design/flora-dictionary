@@ -181,7 +181,7 @@
       }
     ],
     "written": "2026-10-23",
-    "checked": "2026-11-01"
+    "checked": "2026-12-01"
   },
   {
     "id": "sound-pitch-beat-rhythm",
@@ -616,7 +616,7 @@
       }
     ],
     "written": "2026-10-25",
-    "checked": "2026-11-01"
+    "checked": "2026-12-01"
   },
   {
     "id": "what-are-lyrics",
@@ -943,7 +943,7 @@
       }
     ],
     "written": "2026-10-25",
-    "checked": "2026-11-01"
+    "checked": "2026-12-01"
   },
   {
     "id": "how-voice-works",
@@ -1322,7 +1322,7 @@
       }
     ],
     "written": "2026-10-25",
-    "checked": "2026-11-01"
+    "checked": "2026-12-01"
   },
   {
     "id": "scales-and-keys",
@@ -1861,7 +1861,7 @@
       }
     ],
     "written": "2026-10-29",
-    "checked": "2026-11-01"
+    "checked": "2026-12-01"
   },
   {
     "id": "song-structure",
@@ -2297,7 +2297,7 @@
       }
     ],
     "written": "2026-10-29",
-    "checked": "2026-11-01"
+    "checked": "2026-12-01"
   },
   {
     "id": "top-middle-base-notes",
@@ -2617,7 +2617,7 @@
       }
     ],
     "written": "2026-11-02",
-    "checked": "2026-11-02"
+    "checked": "2026-12-01"
   },
   {
     "id": "what-is-melody",
@@ -2916,7 +2916,7 @@
             "cites": [
               4
             ],
-            "text": "동기는 똑같이만 되풀이되지 않아요. 『Understanding Basic Music Theory』에 따르면 동기는 되풀이될 때 빠르기나 조, 방향이 바뀌는 경우가 많다고 해요. 같은 교재는 동기를 motive, cell, figure라고도 부른다고 설명해요."
+            "text": "동기는 늘 똑같이만 되풀이되지는 않아요. 『Understanding Basic Music Theory』에 따르면 동기는 똑같이 다시 나오기도 하고 바뀌어 나오기도 하는데, 바뀔 때는 더 느리거나 빨라지기도 하고, 다른 조로 나오거나 위아래가 뒤집혀 나오기도 한다고 해요. 같은 교재는 동기를 motive, cell, figure라고도 부른다고 설명해요."
           },
           {
             "type": "p",
@@ -3106,7 +3106,7 @@
       }
     ],
     "written": "2026-11-03",
-    "checked": "2026-11-03"
+    "checked": "2026-12-01"
   },
   {
     "id": "breathing-for-singing",

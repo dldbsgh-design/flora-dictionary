@@ -530,7 +530,7 @@
     "pairs": ["tulipa", "narcissus", "myosotis", "viola"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/히아신스", "https://namu.wiki/w/꽃말", "https://hananokotoba.com/hyacinth/", "https://greensnap.co.jp/columns/hyacinth_language", "https://www.almanac.com/flower-meanings-language-flowers", "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/hyacinthus-orientalis.jpg",
       "author": "Plantman",
@@ -575,7 +575,7 @@
     "pairs": ["tulipa", "freesia", "anemone-coronaria", "lathyrus-odoratus"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Ranunculus_asiaticus", "https://ko.wikipedia.org/wiki/라넌큘러스", "https://hananokotoba.com/ranunculus/", "https://greensnap.co.jp/columns/ranunculus_language", "https://www.floraqueen.com/blog/ranunculus-flower", "https://namu.wiki/w/꽃말", "https://kbmaeil.com/article/201410240112916", "https://www.wikitree.co.kr/articles/260895", "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/ranunculus-asiaticus.jpg",
       "author": "SuperJew",
@@ -630,7 +630,7 @@
     "pairs": ["ranunculus-asiaticus", "fritillaria-meleagris", "helleborus-niger"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/아네모네", "https://namu.wiki/w/꽃말", "https://hananokotoba.com/anemone/", "https://greensnap.co.jp/columns/anemone_language", "https://www.almanac.com/flower-meanings-language-flowers"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/anemone-coronaria.jpg",
       "author": "Zachi Evenor",
@@ -685,7 +685,7 @@
     "pairs": ["freesia", "ranunculus-asiaticus", "gypsophila", "paeonia-lactiflora"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Lathyrus_odoratus", "https://ko.wikipedia.org/wiki/스위트피", "https://namu.wiki/w/꽃말", "https://hananokotoba.com/sweetpea/", "https://greensnap.co.jp/columns/sweetpea_language", "https://oggi.jp/6672107", "https://www.almanac.com/flower-meanings-language-flowers", "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/lathyrus-odoratus.jpg",
       "author": "Aftabbanoori",
@@ -740,7 +740,7 @@
     "pairs": ["myosotis", "paeonia-lactiflora", "astrantia-major"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/은방울꽃", "https://namu.wiki/w/꽃말", "https://sports.khan.co.kr/article/201812101839003/amp", "https://hananokotoba.com/suzuran/", "https://greensnap.co.jp/columns/lilyofthevalley_language", "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers", "https://www.farmersalmanac.com/may-flower-lore"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/convallaria-majalis.jpg",
       "author": "Ivar Leidus",
@@ -790,7 +790,7 @@
     "pairs": ["tulipa", "hyacinthus-orientalis", "convallaria-majalis", "viola", "bellis-perennis"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/물망초", "https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794", "https://hananokotoba.com/wasurenagusa/", "https://greensnap.co.jp/columns/forget-me-not_language", "https://www.almanac.com/flower-meanings-language-flowers", "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/myosotis.jpg",
       "author": "Sedum Tauno Erik",
@@ -845,7 +845,7 @@
     "pairs": ["hyacinthus-orientalis", "myosotis", "bellis-perennis"],
     "scents": ["violet-leaf"],
     "sources": ["https://ko.wikipedia.org/wiki/제비꽃", "https://namu.wiki/w/꽃말", "https://hananokotoba.com/sumire/", "https://greensnap.co.jp/columns/violet_language", "https://www.almanac.com/flower-meanings-language-flowers", "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/viola.jpg",
       "author": "E-190",
@@ -900,7 +900,7 @@
     "pairs": ["camellia-japonica", "helleborus-niger"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Prunus_mume", "https://ko.wikipedia.org/wiki/매화나무", "https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794", "https://hananokotoba.com/ume/", "https://greensnap.co.jp/columns/plum_language"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/prunus-mume.jpg",
       "author": "Kakidai",
@@ -945,7 +945,7 @@
     "pairs": ["rhododendron-mucronulatum", "forsythia-koreana", "magnolia-kobus"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/벚나무", "https://en.wikipedia.org/wiki/Cherry_blossom", "https://en.wikipedia.org/wiki/Prunus_serrulata", "https://namu.wiki/w/꽃말", "https://www.hibiyakadan.com/item/LIFESTYLE_Z_0110.html", "https://hananokotoba.com/sakura/"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/prunus-serrulata.jpg",
       "author": "Kropsoq",
@@ -962,7 +962,7 @@
     "family": "진달래과",
     "origin": "한국, 중국, 일본, 몽골 북부, 우수리",
     "note": "4월에 잎보다 먼저 자홍색~홍색 꽃이 핀다. 꽃으로 화전과 진달래술(두견주)을 만든다.",
-    "colors": ["자주", "분홍"],
+    "colors": ["자주", "빨강"],
     "seasons": ["봄"],
     "moods": ["그리움", "소박함", "따뜻함"],
     "meanings": [
@@ -985,7 +985,7 @@
     "pairs": ["prunus-serrulata", "forsythia-koreana", "jeffersonia-dubia"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/진달래", "https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794", "https://hananokotoba.com/tsutsuji/", "https://greensnap.co.jp/columns/azalea_language"],
-    "checked": "2026-10-21",
+    "checked": "2026-12-01",
     "photo": {
       "file": "images/flowers/rhododendron-mucronulatum.jpg",
       "author": "Tae Hoon Kang",
