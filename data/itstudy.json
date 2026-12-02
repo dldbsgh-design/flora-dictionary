@@ -1979,5 +1979,151 @@
     ],
     "written": "2026-11-28",
     "checked": "2026-11-28"
+  },
+  {
+    "id": "it-articoli",
+    "no": 3,
+    "subject": "이탈리아어 문법",
+    "stage": "입문",
+    "title": "정관사·부정관사 — il, lo, la와 un, uno, una",
+    "version": "TOLD 디자인 2026/27",
+    "needs": ["it-alfabeto-pronuncia", "it-nomi-genere-numero"],
+    "sections": [
+      {
+        "heading": "Articolo determinativo e indeterminativo — 정관사와 부정관사",
+        "blocks": [
+          { "type": "p", "text": "이탈리아어 명사 앞에는 보통 **관사**(articolo)가 붙어요. 관사에는 두 가지가 있어요. **정관사**(articolo determinativo)와 **부정관사**(articolo indeterminativo)예요. 트레카니는 정관사의 예로 \"la casa, il bambino, i cani\"를, 부정관사의 예로 \"una casa, un bambino, dei cani\"를 들어요.", "cites": [1, 2, 3], "key": true },
+          { "type": "p", "text": "관사는 뒤에 오는 명사의 **성**(남성·여성)과 **수**(단수·복수)에 맞춰 모양이 바뀌어요. 2강에서 배운 성과 수가 여기서 쓰여요. 그리고 바로 뒤에 오는 낱말(보통은 명사)의 **첫 소리**(모음인지, 어떤 자음인지)에 따라서도 모양이 달라져요.", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "it", "it": "la casa, il bambino, i cani", "ko": "(그) 집, (그) 아이, (그) 개들 — 정관사", "cites": [1] },
+          { "type": "it", "it": "una casa, un bambino, dei cani", "ko": "집 하나, 아이 하나, 개 몇 마리 — 부정관사", "cites": [1] },
+          { "type": "terms", "items": [
+            { "it": "articolo", "ko": "(문법) 관사" },
+            { "it": "determinativo", "ko": "한정하는 — articolo determinativo: 정관사" },
+            { "it": "indeterminativo", "ko": "한정하지 않는 — articolo indeterminativo: 부정관사" },
+            { "it": "vocale", "ko": "모음" },
+            { "it": "consonante", "ko": "자음" }
+          ], "cites": [7, 8, 9, 10, 11] }
+        ]
+      },
+      {
+        "heading": "Il, lo, l' — 남성 단수 정관사",
+        "blocks": [
+          { "type": "p", "text": "남성 단수 정관사는 세 가지예요. 대부분의 자음 앞에서는 **il**을 써요 (il cane, il libro).", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "p", "text": "**lo**는 특별한 첫 글자 앞에서 써요: **s + 자음**(이것을 s impura라고 해요), **z**, **gn**, **ps**, **x**. 반모음으로 읽는 **i** 앞에서도 lo를 써요 (트레카니: lo iato, 영어 위키백과: lo iodio). 위키백과는 **y**도 넣어요 (lo yoghurt). **pn**은 원래 lo지만, 트레카니에 따르면 지금은 il pneumatico도 틀렸다고 하지 않아요.", "cites": [1, 2, 3, 4, 5], "key": true },
+          { "type": "p", "text": "명사가 **모음**으로 시작하면 lo의 o가 빠지고 아포스트로피를 붙여 **l'**이 돼요 (l'amico, l'albero). 이것을 **elisione**(모음 생략)라고 해요. uomo처럼 uo로 시작하는 낱말도 l'uomo예요.", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "it", "it": "Si usa lo davanti a s impura, z, gn, ps e x.", "ko": "s+자음, z, gn, ps, x 앞에는 lo를 써요.", "cites": [1, 3], "key": true },
+          { "type": "it", "it": "Davanti a vocale lo diventa l'.", "ko": "모음 앞에서 lo는 l'이 돼요.", "cites": [1, 3], "key": true },
+          { "type": "terms", "items": [
+            { "it": "il cane", "ko": "(그) 개" },
+            { "it": "il libro", "ko": "(그) 책" },
+            { "it": "lo studente", "ko": "(그) 학생 — s+자음" },
+            { "it": "lo zaino", "ko": "(그) 배낭 — z" },
+            { "it": "lo zio", "ko": "(그) 삼촌 — z" },
+            { "it": "l'amico", "ko": "(그) 친구 — 모음" },
+            { "it": "l'albero", "ko": "(그) 나무 — 모음" },
+            { "it": "l'uomo", "ko": "(그) 남자, 사람 — uo" }
+          ], "cites": [1, 3, 4, 5, 6, 12, 22, 14, 15, 16, 17, 18] }
+        ]
+      },
+      {
+        "heading": "La, l' — 여성 단수 정관사",
+        "blocks": [
+          { "type": "p", "text": "여성 단수 정관사는 **la**예요. 모음 앞에서는 **l'**이 돼요 (la casa, l'amica). 다만 반모음으로 읽는 **i** 앞에서는 줄이지 않고 la를 그대로 써요. 영어 위키백과의 예는 la iarda예요.", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "it", "it": "la casa, l'amica", "ko": "(그) 집, (그) 친구(여자)", "cites": [1, 3], "key": true },
+          { "type": "terms", "items": [
+            { "it": "la casa", "ko": "(그) 집" },
+            { "it": "l'amica", "ko": "(그) 친구(여자)" },
+            { "it": "l'idea", "ko": "(그) 생각, 아이디어" }
+          ], "cites": [1, 3, 13, 16, 19] }
+        ]
+      },
+      {
+        "heading": "I, gli, le — 복수 정관사",
+        "blocks": [
+          { "type": "p", "text": "남성 복수는 **i**와 **gli** 두 가지예요. 단수에서 **il**을 쓰는 명사는 복수에서 **i**, 단수에서 **lo**나 **l'**을 쓰는 명사는 복수에서 **gli**를 써요.", "cites": [1, 2, 3, 4, 6], "key": true },
+          { "type": "p", "text": "여성 복수는 언제나 **le**예요 (la casa → le case, l'amica → le amiche). 첫 글자가 모음이어도 le예요.", "cites": [1, 3, 4], "key": true },
+          { "type": "p", "text": "복수 관사 gli와 le를 줄여 쓰는 것(gl', l')에 대해서는 출처마다 말이 조금 달라요. 트레카니는 복수는 줄이지 않는다고 하고, 이탈리아어 위키백과는 gl'individui 같은 형태가 \"오늘날 드물다\"(oggi poco comune)고 해요. 영어 위키백과는 le는 절대 줄이지 않는다고 적어요. 공부할 때는 **줄이지 않은 gli, le**를 쓰면 돼요.", "cites": [1, 2, 3, 4] },
+          { "type": "it", "it": "il cane → i cani", "ko": "(그) 개 → (그) 개들", "cites": [1, 4], "key": true },
+          { "type": "it", "it": "lo studente → gli studenti", "ko": "(그) 학생 → (그) 학생들", "cites": [4, 6], "key": true },
+          { "type": "it", "it": "l'albero → gli alberi", "ko": "(그) 나무 → (그) 나무들", "cites": [1, 6], "key": true },
+          { "type": "terms", "items": [
+            { "it": "i cani", "ko": "(그) 개들" },
+            { "it": "i libri", "ko": "(그) 책들" },
+            { "it": "gli studenti", "ko": "(그) 학생들" },
+            { "it": "gli zaini", "ko": "(그) 배낭들" },
+            { "it": "gli alberi", "ko": "(그) 나무들" },
+            { "it": "gli uomini", "ko": "(그) 남자들, 사람들" },
+            { "it": "le case", "ko": "(그) 집들" }
+          ], "cites": [1, 4, 6, 12, 22, 14, 15, 17, 18, 13] }
+        ]
+      },
+      {
+        "heading": "Un, uno, una, un' — 부정관사",
+        "blocks": [
+          { "type": "p", "text": "남성 부정관사는 **un**과 **uno**예요. **lo**를 쓰는 첫 글자(s+자음, z, gn, ps, x …) 앞에서는 **uno**, 나머지 자음과 **모음** 앞에서는 **un**을 써요 (uno studente, un cane, un elefante).", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "p", "text": "여성 부정관사는 **una**예요. 모음 앞에서는 **un'**이 돼요 (un'idea, un'oca). 반모음 i 앞에서는 una를 그대로 써요 (una iena).", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "p", "text": "헷갈리기 쉬운 점: 남성 **un** 뒤에는 모음이 와도 **아포스트로피를 붙이지 않아요**. 트레카니는 이것을 모음 생략이 아니라 **troncamento**(끝 잘림)라고 설명해요. 그래서 트레카니는 남성 명사에 쓴 *un'altare와, 여성 명사에 아포스트로피 없이 쓴 *un oca를 둘 다 \"errori gravissimi\"(아주 큰 잘못)라고 해요.", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "it", "it": "un elefante, un'oca", "ko": "코끼리 한 마리(남성), 거위 한 마리(여성)", "cites": [1, 2], "key": true },
+          { "type": "it", "it": "Davanti a vocale si scrive un al maschile e un' al femminile.", "ko": "모음 앞에서 남성은 un, 여성은 un'으로 써요.", "cites": [1, 2, 3], "key": true },
+          { "type": "terms", "items": [
+            { "it": "un cane", "ko": "개 한 마리" },
+            { "it": "un elefante", "ko": "코끼리 한 마리" },
+            { "it": "uno studente", "ko": "학생 한 명" },
+            { "it": "una casa", "ko": "집 한 채" },
+            { "it": "un'idea", "ko": "생각 하나" },
+            { "it": "un'oca", "ko": "거위 한 마리" }
+          ], "cites": [1, 2, 4, 12, 21, 14, 13, 19, 20] }
+        ]
+      },
+      {
+        "heading": "Il plurale dell'indeterminativo — 부정관사의 복수: dei, degli, delle",
+        "blocks": [
+          { "type": "p", "text": "이탈리아어에는 진짜 **복수 부정관사가 없어요**. 그 대신 **부분 관사**(articolo partitivo)의 복수형 **dei, degli, delle**를 써요. 이 형태들은 di와 정관사가 합쳐진 것이에요: di + i = dei, di + gli = degli, di + le = delle.", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "it", "it": "un cane → dei cani", "ko": "개 한 마리 → 개 몇 마리", "cites": [1, 3], "key": true },
+          { "type": "terms", "items": [
+            { "it": "dei (di + i)", "ko": "몇몇의 — 남성 복수 (i를 쓰는 명사)" },
+            { "it": "degli (di + gli)", "ko": "몇몇의 — 남성 복수 (gli를 쓰는 명사)" },
+            { "it": "delle (di + le)", "ko": "몇몇의 — 여성 복수" }
+          ], "cites": [1, 2, 3, 4] }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          { "type": "p", "text": "문제와 보기를 이탈리아어로 냈어요. 답을 고른 뒤 **정답과 풀이**를 눌러 확인하세요.", "cites": [3] },
+          { "type": "quiz", "lang": "it", "q": "Quale articolo va davanti a «zaino»?", "choices": ["il", "lo", "la", "l'", "i"], "answer": 2, "explain": "zaino(배낭)는 **z**로 시작하는 남성 단수 명사라서 정관사 **lo**를 써요: lo zaino.", "cites": [1, 3, 15] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «___ amica»", "choices": ["le", "il", "l'", "lo", "uno"], "answer": 3, "explain": "amica(친구, 여자)는 **모음**으로 시작하는 여성 단수 명사라서 la가 줄어든 **l'**을 써요: l'amica.", "cites": [1, 3, 16] },
+          { "type": "quiz", "lang": "it", "q": "Qual è il plurale di «lo studente»?", "choices": ["i studenti", "gli studenti", "le studenti", "lo studenti", "il studenti"], "answer": 2, "explain": "단수에서 **lo**를 쓰는 남성 명사는 복수에서 **gli**를 써요: lo studente → **gli studenti**.", "cites": [4, 6] },
+          { "type": "quiz", "lang": "it", "q": "Quale forma è corretta?", "choices": ["un oca", "uno oca", "un'oca", "lo oca", "il oca"], "answer": 3, "explain": "oca(거위)는 모음으로 시작하는 **여성** 명사라서 una가 줄어든 **un'**을 써요: **un'oca**. 트레카니는 아포스트로피 없는 un oca를 큰 잘못이라고 해요.", "cites": [1, 2, 20] },
+          { "type": "quiz", "lang": "it", "q": "Quale forma è corretta per «elefante» (maschile)?", "choices": ["un elefante", "un'elefante", "uno elefante", "una elefante", "lo elefante"], "answer": 1, "explain": "elefante(코끼리)는 모음으로 시작하는 **남성** 명사예요. 남성은 모음 앞에서도 아포스트로피 없이 **un**을 써요: **un elefante**.", "cites": [1, 2, 21] }
+        ]
+      }
+    ],
+    "sources": [
+      { "n": 1, "url": "https://www.treccani.it/enciclopedia/articolo_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — articolo (Nicola Grandi, 2010)" },
+      { "n": 2, "url": "https://it.wikipedia.org/wiki/Articolo_(linguistica)", "title": "Wikipedia (it) — Articolo (linguistica)" },
+      { "n": 3, "url": "https://it.wikipedia.org/wiki/Grammatica_italiana", "title": "Wikipedia (it) — Grammatica italiana" },
+      { "n": 4, "url": "https://en.wikipedia.org/wiki/Italian_grammar", "title": "Wikipedia (en) — Italian grammar" },
+      { "n": 5, "url": "https://en.wiktionary.org/wiki/lo", "title": "Wiktionary — lo" },
+      { "n": 6, "url": "https://en.wiktionary.org/wiki/gli", "title": "Wiktionary — gli" },
+      { "n": 7, "url": "https://en.wiktionary.org/wiki/articolo", "title": "Wiktionary — articolo" },
+      { "n": 8, "url": "https://en.wiktionary.org/wiki/determinativo", "title": "Wiktionary — determinativo" },
+      { "n": 9, "url": "https://en.wiktionary.org/wiki/indeterminativo", "title": "Wiktionary — indeterminativo" },
+      { "n": 10, "url": "https://en.wiktionary.org/wiki/vocale", "title": "Wiktionary — vocale" },
+      { "n": 11, "url": "https://en.wiktionary.org/wiki/consonante", "title": "Wiktionary — consonante" },
+      { "n": 12, "url": "https://en.wiktionary.org/wiki/cane", "title": "Wiktionary — cane" },
+      { "n": 13, "url": "https://en.wiktionary.org/wiki/casa", "title": "Wiktionary — casa" },
+      { "n": 14, "url": "https://en.wiktionary.org/wiki/studente", "title": "Wiktionary — studente" },
+      { "n": 15, "url": "https://en.wiktionary.org/wiki/zaino", "title": "Wiktionary — zaino" },
+      { "n": 16, "url": "https://en.wiktionary.org/wiki/amico", "title": "Wiktionary — amico" },
+      { "n": 17, "url": "https://en.wiktionary.org/wiki/albero", "title": "Wiktionary — albero" },
+      { "n": 18, "url": "https://en.wiktionary.org/wiki/uomo", "title": "Wiktionary — uomo" },
+      { "n": 19, "url": "https://en.wiktionary.org/wiki/idea", "title": "Wiktionary — idea" },
+      { "n": 20, "url": "https://en.wiktionary.org/wiki/oca", "title": "Wiktionary — oca" },
+      { "n": 21, "url": "https://en.wiktionary.org/wiki/elefante", "title": "Wiktionary — elefante" },
+      { "n": 22, "url": "https://en.wiktionary.org/wiki/libro", "title": "Wiktionary — libro" }
+    ],
+    "written": "2026-12-02",
+    "checked": "2026-12-02"
   }
 ]
