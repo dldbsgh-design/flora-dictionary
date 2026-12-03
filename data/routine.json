@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "minutes": "5–10분 (자료마다 달라요)",
   "cautions": [
     {
@@ -68,6 +68,12 @@
       ]
     },
     {
+      "text": "아래 음높이 맞추기는 음악을 공부하는 학생을 위한 청음 교재 『Foundations of Aural Skills』에서 왔어요. 소리를 켜기 전에 볼륨이 너무 크지 않은지 먼저 확인하고, 내 목소리에 편한 높이에서 해요. 다른 옥타브로 맞춰도 괜찮아요. 교재는 건강하지 않게 노래하고 있는 것 같으면 기초 발성 기법을 먼저 살펴보고, 개인적으로 조언해 줄 수 있는 사람에게 레슨을 한두 번 받아 보는 것도 도움이 될 수 있다고 해요.",
+      "cites": [
+        11
+      ]
+    },
+    {
       "text": "쉰 목소리나 목소리 피로 같은 변화가 2주보다 오래가거나 목소리에 문제가 있다고 생각되면, 혼자 판단하지 말고 의사(이비인후과)나 언어치료사를 찾아요.",
       "cites": [
         3,
@@ -106,6 +112,16 @@
         2
       ],
       "from": "how-voice-works"
+    },
+    {
+      "slot": "음정",
+      "title": "맑은 음에 맞춰 한 음 함께 내기",
+      "how": "음 발생기를 열고 내 목소리로 편하게 낼 수 있는 높이의 음을 하나 골라요. 볼륨이 너무 크지 않은지 확인한 뒤 소리를 켜고 잘 들어요. 그 음에 맞춰 노래하거나 허밍하는 내 모습을 먼저 머릿속으로 그려 보고, 들리는 소리와 가장 잘 어울릴 모음을 하나 골라요. 깊고 차분하게 숨을 들이쉬고 고른 모음으로 그 음을 내면서, 내 음과 들리는 음이 맞는지 살피고 최대한 가깝게 맞춰요. 모음을 바꿔 봐도 되고, 숨이 필요하면 쉬어요. 어렵다면 진동수를 조절하는 막대가 있는 음 발생기로, 내가 내는 음에 막대를 천천히 맞추는 앞 단계 연습부터 해요.",
+      "amount": "교재에 정해진 횟수나 시간은 없어요. 숨이 필요하면 쉬어요.",
+      "cites": [
+        11
+      ],
+      "from": "pitch-matching"
     },
     {
       "slot": "마무리",
@@ -168,6 +184,11 @@
       "n": 10,
       "url": "https://www.ncic.nhs.uk/patients-visitors/patient-information-leaflets/speech-language-neck-shoulder-exercises",
       "title": "Speech & Language: Neck and shoulder exercises — North Cumbria Integrated Care NHS"
+    },
+    {
+      "n": 11,
+      "url": "https://uen.pressbooks.pub/auralskills/chapter/matching-pitch-and-tuning/",
+      "title": "Matching Pitch and Tuning — Foundations of Aural Skills (Chenette, 2022, CC BY-SA)"
     }
   ]
 }
