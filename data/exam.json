@@ -4443,5 +4443,616 @@
     ],
     "written": "2026-12-01",
     "checked": "2026-12-01"
+  },
+  {
+    "id": "gk-geografia-italia",
+    "no": 4,
+    "subject": "일반 상식",
+    "stage": "입문",
+    "title": "이탈리아 지리 — confini, regioni, Po, Monte Bianco, Garda, Etna",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "gk-costituzione-istituzioni",
+      "gk-unione-europea"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학교 페이지는 일반 상식 영역이 학교에서 배우는 여러 과목과 오늘날의 역사·기술·과학·정치·사회에 관한 상식을 묻는다고 적었어요. 지난 글들에서 이탈리아의 헌법과 유럽 연합을 봤죠. 이번에는 이탈리아라는 나라의 **땅**(geografia)을 봐요. 이웃 나라, 바다, 산, 강, 호수, 섬, 그리고 지역(regioni)이에요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "text": "높이·길이·넓이 같은 숫자는 출처마다 조금씩 다를 수 있어요. 다를 때는 그렇다고 적었어요. 인구는 **2026-12-03**에 확인한 내용이에요.",
+            "cites": [
+              10,
+              11,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Confini e mari — 국경과 바다",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아는 북쪽에서 **알프스**(Alpi)로 유럽 대륙과 이어져요. 서쪽에서 동쪽 차례로 **프랑스**(Francia), **스위스**(Svizzera), **오스트리아**(Austria), **슬로베니아**(Slovenia)와 국경(confine)을 맞대요.",
+            "cites": [
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'Italia confina con Francia, Svizzera, Austria e Slovenia.",
+            "ko": "이탈리아는 프랑스, 스위스, 오스트리아, 슬로베니아와 국경을 맞대요.",
+            "cites": [
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "작은 나라 **산마리노**(San Marino)와 **바티칸 시국**(Città del Vaticano)은 이탈리아 땅 안에 있지만 이탈리아가 아닌 다른 나라예요.",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "반도(penisola)는 지중해(Mediterraneo)로 뻗어 있고, 네 바다가 둘러싸요. **리구리아해**(mar Ligure), **티레니아해**(mar Tirreno), **이오니아해**(mar Ionio), **아드리아해**(mar Adriatico)예요. 아드리아해는 반도의 동쪽, 티레니아해는 서쪽에 있어요.",
+            "cites": [
+              3,
+              4,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이탈리아 공화국의 넓이는 **302 073 km²**이고, 땅은 언덕(41,6%)이 가장 많고, 그다음이 산(35,2%), 평야(23,2%) 순서예요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tre parti e 20 regioni — 세 부분과 20개 주",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 지리적으로(geograficamente) 이탈리아를 세 부분으로 나눠요. 알프스 쪽의 **대륙 부분**(Italia continentale), 그 남쪽의 **반도 부분**(Italia peninsulare), 그리고 **섬 부분**(Italia insulare)이에요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "헌법은 **20개 주**(Regioni)를 하나하나 이름으로 정해요. 그중 **5개**는 '특별 자치법'(statuto speciale)에 따라 특별한 형태와 조건의 자치를 누려요(헌법 제116조). **프리울리베네치아줄리아, 사르데냐, 시칠리아, 트렌티노알토아디제, 발레다오스타**예요. 나머지 15개는 보통 자치법(statuto ordinario)을 따라요.",
+            "cites": [
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Le regioni italiane sono 20: 15 a statuto ordinario e 5 a statuto speciale.",
+            "ko": "이탈리아의 주는 20개예요. 15개는 보통 자치법, 5개는 특별 자치법을 따라요.",
+            "cites": [
+              6,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "헌법에 '**로마**는 공화국의 수도다'라고 적혀 있어요. 이탈리아어 위키백과에 따르면 로마는 **1871년**에 이탈리아의 수도가 되었어요.",
+            "cites": [
+              5,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Roma è la capitale della Repubblica.",
+            "ko": "로마는 공화국의 수도예요. (헌법 문장 그대로)",
+            "cites": [
+              5,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "ISTAT(이탈리아 통계청)에 따르면 **2026년 1월 1일** 인구는 **약 5,894만 명**이에요(잠정 수치, 2026-12-03 확인). 이탈리아어 위키백과는 이탈리아가 유럽 연합에서 독일과 프랑스 다음으로 사람이 많은 **세 번째** 나라라고 적었어요.",
+            "cites": [
+              7,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Montagne — 산",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**몽블랑**(Monte Bianco, 프랑스어 Mont Blanc)은 **알프스에서 가장 높은 산**이고, 이탈리아에서 가장 높은 곳이에요. 이탈리아의 발레다오스타(Valle d'Aosta)와 프랑스 사이에 있어요.",
+            "cites": [
+              11,
+              10,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "높이는 출처마다 달라요. 트레카니 백과사전은 **4810 m**, 이탈리아어 위키백과의 「이탈리아 지리」 글은 4810,90 m로 적었어요. 이탈리아어 위키백과의 「몽블랑」 글은 측정한 해마다 높이가 달랐다고 적고, 2025년 12월 측정값을 **4807,3 m**로 적었어요. 그러니 '약 4800 m'로 기억하면 돼요.",
+            "cites": [
+              11,
+              2,
+              10
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Il Monte Bianco è la montagna più alta delle Alpi.",
+            "ko": "몽블랑은 알프스에서 가장 높은 산이에요.",
+            "cites": [
+              10,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 **아펜니노산맥**(Appennini)은 리구리아에서 시칠리아까지 반도 전체를 따라 이어지고, 가장 높은 봉우리는 아브루초(Abruzzo)의 **그란사소**(Gran Sasso, 2912 m)예요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Fiumi e laghi — 강과 호수",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**포강**(Po)은 이탈리아에서 가장 긴 강으로, 길이는 **652 km**예요. 피에몬테의 **몬비소산**(Monviso)에서 시작해 포 평야(Pianura Padana)를 서쪽에서 동쪽으로 가로질러 **아드리아해**로 흘러 들어가요.",
+            "cites": [
+              8,
+              9,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Po è il fiume più lungo d'Italia: è lungo 652 km.",
+            "ko": "포강은 이탈리아에서 가장 긴 강이에요. 길이는 652 km예요.",
+            "cites": [
+              8,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 포강은 바다에 닿는 곳에서 큰 **삼각주**(delta)를 이루고, 로마를 흐르는 **테베레강**(Tevere, 405 km)은 이탈리아에서 세 번째로 긴 강이에요.",
+            "cites": [
+              8,
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**가르다 호수**(Lago di Garda)는 이탈리아에서 **가장 큰 호수**예요. 넓이는 약 **370 km²**이고, 롬바르디아·베네토·트렌티노알토아디제 세 주 사이에 있어요. 옛 이름은 베나코(Benaco)예요.",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Lago di Garda è il lago più grande d'Italia.",
+            "ko": "가르다 호수는 이탈리아에서 가장 큰 호수예요.",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Isole e vulcani — 섬과 화산",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**시칠리아**(Sicilia)는 **지중해에서 가장 큰 섬**이에요. 두 번째로 큰 섬은 **사르데냐**(Sardegna)예요. 이탈리아어 위키백과에 따르면 넓이는 시칠리아 25 707 km², 사르데냐 24 090 km²예요.",
+            "cites": [
+              14,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Sicilia è l'isola più grande del Mediterraneo.",
+            "ko": "시칠리아는 지중해에서 가장 큰 섬이에요.",
+            "cites": [
+              14,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "시칠리아 동쪽 해안에 있는 **에트나산**(Etna)은 **유럽에서 가장 높은 활화산**(vulcano attivo)이에요. 다른 이름은 몬지벨로(Mongibello)예요.",
+            "cites": [
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'Etna è il più alto vulcano attivo d'Europa.",
+            "ko": "에트나산은 유럽에서 가장 높은 활화산이에요.",
+            "cites": [
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 에트나산은 **2013년**에 유네스코(UNESCO) 세계 유산이 되었어요.",
+            "cites": [
+              16
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이 밖에 유명한 화산으로 나폴리 가까이의 **베수비오산**(Vesuvio), 에올리에 제도의 **스트롬볼리**(Stromboli)와 불카노(Vulcano)가 있어요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "confine (남성)",
+                "ko": "국경, 경계"
+              },
+              {
+                "it": "mare (남성)",
+                "ko": "바다"
+              },
+              {
+                "it": "penisola (여성)",
+                "ko": "반도"
+              },
+              {
+                "it": "pianura (여성)",
+                "ko": "평야, 평지"
+              },
+              {
+                "it": "regione (여성)",
+                "ko": "지방, 지역; (이탈리아의) 주"
+              },
+              {
+                "it": "capoluogo (남성)",
+                "ko": "주·도의 중심 도시 (capoluogo di regione = 주도)"
+              }
+            ],
+            "cites": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              6
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "monte (남성)",
+                "ko": "산"
+              },
+              {
+                "it": "fiume (남성)",
+                "ko": "강"
+              },
+              {
+                "it": "lago (남성)",
+                "ko": "호수"
+              },
+              {
+                "it": "isola (여성)",
+                "ko": "섬"
+              },
+              {
+                "it": "vulcano (남성)",
+                "ko": "화산"
+              }
+            ],
+            "cites": [
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "문제와 보기를 이탈리아어로 냈어요. 학교 페이지에 따르면 시험은 객관식(risposta multipla)이에요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Qual è il fiume più lungo d'Italia?",
+            "choices": [
+              "Il Po",
+              "Il Tevere",
+              "L'Arno",
+              "L'Adige",
+              "Il Piave"
+            ],
+            "answer": 1,
+            "explain": "이탈리아에서 가장 긴 강(fiume più lungo)은 **포강**(Po), 652 km예요. 로마를 흐르는 테베레강(Tevere)은 405 km로 세 번째예요.",
+            "cites": [
+              8,
+              9,
+              2
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quante sono le regioni italiane?",
+            "choices": [
+              "15",
+              "18",
+              "20",
+              "21",
+              "27"
+            ],
+            "answer": 3,
+            "explain": "이탈리아의 주(regioni)는 **20개**예요. 15개는 보통 자치법, 5개는 특별 자치법(statuto speciale)을 따라요.",
+            "cites": [
+              5,
+              6
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Qual è il lago più grande d'Italia?",
+            "choices": [
+              "Il Lago Maggiore",
+              "Il Lago di Como",
+              "Il Lago Trasimeno",
+              "Il Lago di Garda",
+              "Il Lago d'Iseo"
+            ],
+            "answer": 4,
+            "explain": "이탈리아에서 가장 큰 호수(lago più grande)는 **가르다 호수**(Lago di Garda), 약 370 km²예요.",
+            "cites": [
+              12,
+              13
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale di questi paesi NON confina con l'Italia?",
+            "choices": [
+              "Francia",
+              "Svizzera",
+              "Austria",
+              "Slovenia",
+              "Germania"
+            ],
+            "answer": 5,
+            "explain": "이탈리아와 국경을 맞대는(confina) 나라는 프랑스·스위스·오스트리아·슬로베니아예요. **독일**(Germania)은 이탈리아와 국경을 맞대지 않아요.",
+            "cites": [
+              3,
+              4
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Qual è il più alto vulcano attivo d'Europa?",
+            "choices": [
+              "Il Vesuvio",
+              "L'Etna",
+              "Lo Stromboli",
+              "Vulcano",
+              "Il Monte Bianco"
+            ],
+            "answer": 2,
+            "explain": "유럽에서 가장 높은 활화산(vulcano attivo)은 시칠리아의 **에트나산**(Etna)이에요. 몽블랑(Monte Bianco)은 화강암으로 된 산(massiccio granitico)으로, 알프스에서 가장 높은 산이에요.",
+            "cites": [
+              15,
+              16,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/in-cosa-consiste-il-told-e-come-prepararsi",
+        "title": "Politecnico di Milano — TOLD Design: struttura, contenuti e preparazione (2026/27)"
+      },
+      {
+        "n": 2,
+        "url": "https://it.wikipedia.org/wiki/Geografia_dell%27Italia",
+        "title": "Wikipedia (italiano) — Geografia dell'Italia"
+      },
+      {
+        "n": 3,
+        "url": "https://it.wikipedia.org/wiki/Italia",
+        "title": "Wikipedia (italiano) — Italia"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/enciclopedia/italia/",
+        "title": "Treccani Enciclopedia — Italia"
+      },
+      {
+        "n": 5,
+        "url": "https://www.cortecostituzionale.it/documenti/download/pdf/Costituzione_della_Repubblica_italiana.pdf",
+        "title": "Corte costituzionale — Costituzione della Repubblica italiana (artt. 114, 116, 131)"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Regioni_d%27Italia",
+        "title": "Wikipedia (italiano) — Regioni d'Italia"
+      },
+      {
+        "n": 7,
+        "url": "https://www.istat.it/comunicato-stampa/indicatori-demografici-anno-2025/",
+        "title": "Istat — Indicatori demografici, anno 2025 (2026-12-03 확인)"
+      },
+      {
+        "n": 8,
+        "url": "https://it.wikipedia.org/wiki/Po",
+        "title": "Wikipedia (italiano) — Po"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/po/",
+        "title": "Treccani Enciclopedia — Po"
+      },
+      {
+        "n": 10,
+        "url": "https://it.wikipedia.org/wiki/Monte_Bianco",
+        "title": "Wikipedia (italiano) — Monte Bianco"
+      },
+      {
+        "n": 11,
+        "url": "https://www.treccani.it/enciclopedia/monte-bianco/",
+        "title": "Treccani Enciclopedia — Bianco, Monte"
+      },
+      {
+        "n": 12,
+        "url": "https://it.wikipedia.org/wiki/Lago_di_Garda",
+        "title": "Wikipedia (italiano) — Lago di Garda"
+      },
+      {
+        "n": 13,
+        "url": "https://www.italia.it/it/italia/lago-di-garda",
+        "title": "Italia.it (ENIT, Ministero del Turismo) — Lago di Garda"
+      },
+      {
+        "n": 14,
+        "url": "https://www.treccani.it/enciclopedia/sicilia_(Enciclopedia-Italiana)/",
+        "title": "Treccani Enciclopedia Italiana — Sicilia"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/Etna",
+        "title": "Wikipedia (italiano) — Etna"
+      },
+      {
+        "n": 16,
+        "url": "https://www.treccani.it/enciclopedia/etna/",
+        "title": "Treccani Enciclopedia — Etna"
+      },
+      {
+        "n": 17,
+        "url": "https://en.wiktionary.org/wiki/confine",
+        "title": "Wiktionary — confine"
+      },
+      {
+        "n": 18,
+        "url": "https://en.wiktionary.org/wiki/mare",
+        "title": "Wiktionary — mare"
+      },
+      {
+        "n": 19,
+        "url": "https://en.wiktionary.org/wiki/penisola",
+        "title": "Wiktionary — penisola"
+      },
+      {
+        "n": 20,
+        "url": "https://en.wiktionary.org/wiki/pianura",
+        "title": "Wiktionary — pianura"
+      },
+      {
+        "n": 21,
+        "url": "https://en.wiktionary.org/wiki/regione",
+        "title": "Wiktionary — regione"
+      },
+      {
+        "n": 22,
+        "url": "https://en.wiktionary.org/wiki/capoluogo",
+        "title": "Wiktionary — capoluogo"
+      },
+      {
+        "n": 23,
+        "url": "https://en.wiktionary.org/wiki/monte",
+        "title": "Wiktionary — monte"
+      },
+      {
+        "n": 24,
+        "url": "https://en.wiktionary.org/wiki/fiume",
+        "title": "Wiktionary — fiume"
+      },
+      {
+        "n": 25,
+        "url": "https://en.wiktionary.org/wiki/lago",
+        "title": "Wiktionary — lago"
+      },
+      {
+        "n": 26,
+        "url": "https://en.wiktionary.org/wiki/isola",
+        "title": "Wiktionary — isola"
+      },
+      {
+        "n": 27,
+        "url": "https://en.wiktionary.org/wiki/vulcano",
+        "title": "Wiktionary — vulcano"
+      }
+    ],
+    "written": "2026-12-03",
+    "checked": "2026-12-03"
   }
 ]
