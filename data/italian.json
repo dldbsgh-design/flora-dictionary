@@ -4100,5 +4100,775 @@
       "https://ssharoff.github.io/kelly/it_m3.xls"
     ],
     "checked": "2026-11-28"
+  },
+  {
+    "id": "matita",
+    "name": "matita",
+    "ipa": "maˈti.ta",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "matite",
+    "meanings": [
+      "연필"
+    ],
+    "note": "Wiktionary는 비슷한 말로 lapis를 든다.",
+    "topics": [
+      "재료와 도구"
+    ],
+    "level": "A1",
+    "related": [
+      "disegnare",
+      "gomma"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/matita/",
+      "https://en.wiktionary.org/wiki/matita",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "penna",
+    "name": "penna",
+    "ipa": "ˈpen.na",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "penne",
+    "meanings": [
+      "깃털",
+      "펜"
+    ],
+    "note": "요리에서는 복수형 penne가 파스타의 한 종류를 가리킨다고 Wiktionary에 나와 있다.",
+    "topics": [
+      "재료와 도구"
+    ],
+    "level": "A1",
+    "related": [
+      "matita",
+      "scrivere"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/penna/",
+      "https://en.wiktionary.org/wiki/penna",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "pennello",
+    "name": "pennello",
+    "ipa": "penˈnɛl.lo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "pennelli",
+    "meanings": [
+      "붓, 솔"
+    ],
+    "topics": [
+      "재료와 도구",
+      "그리기"
+    ],
+    "level": "A1",
+    "related": [
+      "dipingere",
+      "colore"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/pennello1/",
+      "https://en.wiktionary.org/wiki/pennello",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "gomma",
+    "name": "gomma",
+    "ipa": "ˈɡom.ma",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "gomme",
+    "meanings": [
+      "고무",
+      "지우개",
+      "타이어"
+    ],
+    "topics": [
+      "재료와 도구"
+    ],
+    "level": "A1",
+    "related": [
+      "matita"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/gomma/",
+      "https://en.wiktionary.org/wiki/gomma",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "forbici",
+    "name": "forbici",
+    "ipa": "ˈfɔr.bi.t͡ʃi",
+    "pos": "명사",
+    "gender": "여성",
+    "meanings": [
+      "가위"
+    ],
+    "note": "보통 복수형으로 쓴다. 가위 한 자루는 un paio di forbici. Treccani에 따르면 단수 forbice는 옛말이나 지역 말이다.",
+    "topics": [
+      "재료와 도구"
+    ],
+    "level": "A1",
+    "related": [
+      "strumento"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/forbice/",
+      "https://en.wiktionary.org/wiki/forbici",
+      "https://en.wiktionary.org/wiki/forbice",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "colla",
+    "name": "colla",
+    "ipa": "ˈkɔl.la",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "colle",
+    "meanings": [
+      "풀, 접착제"
+    ],
+    "topics": [
+      "재료와 도구"
+    ],
+    "level": "A1",
+    "related": [
+      "carta",
+      "legno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/colla1/",
+      "https://en.wiktionary.org/wiki/colla",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "righello",
+    "name": "righello",
+    "ipa": "riˈɡɛl.lo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "righelli",
+    "meanings": [
+      "자"
+    ],
+    "note": "Treccani는 각이 진 막대 모양의 자(riga의 한 종류)로, 그림 작업보다 사무에서 직선을 긋는 데 더 자주 쓴다고 설명한다.",
+    "topics": [
+      "재료와 도구",
+      "기하"
+    ],
+    "level": "A1",
+    "related": [
+      "linea",
+      "compasso"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/righello/",
+      "https://en.wiktionary.org/wiki/righello",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "compasso",
+    "name": "compasso",
+    "ipa": "komˈpas.so",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "compassi",
+    "meanings": [
+      "(원을 그리는) 컴퍼스"
+    ],
+    "topics": [
+      "재료와 도구",
+      "기하"
+    ],
+    "level": "A1",
+    "related": [
+      "righello",
+      "angolo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/compasso/",
+      "https://en.wiktionary.org/wiki/compasso",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "libro",
+    "name": "libro",
+    "ipa": "ˈli.bro",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "libri",
+    "meanings": [
+      "책"
+    ],
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "leggere",
+      "quaderno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/libro/",
+      "https://en.wiktionary.org/wiki/libro",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "quaderno",
+    "name": "quaderno",
+    "ipa": "kwaˈdɛr.no",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "quaderni",
+    "meanings": [
+      "공책"
+    ],
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "libro",
+      "scrivere"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/quaderno/",
+      "https://en.wiktionary.org/wiki/quaderno",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "zaino",
+    "name": "zaino",
+    "ipa": "ˈd͡zaj.no",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "zaini",
+    "meanings": [
+      "배낭, 책가방"
+    ],
+    "examples": [
+      {
+        "it": "Sta portando uno zaino sulla schiena.",
+        "ko": "그녀는 등에 배낭을 메고 있다."
+      }
+    ],
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "libro",
+      "quaderno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/zaino2/",
+      "https://en.wiktionary.org/wiki/zaino",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "lavagna",
+    "name": "lavagna",
+    "ipa": "laˈvaɲ.ɲa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "lavagne",
+    "meanings": [
+      "칠판",
+      "점판암"
+    ],
+    "examples": [
+      {
+        "it": "La professoressa scrive sulla lavagna.",
+        "ko": "선생님이 칠판에 쓴다."
+      }
+    ],
+    "note": "지금은 플라스틱으로 된 것도 있다고 Treccani에 나와 있다. 화이트보드는 Wiktionary에 lavagna bianca로 나온다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "scrivere"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/lavagna/",
+      "https://en.wiktionary.org/wiki/lavagna",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "sedia",
+    "name": "sedia",
+    "ipa": "ˈsɛ.dja",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "sedie",
+    "meanings": [
+      "의자"
+    ],
+    "topics": [
+      "학교",
+      "집"
+    ],
+    "level": "A1",
+    "related": [
+      "tavolo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/sedia/",
+      "https://en.wiktionary.org/wiki/sedia",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "tavolo",
+    "name": "tavolo",
+    "ipa": "ˈta.vo.lo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "tavoli",
+    "meanings": [
+      "탁자, 책상"
+    ],
+    "note": "Treccani에 따르면 식탁은 보통 tavola라고 한다.",
+    "topics": [
+      "학교",
+      "집"
+    ],
+    "level": "A1",
+    "related": [
+      "sedia"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/tavolo/",
+      "https://en.wiktionary.org/wiki/tavolo",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "insegnante",
+    "name": "insegnante",
+    "ipa": "in.seɲˈɲan.te",
+    "pos": "명사",
+    "meanings": [
+      "가르치는 사람, 교사"
+    ],
+    "note": "남성과 여성의 꼴이 같다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "professore"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/insegnante/",
+      "https://en.wiktionary.org/wiki/insegnante",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "professore",
+    "name": "professore",
+    "ipa": "pro.fesˈso.re",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "professori",
+    "meanings": [
+      "(중·고등학교나 대학의) 선생, 교수"
+    ],
+    "note": "여성형은 professoressa.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "insegnante"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/professore/",
+      "https://en.wiktionary.org/wiki/professore",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "primavera",
+    "name": "primavera",
+    "ipa": "pri.maˈvɛ.ra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "primavere",
+    "meanings": [
+      "봄"
+    ],
+    "topics": [
+      "시간"
+    ],
+    "level": "A1",
+    "related": [
+      "estate",
+      "inverno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/primavera/",
+      "https://en.wiktionary.org/wiki/primavera",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "estate",
+    "name": "estate",
+    "ipa": "esˈta.te",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "estati",
+    "meanings": [
+      "여름"
+    ],
+    "topics": [
+      "시간"
+    ],
+    "level": "A1",
+    "related": [
+      "primavera",
+      "autunno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/estate/",
+      "https://en.wiktionary.org/wiki/estate",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "autunno",
+    "name": "autunno",
+    "ipa": "awˈtun.no",
+    "pos": "명사",
+    "gender": "남성",
+    "meanings": [
+      "가을"
+    ],
+    "topics": [
+      "시간"
+    ],
+    "level": "A1",
+    "related": [
+      "estate",
+      "inverno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/autunno/",
+      "https://en.wiktionary.org/wiki/autunno",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "inverno",
+    "name": "inverno",
+    "ipa": "inˈvɛr.no",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "inverni",
+    "meanings": [
+      "겨울"
+    ],
+    "topics": [
+      "시간"
+    ],
+    "level": "A1",
+    "related": [
+      "autunno",
+      "primavera"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/inverno/",
+      "https://en.wiktionary.org/wiki/inverno",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "testa",
+    "name": "testa",
+    "ipa": "ˈtɛs.ta",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "teste",
+    "meanings": [
+      "머리"
+    ],
+    "topics": [
+      "몸"
+    ],
+    "level": "A1",
+    "related": [
+      "occhio",
+      "mano"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/testa1/",
+      "https://en.wiktionary.org/wiki/testa",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "mano",
+    "name": "mano",
+    "ipa": "ˈma.no",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "mani",
+    "meanings": [
+      "손"
+    ],
+    "note": "-o로 끝나지만 여성명사이고 복수형은 mani다.",
+    "topics": [
+      "몸"
+    ],
+    "level": "A1",
+    "related": [
+      "testa",
+      "disegnare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/mano/",
+      "https://en.wiktionary.org/wiki/mano",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "occhio",
+    "name": "occhio",
+    "ipa": "ˈɔk.kjo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "occhi",
+    "meanings": [
+      "눈"
+    ],
+    "topics": [
+      "몸"
+    ],
+    "level": "A1",
+    "related": [
+      "vedere",
+      "testa"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/occhio/",
+      "https://en.wiktionary.org/wiki/occhio",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "architetto",
+    "name": "architetto",
+    "ipa": "ar.kiˈtet.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "architetti",
+    "meanings": [
+      "건축가"
+    ],
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "artista"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/architetto/",
+      "https://en.wiktionary.org/wiki/architetto",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "pittore",
+    "name": "pittore",
+    "ipa": "pitˈto.re",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "pittori",
+    "meanings": [
+      "화가"
+    ],
+    "note": "여성형은 pittrice.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "dipingere",
+      "scultore"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/pittore/",
+      "https://en.wiktionary.org/wiki/pittore",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "scultore",
+    "name": "scultore",
+    "ipa": "skulˈto.re",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "scultori",
+    "meanings": [
+      "조각가"
+    ],
+    "note": "여성형은 scultrice.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "statua",
+      "pittore"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/scultore/",
+      "https://en.wiktionary.org/wiki/scultore",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "fotografo",
+    "name": "fotografo",
+    "ipa": "foˈtɔ.ɡra.fo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "fotografi",
+    "meanings": [
+      "사진가"
+    ],
+    "note": "여성형은 fotografa.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "immagine"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/fotografo/",
+      "https://en.wiktionary.org/wiki/fotografo",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "statua",
+    "name": "statua",
+    "ipa": "ˈsta.tu.a",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "statue",
+    "meanings": [
+      "조각상"
+    ],
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "scultore"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/statua/",
+      "https://en.wiktionary.org/wiki/statua",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "vaso",
+    "name": "vaso",
+    "ipa": "ˈva.zo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "vasi",
+    "meanings": [
+      "(여러 모양의) 그릇, 단지",
+      "꽃병"
+    ],
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "museo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/vaso/",
+      "https://en.wiktionary.org/wiki/vaso",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "medaglia",
+    "name": "medaglia",
+    "ipa": "meˈdaʎ.ʎa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "medaglie",
+    "meanings": [
+      "메달",
+      "(중세 이탈리아의) 동전"
+    ],
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "museo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/medaglia/",
+      "https://en.wiktionary.org/wiki/medaglia",
+      "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
+    ],
+    "checked": "2026-12-04"
   }
 ]
