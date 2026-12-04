@@ -2125,5 +2125,96 @@
     ],
     "written": "2026-12-02",
     "checked": "2026-12-02"
+  },
+  {
+    "id": "salone-mobile-reading",
+    "no": 5,
+    "subject": "이탈리아어 독해",
+    "stage": "입문",
+    "title": "살로네 델 모빌레 — 밀라노 가구 박람회 읽기",
+    "version": "TOLD 디자인 2026/27",
+    "needs": ["triennale-milano-reading"],
+    "sections": [
+      {
+        "heading": "Prima di leggere — 읽기 전에",
+        "blocks": [
+          { "type": "p", "text": "이번 지문은 밀라노의 **살로네 델 모빌레**(Salone del Mobile.Milano)예요. 공식 누리집은 이 행사가 1961년 밀라노에서 태어나 해마다 4월에 열린다고 소개하고, 이탈리아어 위키백과도 1961년 첫 회, 해마다 4월이라고 적어요.", "cites": [1, 2], "key": true },
+          { "type": "p", "text": "아래 지문은 살로네 공식 누리집, 푸오리살로네 누리집, 이탈리아어 위키백과의 내용을 쉬운 이탈리아어로 다시 쓴 거예요. 낱말을 먼저 훑어보고, 이탈리아어로 한 번 읽은 다음 한국어 뜻을 확인하세요.", "cites": [1, 2, 3, 4, 5] }
+        ]
+      },
+      {
+        "heading": "Parole nuove — 새 낱말",
+        "blocks": [
+          { "type": "terms", "items": [
+            { "it": "fiera", "ko": "박람회, 전시회" },
+            { "it": "arredo", "ko": "가구·실내 장식(을 통틀어)" },
+            { "it": "mobile (복수 mobili)", "ko": "가구" },
+            { "it": "nascere", "ko": "태어나다" },
+            { "it": "promuovere", "ko": "알리다, 장려하다" },
+            { "it": "esportazione", "ko": "수출" },
+            { "it": "edizione", "ko": "(행사의) 회, 판" },
+            { "it": "azienda", "ko": "회사, 기업" },
+            { "it": "svolgersi", "ko": "(행사가) 열리다, 진행되다" },
+            { "it": "quartiere", "ko": "구역, 지구" },
+            { "it": "evento", "ko": "행사, 일" }
+          ], "cites": [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] }
+        ]
+      },
+      {
+        "heading": "Il testo — 지문",
+        "blocks": [
+          { "type": "it", "it": "Il Salone del Mobile è una fiera dell'arredo, a Milano.", "ko": "살로네 델 모빌레는 밀라노에서 열리는 가구 박람회예요.", "cites": [1, 2], "key": true },
+          { "type": "it", "it": "Nasce a Milano nel 1961.", "ko": "1961년 밀라노에서 태어났어요.", "cites": [1, 2, 5], "key": true },
+          { "type": "it", "it": "Secondo il sito del Salone, nasce per promuovere le esportazioni italiane di mobili.", "ko": "살로네 누리집에 따르면, 이탈리아 가구 수출을 늘리려고 생겼어요.", "cites": [1] },
+          { "type": "it", "it": "Secondo Wikipedia, alla prima edizione, nel settembre 1961, partecipano 328 aziende.", "ko": "위키백과에 따르면, 1961년 9월 첫 회에는 회사 328곳이 참가해요.", "cites": [2] },
+          { "type": "it", "it": "Oggi il Salone si svolge ogni anno ad aprile.", "ko": "지금 살로네는 해마다 4월에 열려요.", "cites": [1, 2, 5], "key": true },
+          { "type": "it", "it": "Il Salone si svolge nel quartiere di Fiera Milano, a Rho.", "ko": "살로네는 로(Rho)에 있는 피에라 밀라노 전시 지구에서 열려요.", "cites": [1, 2, 5], "key": true },
+          { "type": "it", "it": "Secondo il sito del Salone, il SaloneSatellite nasce nel 1998 ed è dedicato ai designer under 35.", "ko": "살로네 누리집에 따르면, 살로네사텔리테는 1998년에 생겼고 35세 아래 디자이너를 위한 자리예요.", "cites": [3] },
+          { "type": "it", "it": "Negli stessi giorni ci sono molti eventi in diverse zone di Milano: è il Fuorisalone.", "ko": "같은 날들에 밀라노 곳곳에서 많은 행사가 열려요. 이것이 푸오리살로네예요.", "cites": [4, 5], "key": true },
+          { "type": "it", "it": "Il Fuorisalone nasce nei primi anni Ottanta.", "ko": "푸오리살로네는 1980년대 초에 생겨났어요.", "cites": [4, 5], "key": true }
+        ]
+      },
+      {
+        "heading": "Note sul testo — 지문 더 알기",
+        "blocks": [
+          { "type": "p", "text": "이탈리아어 위키백과에 따르면, 첫 회는 1961년 9월 24일 옛 박람회장(Fiera Campionaria)의 28·34관에서 열렸고, 328개 회사와 방문객 12,100명이 모였어요. 지금처럼 4월에 열리는 것과 달리 첫 회는 9월이었다는 점이 재미있어요.", "cites": [2] },
+          { "type": "p", "text": "살로네가 로(Rho)의 새 전시장으로 옮긴 해는 자료마다 달라요. 위키백과는 2005년부터라고 적고, 푸오리살로네 누리집은 2006년에 옮겼다고 적어요. 공식 누리집은 장소를 '로에 있는 피에라 밀라노 지구'라고만 적고, 언제부터인지는 적지 않아요. 그래서 지문에는 해를 넣지 않았어요.", "cites": [1, 2, 5] },
+          { "type": "p", "text": "fuori는 '밖'이라는 뜻이라, 푸오리살로네(Fuorisalone)라는 이름을 풀면 '살로네 밖'이 돼요. 위키백과는 이것이 박람회가 아니어서 어느 한 기관이 여는 행사가 아니라고 설명해요. 푸오리살로네 누리집은 해마다 4월에 살로네와 푸오리살로네가 함께 '밀라노 디자인 위크'를 이룬다고 적어요.", "cites": [4, 5, 17] },
+          { "type": "p", "text": "살로네사텔리테는 공식 누리집에 따르면 마르바 그리핀 윌셔(Marva Griffin Wilshire)가 만들었고, 그가 지금도 큐레이터예요. 이 내용은 다른 사이트에서 다시 확인하지 못해서 '누리집에 따르면'으로 적었어요.", "cites": [3] }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          { "type": "p", "text": "실제 시험처럼 **지문에 적힌 내용만으로** 답을 고르세요. 문제와 보기는 이탈리아어예요.", "cites": [1, 2] },
+          { "type": "quiz", "lang": "it", "q": "In che anno nasce il Salone del Mobile?", "choices": ["Nel 1923", "Nel 1961", "Nel 1980", "Nel 1998", "Nel 2005"], "answer": 2, "explain": "둘째 문장 \"Nasce a Milano **nel 1961**.\"에 답이 있어요. 1998은 살로네사텔리테가 생긴 해예요(일곱째 문장).", "cites": [1, 2, 5] },
+          { "type": "quiz", "lang": "it", "q": "Oggi, in che mese si svolge il Salone?", "choices": ["A gennaio", "Ad aprile", "A giugno", "A settembre", "A dicembre"], "answer": 2, "explain": "다섯째 문장 \"Oggi il Salone si svolge ogni anno **ad aprile**.\"에 답이 있어요. 9월(settembre)은 1961년 첫 회 때의 달이라 '오늘'의 답이 아니에요(넷째 문장).", "cites": [1, 2, 5] },
+          { "type": "quiz", "lang": "it", "q": "Secondo il testo, a chi è dedicato il SaloneSatellite?", "choices": ["Alle aziende straniere", "Ai designer under 35", "Ai visitatori di Rho", "Agli architetti di Milano", "Alle scuole di design"], "answer": 2, "explain": "일곱째 문장 \"…è dedicato **ai designer under 35**.\"에 답이 있어요. dedicato a는 '…를 위한'이에요.", "cites": [3] },
+          { "type": "quiz", "lang": "it", "q": "Secondo il sito del Salone, perché nasce il Salone?", "choices": ["Per vendere case", "Per promuovere le esportazioni italiane di mobili", "Per organizzare il Fuorisalone", "Per aprire un museo", "Per formare giovani architetti"], "answer": 2, "explain": "셋째 문장 \"…nasce **per promuovere le esportazioni italiane di mobili**.\"에 답이 있어요. per + 동사 원형은 '…하려고'예요.", "cites": [1] },
+          { "type": "quiz", "lang": "it", "q": "Secondo il testo, quale frase è vera?", "choices": ["Il Salone si svolge a Roma.", "Il SaloneSatellite nasce nel 1961.", "Alla prima edizione partecipano 1998 aziende.", "Il Fuorisalone ha eventi in diverse zone di Milano.", "Il Fuorisalone nasce nel 2005."], "answer": 4, "explain": "여덟째 문장 \"…ci sono molti eventi **in diverse zone di Milano**: è il Fuorisalone.\"때문에 D가 맞아요. 지문에서 살로네는 밀라노·로에서 열리고, 살로네사텔리테는 1998년에 생겼고, 첫 회 참가 회사는 328곳이고, 푸오리살로네는 1980년대 초에 생겼어요.", "cites": [2, 3, 4, 5] }
+        ]
+      }
+    ],
+    "sources": [
+      { "n": 1, "url": "https://www.salonemilano.it/it/chi-siamo", "title": "Salone del Mobile.Milano — Chi siamo" },
+      { "n": 2, "url": "https://it.wikipedia.org/wiki/Salone_Internazionale_del_Mobile", "title": "Wikipedia (it) — Salone Internazionale del Mobile" },
+      { "n": 3, "url": "https://www.salonemilano.it/it/manifestazioni/salonesatellite", "title": "Salone del Mobile.Milano — SaloneSatellite" },
+      { "n": 4, "url": "https://it.wikipedia.org/wiki/Fuori_Salone", "title": "Wikipedia (it) — Fuori Salone" },
+      { "n": 5, "url": "https://www.fuorisalone.it/en/info/fuorisalone", "title": "Fuorisalone.it — Fuorisalone" },
+      { "n": 6, "url": "https://en.wiktionary.org/wiki/fiera", "title": "Wiktionary — fiera" },
+      { "n": 7, "url": "https://en.wiktionary.org/wiki/arredo", "title": "Wiktionary — arredo" },
+      { "n": 8, "url": "https://en.wiktionary.org/wiki/mobile", "title": "Wiktionary — mobile" },
+      { "n": 9, "url": "https://en.wiktionary.org/wiki/nascere", "title": "Wiktionary — nascere" },
+      { "n": 10, "url": "https://en.wiktionary.org/wiki/promuovere", "title": "Wiktionary — promuovere" },
+      { "n": 11, "url": "https://en.wiktionary.org/wiki/esportazione", "title": "Wiktionary — esportazione" },
+      { "n": 12, "url": "https://en.wiktionary.org/wiki/edizione", "title": "Wiktionary — edizione" },
+      { "n": 13, "url": "https://en.wiktionary.org/wiki/azienda", "title": "Wiktionary — azienda" },
+      { "n": 14, "url": "https://en.wiktionary.org/wiki/svolgersi", "title": "Wiktionary — svolgersi" },
+      { "n": 15, "url": "https://en.wiktionary.org/wiki/quartiere", "title": "Wiktionary — quartiere" },
+      { "n": 16, "url": "https://en.wiktionary.org/wiki/evento", "title": "Wiktionary — evento" },
+      { "n": 17, "url": "https://en.wiktionary.org/wiki/fuori", "title": "Wiktionary — fuori" }
+    ],
+    "written": "2026-12-04",
+    "checked": "2026-12-04"
   }
 ]
