@@ -1319,5 +1319,362 @@
     ],
     "written": "2026-11-28",
     "checked": "2026-11-28"
+  },
+  {
+    "id": "daw-screen-layout",
+    "no": 1,
+    "subject": "작곡 프로그램",
+    "stage": "입문",
+    "title": "작곡 프로그램의 화면 읽기: GarageBand 트랙 보기와 BandLab Studio",
+    "version": "iPad용 GarageBand 2.3.20 사용 설명서 · BandLab Studio 웹 (2026년 12월 BandLab 도움말 기준)",
+    "needs": [],
+    "sections": [
+      {
+        "heading": "이 글이 기준으로 삼은 것",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              5
+            ],
+            "text": "이 글은 아이패드의 GarageBand와, 컴퓨터 브라우저에서 여는 BandLab Studio(웹)의 화면을 살펴봐요. GarageBand는 Apple 지원 사이트의 iPad용 사용 설명서(2.3.20)를, BandLab은 BandLab 공식 도움말의 웹(Web) 설명을 따랐어요. 앱이 바뀌면 화면도 달라질 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "두 프로그램의 공통점: DAW",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              10,
+              5
+            ],
+            "text": "**DAW**(디지털 오디오 워크스테이션)는 소리를 녹음하고 편집해서 만드는 장치나 프로그램이에요. 위키백과에 따르면 요즘 DAW에는 여러 녹음과 트랙을 고치고 섞어 한 작품으로 만드는 중심 화면이 있어요. BandLab 도움말도 BandLab Studio를 녹음, 편집, 믹스를 하는 클라우드 방식의 DAW라고 소개해요."
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              5
+            ],
+            "text": "**트랙**(track)은 녹음이나 소리를 담아 겹쳐 쌓는 줄이에요. Apple 설명서는 GarageBand의 트랙 보기가 트랙이라는 가로 행으로 이루어져 있다고 하고, BandLab 도움말은 오디오 트랙과 MIDI 트랙을 여러 개 겹칠 수 있다고 설명해요."
+          }
+        ]
+      },
+      {
+        "heading": "GarageBand: 트랙 보기의 짜임",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "Apple 설명서에 따르면 **트랙 보기**의 각 트랙에는 Touch 악기 하나의 녹음이 들어 있고, 녹음은 **리전**(region)이라는 사각형으로 나타나요. 트랙 왼쪽에는 그 악기의 아이콘이 있는 **헤더**가 있어요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              1
+            ],
+            "text": "트랙 보기는 악기마다 한 줄씩 칸을 나눈 시간표 같아요. 줄 위에 놓인 네모가 녹음이에요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "같은 설명서에 따르면 화면 위쪽에는 마디와 비트가 표시된 **자**가 있어요. **재생헤드**는 노래가 재생될 때 자를 가로질러 움직이는 세로 선으로, 지금 재생 중인 곳을 보여 줘요. 노래 하나에는 트랙을 32개까지 둘 수 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "트랙 보기는 제어 막대의 왼쪽 위에 있는 트랙 버튼을 탭해서 열어요. Apple 설명서에 따르면 이 버튼은 노래에서 Touch 악기를 처음 녹음한 뒤에 쓸 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "GarageBand: 제어 막대",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              4
+            ],
+            "text": "Apple 설명서에 따르면 **제어 막대**는 화면 위에 있고, 크게 세 묶음으로 볼 수 있어요. 왼쪽에는 `나의 노래`, `브라우저`, `트랙` 같은 이동 버튼이 있어요. 가운데에는 `처음으로 이동`, `재생`, `녹음` 버튼이 있어요. 오른쪽에는 `루프 브라우저`, `설정`, `정보` 버튼이 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              4
+            ],
+            "text": "같은 설명서에 따르면 `나의 노래`는 지금 노래를 저장하고 노래 목록을 여는 버튼이고, `브라우저`는 Touch 악기를 고르는 사운드 브라우저를 열어요. `루프 브라우저`는 트랙 보기에서만 쓸 수 있고, `설정`에서는 메트로놈, 템포, 조표 같은 노래 설정을 바꿔요. `정보` 버튼을 누르면 지금 화면의 도움말(코칭 팁)이 나와요."
+          }
+        ]
+      },
+      {
+        "heading": "GarageBand: 트랙 헤더 다루기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "Apple 설명서에 따르면 트랙 헤더를 펼치면 트랙마다 `소리 끔` 버튼, `솔로` 버튼, 볼륨 슬라이더가 나타나요. 이 버튼들로 트랙의 소리를 끄거나 트랙을 솔로 처리해요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              2
+            ],
+            "items": [
+              "트랙 아이콘을 오른쪽으로 드래그해서 헤더를 펼칩니다.",
+              "트랙의 소리를 끄려면 `소리 끔` 버튼을, 솔로로 하려면 `솔로` 버튼을 탭합니다. 다시 탭하면 풀립니다.",
+              "볼륨은 볼륨 슬라이더를 왼쪽이나 오른쪽으로 드래그해서 조절합니다.",
+              "다시 닫으려면 트랙 아이콘을 원래 자리로 드래그합니다."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "Apple 설명서에 따르면 트랙을 더 만들 때는 트랙 헤더 아래에 있는 `트랙 추가` 버튼을 탭해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              8,
+              9
+            ],
+            "text": "아이폰에서도 Apple의 iPhone용 설명서는 트랙, 리전, 헤더, 자, 재생헤드를 같은 방식으로 설명하고, 트랙 아이콘을 오른쪽으로 드래그해 헤더를 펼쳐요."
+          }
+        ]
+      },
+      {
+        "heading": "BandLab: Studio 열기와 트랙 추가",
+        "blocks": [
+          {
+            "type": "steps",
+            "cites": [
+              5
+            ],
+            "items": [
+              "BandLab 첫 화면 오른쪽 위의 `Create` 버튼을 클릭합니다.",
+              "`New Project`를 클릭하면 BandLab Studio가 열립니다."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              5
+            ],
+            "text": "BandLab 도움말에 따르면 새 프로젝트에 처음 들어가면 새 트랙을 하나 추가하라고 물어요. 목소리를 녹음하는 `Voice/Audio` 트랙, 가상 악기를 쓰는 악기 트랙, 파일 가져오기, `BandLab Sounds`의 소리 넣기 등을 고를 수 있어요. 나중에 트랙을 더할 때는 트랙들 위에 있는 `Add Track` 버튼을 눌러요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              6
+            ],
+            "text": "BandLab 도움말에 따르면 무료로는 트랙 16개까지, 길이는 15분까지 만들 수 있어요. 멤버십이 있으면 트랙은 32개까지 늘지만 길이 제한은 같아요."
+          }
+        ]
+      },
+      {
+        "heading": "BandLab: 화면의 자리",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              11,
+              12
+            ],
+            "text": "BandLab 도움말에 따르면 메트로놈 아이콘은 transport bar(트랜스포트 막대)라고 부르는 막대의 왼쪽 위에 있고, 옆의 아래 화살표를 누르면 `Tempo`(빠르기)와 메트로놈 소리를 정할 수 있어요. 같은 막대에는 `Cycle` 버튼도 있는데, 막대는 프로젝트 제목 아래에 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              12
+            ],
+            "text": "**Cycle**은 고른 구간을 되풀이해 재생하거나 녹음하는 기능이에요. 시간을 보여 주는 자(timeline ruler)의 `Cycle Bar`로 구간을 정해요. BandLab 도움말에 따르면 이 막대가 밝은 빨간색이 되면 켜진 상태예요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              15,
+              13
+            ],
+            "text": "위키백과에 따르면 **MIDI**는 전자 악기와 컴퓨터 같은 기기를 이어 연주 정보를 주고받는 기술 표준이에요. BandLab 도움말에 따르면 MIDI 리전을 두 번 클릭하면 **MIDI Editor**가 열려요. 음의 타이밍, 세기, 음높이, 길이를 고치는 곳이에요. Studio 아래쪽의 `MIDI Editor` 탭으로도 열 수 있어요. 그 안의 피아노 롤은 가로로 시간, 세로로 음높이를 보여 줘요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              5
+            ],
+            "text": "BandLab 도움말에 따르면 목소리나 악기를 녹음할 때는 왼쪽 아래의 `AutoPitch` 탭에서 입력 장치(Input Device)를 고르고, 입력 크기 표시(Input Level meter)로 신호가 들어오는지 확인해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              14
+            ],
+            "text": "BandLab 도움말에 따르면 프로젝트를 내려받는 메뉴는 Studio 왼쪽 위의 프로젝트 메뉴에 있어요. 순서는 `Project > Download > Mixdown As`예요."
+          }
+        ]
+      },
+      {
+        "heading": "BandLab: 키보드로 화면 다루기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              7
+            ],
+            "text": "BandLab 도움말에 따르면 단축키는 웹 Studio에서만 쓸 수 있고, 단축키 목록은 Studio 오른쪽 아래에 있어요."
+          },
+          {
+            "type": "shortcut",
+            "keys": "Ctrl+/",
+            "text": "단축키 목록 열고 닫기",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "Space",
+            "text": "재생하고 멈추기",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "Enter",
+            "text": "재생헤드를 프로젝트 처음으로 옮기기",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "Shift+T",
+            "text": "트랙 추가하기",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "L",
+            "text": "BandLab Sounds 둘러보기 창 열고 닫기",
+            "cites": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "정리",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              4,
+              5,
+              11,
+              12,
+              13
+            ],
+            "text": "두 프로그램 모두 **트랙**을 쌓아 곡을 만드는 도구예요. GarageBand에서는 위의 **제어 막대**, 그 아래 **자**와 **재생헤드**, 왼쪽 **트랙 헤더**, 가로줄의 **리전**을 먼저 찾아보세요. BandLab에서는 transport bar, `Add Track` 버튼, 아래쪽의 편집기 탭을 찾아보면 돼요. 악기 연주와 첫 녹음 방법은 음악 공부 책의 작곡 글에 있어요."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsb34b9757/ipados",
+        "title": "Apple 지원 — iPad용 GarageBand에서 노래 만들기"
+      },
+      {
+        "n": 2,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsb34b9a7c/ipados",
+        "title": "Apple 지원 — iPad용 GarageBand에서 트랙 헤더 사용하기"
+      },
+      {
+        "n": 3,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsb34ba051/ipados",
+        "title": "Apple 지원 — iPad용 GarageBand에서 노래 재생 및 탐색하기"
+      },
+      {
+        "n": 4,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs157aec9e/ipados",
+        "title": "Apple 지원 — iPad용 GarageBand에서 제어 막대 사용하기"
+      },
+      {
+        "n": 5,
+        "url": "https://help.bandlab.com/hc/en-us/articles/115002945153-Getting-Started-with-the-BandLab-Studio",
+        "title": "BandLab Help — Getting Started with the BandLab Studio"
+      },
+      {
+        "n": 6,
+        "url": "https://help.bandlab.com/hc/en-us/articles/115002945433-Track-and-Project-Duration-Limits",
+        "title": "BandLab Help — Track and Project Duration Limits"
+      },
+      {
+        "n": 7,
+        "url": "https://help.bandlab.com/hc/en-us/articles/360021363353-Studio-Keyboard-Shortcuts",
+        "title": "BandLab Help — Studio Keyboard Shortcuts"
+      },
+      {
+        "n": 8,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chsb34b9757/ios",
+        "title": "Apple 지원 — iPhone용 GarageBand에서 노래 만들기"
+      },
+      {
+        "n": 9,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chsb34b9a7c/ios",
+        "title": "Apple 지원 — iPhone용 GarageBand에서 트랙 헤더 사용하기"
+      },
+      {
+        "n": 10,
+        "url": "https://en.wikipedia.org/wiki/Digital_audio_workstation",
+        "title": "Wikipedia — Digital audio workstation"
+      },
+      {
+        "n": 11,
+        "url": "https://help.bandlab.com/hc/en-us/articles/115002960274-Using-the-Metronome",
+        "title": "BandLab Help — Using the Metronome"
+      },
+      {
+        "n": 12,
+        "url": "https://help.bandlab.com/hc/en-us/articles/57252306473497-Looping-Regions-and-Setting-a-Playback-Cycle",
+        "title": "BandLab Help — Looping Regions and Setting a Playback Cycle"
+      },
+      {
+        "n": 13,
+        "url": "https://help.bandlab.com/hc/en-us/articles/360022659314-Editing-MIDI-Regions",
+        "title": "BandLab Help — Editing MIDI Regions"
+      },
+      {
+        "n": 14,
+        "url": "https://help.bandlab.com/hc/en-us/articles/115002959774-Downloading-Mixdowns-and-Tracks",
+        "title": "BandLab Help — Downloading Mixdowns and Tracks"
+      },
+      {
+        "n": 15,
+        "url": "https://en.wikipedia.org/wiki/MIDI",
+        "title": "Wikipedia — MIDI"
+      }
+    ],
+    "written": "2026-12-05",
+    "checked": "2026-12-05"
   }
 ]
