@@ -10444,5 +10444,607 @@
     ],
     "written": "2026-12-05",
     "checked": "2026-12-05"
+  },
+  {
+    "id": "logic-ipotesi-tesi",
+    "no": 4,
+    "subject": "논리",
+    "stage": "기초",
+    "title": "가정과 결론 — ipotesi, tesi, teorema inverso, contronominale",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "logic-proposizioni-negazione",
+      "logic-condizioni-necessarie-sufficienti"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "폴리테크니코 학교 페이지에 따르면 TOLD의 **논리**(Logica) 영역은 6문제를 10분 안에 풀어요. 이 영역에서는 어떤 주장의 **가정**(ipotesi)과 **결론**(tesi)을 알아보는 능력을 본다고 적혀 있어요. 오늘은 이 두 말과, 가정과 결론을 바꾸거나 부정해서 새 문장을 만드는 법을 공부해요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Nel test di Logica bisogna riconoscere l'ipotesi e la tesi di un'affermazione.",
+            "ko": "논리 시험에서는 어떤 주장의 가정과 결론을 알아봐야 해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ipotesi e tesi — 가정과 결론",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 **정리**(teorema)는 하나 이상의 **가정**(ipotesi), 하나의 **결론**(tesi), 그리고 결론의 **증명**(dimostrazione)으로 이루어져요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**가정**(ipotesi)은 처음에 참이라고 놓는 조건이에요. 트레카니 사전은 수학과 논리에서 ipotesi를 '참이라고 가정하는 앞선 조건으로, 그것이 성립하는지에 다른 명제(tesi)의 참이 달려 있는 것'이라고 풀어요. 이탈리아어 위키백과도 가정을 '추론의 바탕으로 삼는 처음 조건'이라고 설명해요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'ipotesi è la condizione iniziale che si suppone vera.",
+            "ko": "가정은 참이라고 놓는 처음 조건이에요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**결론**(tesi)은 가정에서 나오는 결과예요. 트레카니 사전에 따르면 수학에서 tesi는 정리가 증명하려는 성질로, 처음부터 성립한다고 놓은 성질(ipotesi)에서 출발해 여러 단계의 추론을 거쳐 닿는 곳이에요. 이탈리아어 위키백과도 가정의 조건이 이루어질 때마다 결론도 이루어진다고 설명해요.",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La tesi è ciò che il teorema vuole dimostrare.",
+            "ko": "결론은 정리가 증명하려는 것이에요.",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 수학 백과에 따르면 정리의 문장은 흔히 '**만약 A라면 B이다**'(se A allora B)라는 함의의 꼴로 쓰여요. 이탈리아어 위키백과의 '함의' 글도 A → B에서 **A를 가정**(ipotesi), **B를 결론**(tesi)이라고 불러요. 지난 시간에 배운 말로 하면 가정은 함의의 앞부분(전건), 결론은 뒷부분(후건)이에요.",
+            "cites": [
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nella frase «se A, allora B», A è l'ipotesi e B è la tesi.",
+            "ko": "'A라면 B이다'라는 문장에서 A는 가정, B는 결론이에요.",
+            "cites": [
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 예로, '두 수 a와 b가 짝수라면, a + b도 짝수이다'에서 가정은 'a와 b가 짝수다', 결론은 'a + b가 짝수다'예요. 트레카니 수학 백과의 예로, '삼각형이 이등변 삼각형이면 밑각의 크기가 같다'에서 가정은 '이등변 삼각형이다', 결론은 '밑각의 크기가 같다'예요.",
+            "cites": [
+              2,
+              7
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Se un triangolo è isoscele, allora gli angoli alla base hanno uguale ampiezza.",
+            "ko": "삼각형이 이등변 삼각형이면, 밑각의 크기가 같아요.",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 'Implicazione inversa' 글은 피타고라스 정리를 '삼각형에서 길이 c인 변의 맞은편 각이 직각이라면, a² + b² = c²이다'처럼 '만약 …라면' 꼴로 쓸 수 있다고 보여 줘요. 이 꼴로 쓰면 앞부분이 가정, 뒷부분이 결론이에요.",
+            "cites": [
+              6,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La dimostrazione — 증명",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**증명**(dimostrazione)은 가정에서 결론으로 가는 논리의 단계들이에요. 이탈리아어 위키백과는 증명을 '가정이 결론을 함의한다는 것을 보장하는 논리적 함의의 모음'이라고 하고, 트레카니 수학 백과는 '주장을 정당화하는 논리 단계의 모음'이라고 해요.",
+            "cites": [
+              2,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La dimostrazione mostra che l'ipotesi implica la tesi.",
+            "ko": "증명은 가정이 결론을 함의한다는 것을 보여 줘요.",
+            "cites": [
+              2,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 예로, a와 b가 짝수면(가정) a = 2×n, b = 2×m으로 쓸 수 있어요. 그러면 a + b = 2×n + 2×m = 2×(n + m)이라서 짝수예요(결론). 가정에서 출발해 함의를 이어 결론에 닿았어요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 **귀류법**(dimostrazione per assurdo)은 결론이 틀렸다고 놓고, 그것이 가정과 부딪히는 문장을 낳는다는 것을 보이는 증명이에요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 '함의' 글은 가정에 특히 주의하라고 해요. 가정이 거짓이면 증명은 되어도, 결론에 대해서는 아무 의미가 없다는 거예요. 이 글은 '거짓 전제에서는 무엇이든 끌어낼 수 있다'는 것이 옛날부터 알려져 있었다고 적었어요.",
+            "cites": [
+              6
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "ipotesi",
+                "ko": "가정"
+              },
+              {
+                "it": "tesi",
+                "ko": "결론 (정리가 증명하려는 것)"
+              },
+              {
+                "it": "teorema",
+                "ko": "정리"
+              },
+              {
+                "it": "enunciato",
+                "ko": "(정리의) 문장, 진술"
+              },
+              {
+                "it": "dimostrazione",
+                "ko": "증명"
+              },
+              {
+                "it": "dimostrare",
+                "ko": "증명하다"
+              },
+              {
+                "it": "dimostrazione per assurdo",
+                "ko": "귀류법"
+              }
+            ],
+            "cites": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il teorema inverso — 역: 가정과 결론 바꾸기",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "정리의 **가정과 결론을 서로 바꾸면** **역**(teorema inverso)이 돼요. A → B의 역은 B → A예요. 트레카니 수학 백과와 이탈리아어 위키백과가 같은 뜻으로 설명해요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il teorema inverso si ottiene scambiando l'ipotesi e la tesi.",
+            "ko": "역은 가정과 결론을 서로 바꾸어서 얻어요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "중요한 점: **원래 문장이 참이어도 역은 참일 수도, 거짓일 수도 있어요.** 트레카니 수학 백과는 가정과 결론을 바꿔도 늘 정리가 되는 것은 아니라고 하고, 이탈리아어 위키백과도 원래 문장의 참은 역의 참에 대해 아무것도 말해 주지 않는다고 해요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se un teorema è vero, il suo inverso non è sempre vero.",
+            "ko": "어떤 정리가 참이어도, 그 역이 늘 참인 것은 아니에요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 예로, '내가 사람이면 나는 죽는다'는 참이지만, 그 역 '내가 죽는 존재라면 나는 사람이다'는 꼭 참은 아니에요. 반대로 트레카니 수학 백과의 이등변 삼각형 예에서는 역 '밑각의 크기가 같으면 이등변 삼각형이다'도 정리예요.",
+            "cites": [
+              7,
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "그럼 역은 언제 참일까요? 트레카니 수학 백과에 따르면 **양방향 함의**(doppia implicazione)일 때, 곧 가정이 결론의 **필요충분조건**일 때예요. 이탈리아어 위키백과도 가정과 결론이 논리적으로 동치일 때를 예외로 들어요. 지난 시간의 '필요충분조건'과 같은 이야기예요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "말이 자료마다 조금 달라요. 이탈리아어 위키백과의 'Implicazione inversa' 글은 역을 'inverso'라고도 하고 'contrario'라고도 불러요. 하지만 트레카니 사전은 다음에 배울 대우(contronominale)를 '역의 contraria'라고 설명해서, 'contrario'를 다른 뜻으로 써요. 그래서 시험 문제에서 이 말을 만나면 문장을 직접 기호로 바꿔 확인하는 것이 안전해요.",
+            "cites": [
+              8,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La contronominale — 대우: 바꾸고 둘 다 부정하기",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A ⇒ B에서 앞과 뒤를 **바꾸고, 둘 다 부정**하면 **대우**(contronominale) ¬B ⇒ ¬A가 돼요. 곧 'A이면 B이다'의 대우는 'B가 아니면 A가 아니다'예요. 트레카니 사전 말로 하면, 대우는 원래 결론의 부정을 가정으로, 원래 가정의 부정을 결론으로 가지는 문장이에요.",
+            "cites": [
+              9,
+              6,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La contronominale di «se A, allora B» è «se non B, allora non A».",
+            "ko": "'A이면 B이다'의 대우는 'B가 아니면 A가 아니다'예요.",
+            "cites": [
+              9,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "역과 달리 **대우는 원래 문장과 언제나 같은 뜻**(논리적으로 동치)이에요. 트레카니 수학 백과는 진리표로 쉽게 보일 수 있다고 하고, 이탈리아어 위키백과도 대우가 원래 함의와 동치라서 정리를 증명할 때 자주 대신 쓰인다고 해요.",
+            "cites": [
+              9,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Un'implicazione e la sua contronominale sono logicamente equivalenti.",
+            "ko": "함의와 그 대우는 논리적으로 동치예요.",
+            "cites": [
+              9,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 수학 백과의 예로, '네가 제노바 사람이면 너는 이탈리아 사람이다'의 대우는 '네가 이탈리아 사람이 아니면 너는 제노바 사람이 아니다'예요. 이탈리아어 위키백과의 예로, '비가 오면 하늘에 구름이 있다'의 대우는 '하늘에 구름이 없으면 비가 오지 않는다'예요.",
+            "cites": [
+              9,
+              6
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Se non ci sono nuvole in cielo, allora non piove.",
+            "ko": "하늘에 구름이 없으면 비가 오지 않아요.",
+            "cites": [
+              6
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "teorema inverso",
+                "ko": "역 (가정과 결론을 바꾼 정리)"
+              },
+              {
+                "it": "inverso",
+                "ko": "거꾸로 된, 반대의"
+              },
+              {
+                "it": "scambiare",
+                "ko": "서로 바꾸다"
+              },
+              {
+                "it": "contronominale",
+                "ko": "대우 (바꾸고 둘 다 부정한 문장)"
+              },
+              {
+                "it": "doppia implicazione",
+                "ko": "양방향 함의 (⇔)"
+              },
+              {
+                "it": "logicamente equivalente",
+                "ko": "논리적으로 동치인"
+              }
+            ],
+            "cites": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Premesse e conclusione — 전제와 결론 (추론에서)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "정리가 아닌 일반 추론에서는 처음에 받아들이는 문장을 **전제**(premessa, 복수 premesse)라고 하고, 거기서 끌어낸 문장을 **결론**(conclusione)이라고 해요. 트레카니 사전은 premessa를 '추론에서 처음에 받아들이고 거기서 결론을 끌어내는 문장'이라고 풀고, 폴리테크니코 코모 캠퍼스 자료도 추론을 전제와 결론으로 나누어 설명해요.",
+            "cites": [
+              11,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "폴리테크니코 코모 캠퍼스 자료에 따르면 추론이 **타당**(valida)하다는 것은 **전제가 참인데 결론이 거짓인 일이 불가능하다**는 뜻이에요.",
+            "cites": [
+              12
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Un'inferenza è valida se è impossibile che le premesse siano vere e la conclusione falsa.",
+            "ko": "전제가 참이면서 결론이 거짓일 수 없을 때, 그 추론은 타당해요.",
+            "cites": [
+              12
+            ]
+          },
+          {
+            "type": "p",
+            "text": "학교 페이지에 따르면 TOLD의 독해(Comprensione verbale) 영역에서도 글에 나온 **전제**(premesse)에 맞게 추론하는 능력을 봐요. 그래서 premessa라는 말은 논리 밖에서도 만나요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "premessa (pl. premesse)",
+                "ko": "전제"
+              },
+              {
+                "it": "conclusione",
+                "ko": "결론 (추론에서 끌어낸 것)"
+              },
+              {
+                "it": "inferenza",
+                "ko": "추론"
+              },
+              {
+                "it": "valido / valida",
+                "ko": "타당한"
+              }
+            ],
+            "cites": [
+              1,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학교 페이지에 따르면 TOLD는 객관식(risposta multipla) 문제로 되어 있어요. 여기서는 문제와 보기를 이탈리아어로 냈고, 정답은 하나예요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Considera il teorema: «Se un triangolo è isoscele, allora gli angoli alla base hanno uguale ampiezza». Qual è la tesi?",
+            "choices": [
+              "Il triangolo è isoscele",
+              "Gli angoli alla base hanno uguale ampiezza",
+              "Il triangolo non è isoscele",
+              "Gli angoli alla base non hanno uguale ampiezza",
+              "Il triangolo è rettangolo"
+            ],
+            "answer": 2,
+            "explain": "'se … allora …' 문장에서 allora 뒤가 **결론**(tesi)이에요. 그래서 '밑각의 크기가 같다'(B)가 정답이에요. A는 se 뒤에 오는 **가정**(ipotesi)이에요. C와 D는 가정과 결론을 부정한 말이라 원래 문장에 없고, E(직각 삼각형)는 문장에 나오지 않아요. 이 정리는 트레카니 수학 백과의 예예요.",
+            "cites": [
+              4,
+              7
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Teorema: «Se a e b sono numeri pari, allora a + b è un numero pari». Qual è il teorema inverso?",
+            "choices": [
+              "Se a + b è un numero pari, allora a e b sono numeri pari",
+              "Se a e b non sono numeri pari, allora a + b non è un numero pari",
+              "Se a + b non è un numero pari, allora a e b non sono entrambi pari",
+              "Se a e b sono numeri pari, allora a + b è un numero dispari",
+              "a e b sono numeri pari se e solo se a + b è un numero pari"
+            ],
+            "answer": 1,
+            "explain": "**역**(teorema inverso)은 가정과 결론을 서로 바꾸기(scambiare)만 하면 돼요. 가정 'a와 b가 짝수'와 결론 'a + b가 짝수'를 바꾼 A가 정답이에요. C는 바꾸고 둘 다 부정한 **대우**(contronominale)예요. B는 부정만 하고 바꾸지 않았어요. D는 결론을 반대(홀수)로 만들었고, E는 원래 문장과 역을 둘 다 말해요. 덧붙여, 이 역은 참이 아니에요: 1 + 3 = 4는 짝수지만 1과 3은 홀수예요. 원래 정리가 참이어도 역이 늘 참은 아니라는 예예요.",
+            "cites": [
+              2,
+              7,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Qual è la contronominale della frase «Se sei genovese, allora sei italiano»?",
+            "choices": [
+              "Se sei italiano, allora sei genovese",
+              "Se non sei genovese, allora non sei italiano",
+              "Se non sei italiano, allora non sei genovese",
+              "Se sei genovese, allora non sei italiano",
+              "Sei italiano se e solo se sei genovese"
+            ],
+            "answer": 3,
+            "explain": "**대우**(contronominale)는 앞뒤를 바꾸고 둘 다 부정해요: 'B가 아니면 A가 아니다'. 그래서 '이탈리아 사람이 아니면 제노바 사람이 아니다'(C)가 정답이고, 트레카니 수학 백과의 예와 같아요. A는 바꾸기만 한 역(inverso)이고, B는 부정만 한 문장이에요. D는 원래 문장과 어긋나고, E는 양방향을 다 말해서 너무 강해요.",
+            "cites": [
+              9
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "La frase «Se piove, allora ci sono nuvole in cielo» è vera. Quale frase è sicuramente vera?",
+            "choices": [
+              "Se ci sono nuvole in cielo, allora piove",
+              "Se non piove, allora non ci sono nuvole in cielo",
+              "Se non ci sono nuvole in cielo, allora non piove",
+              "Piove se e solo se ci sono nuvole in cielo",
+              "Se piove, allora non ci sono nuvole in cielo"
+            ],
+            "answer": 3,
+            "explain": "원래 문장과 언제나 같은 뜻인 것은 **대우**(contronominale)뿐이에요. '구름이 없으면 비가 오지 않는다'(C)가 대우이고, 이탈리아어 위키백과의 예와 같아요. A는 **역**(inverso)이라 원래 문장이 참이어도 꼭 참은 아니에요. B는 A의 대우라서 A와 같은 뜻이고, 역시 꼭 참은 아니에요. D는 A까지 포함하니 꼭 참은 아니고, E는 원래 문장과 어긋나요.",
+            "cites": [
+              6,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quando un'inferenza è valida?",
+            "choices": [
+              "Quando la conclusione è vera almeno una volta",
+              "Quando la conclusione è più breve delle premesse",
+              "Quando è impossibile che le premesse siano vere e la conclusione falsa",
+              "Quando le premesse sono più di due",
+              "Quando le premesse sono vere e la conclusione è falsa"
+            ],
+            "answer": 3,
+            "explain": "폴리테크니코 코모 캠퍼스 자료에 따르면 추론이 **타당**(valida)하다는 것은 **전제**(premesse)가 참인데 **결론**(conclusione)이 거짓인 일이 불가능하다는 뜻이에요. 그래서 C가 정답이에요. E는 바로 그 '있으면 안 되는' 경우라서 타당하지 않은 추론을 가리켜요. A, B, D는 타당성의 정의와 관계가 없어요.",
+            "cites": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/told/materie-del-told",
+        "title": "Politecnico di Milano — Le materie del TOLD (Test di Design)"
+      },
+      {
+        "n": 2,
+        "url": "https://it.wikipedia.org/wiki/Teorema",
+        "title": "Wikipedia (italiano) — Teorema"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/vocabolario/ipotesi/",
+        "title": "Treccani Vocabolario — ipotesi"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/vocabolario/tesi/",
+        "title": "Treccani Vocabolario — tesi"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/enciclopedia/teorema_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — teorema"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Implicazione_logica",
+        "title": "Wikipedia (italiano) — Implicazione logica"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/enciclopedia/teorema-inverso_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — teorema inverso"
+      },
+      {
+        "n": 8,
+        "url": "https://it.wikipedia.org/wiki/Implicazione_inversa",
+        "title": "Wikipedia (italiano) — Implicazione inversa"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/contronominale_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — contronominale"
+      },
+      {
+        "n": 10,
+        "url": "https://www.treccani.it/vocabolario/contronominale/",
+        "title": "Treccani Vocabolario — contronominale"
+      },
+      {
+        "n": 11,
+        "url": "https://www.treccani.it/vocabolario/premessa/",
+        "title": "Treccani Vocabolario — premessa"
+      },
+      {
+        "n": 12,
+        "url": "https://www.polo-como.polimi.it/uploads/media/Logica_01.pdf",
+        "title": "Politecnico di Milano, Polo di Como — Sesto modulo: Logica (PDF)"
+      }
+    ],
+    "written": "2026-12-06",
+    "checked": "2026-12-06"
   }
 ]
