@@ -1619,5 +1619,362 @@
     ],
     "written": "2026-11-29",
     "checked": "2026-11-29"
+  },
+  {
+    "id": "python-strings",
+    "no": 3,
+    "subject": "파이썬",
+    "stage": "입문",
+    "title": "문자열",
+    "version": "Python 3.15",
+    "needs": [
+      "what-is-python",
+      "python-values-variables"
+    ],
+    "sections": [
+      {
+        "heading": "문자열이란",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              5,
+              6
+            ],
+            "text": "**문자열**(string)은 글자들을 이어 놓은 것으로, 글을 나타낼 때 써요. MDN 용어집은 어떤 프로그래밍 언어에서든 문자열이 글을 나타내는 데 쓰이는 문자들의 나열이라고 정의하고, 위키백과도 문자열은 보통 문자들로 이루어지며 낱말이나 문장처럼 사람이 읽는 데이터를 담는 데 자주 쓰인다고 설명해요. 파이썬 공식 튜토리얼에 따르면 파이썬은 숫자뿐 아니라 글도 다룰 수 있고, 글은 `str` 자료형으로 나타내며 이것을 문자열이라고 불러요. 튜토리얼의 예처럼 느낌표 한 글자, 낱말, 이름, 문장이 모두 문자열이 될 수 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              1,
+              6
+            ],
+            "text": "지난 강의에서 본 것처럼 문자열은 작은따옴표(`'...'`)나 큰따옴표(`\"...\"`)로 감싸 쓰고, 어느 쪽을 써도 결과는 같아요. 공식 튜토리얼은 이렇게 코드 안에 따옴표로 감싸 적은 문자열을 **문자열 리터럴**(string literal)이라고 불러요. 위키백과도 문자열이 소스 코드에 그대로 적혀 있으면 문자열 리터럴이라고 한다고 설명해요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "숫자도 따옴표로 감싸면 문자열이에요. 대화형 모드에서는 결과가 따옴표와 함께 보여요.",
+            "text": ">>> '라벤더'\n'라벤더'\n>>> \"장미 정원\"\n'장미 정원'\n>>> '1975'\n'1975'"
+          }
+        ]
+      },
+      {
+        "heading": "따옴표 안에 따옴표 넣기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2
+            ],
+            "text": "공식 튜토리얼에 따르면 작은따옴표로 감싼 문자열 안에 작은따옴표를 넣으려면 그 따옴표를 이스케이프해야 하고, 큰따옴표로 감싼 문자열 안의 큰따옴표도 마찬가지예요. 따옴표 안에 따옴표를 넣는 방법으로 공식 튜토리얼은 두 가지를 알려 줘요. 하나는 다른 종류의 따옴표로 감싸는 것이에요. 공식 문서에 따르면 큰따옴표로 감싼 문자열 안에는 작은따옴표를, 작은따옴표로 감싼 문자열 안에는 큰따옴표를 그대로 넣을 수 있어요."
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              7
+            ],
+            "text": "다른 하나는 따옴표 앞에 역슬래시 `\\`를 붙이는 것이에요. 공식 튜토리얼은 이것을 따옴표를 \"**이스케이프**(escape)한다\"고 표현해요. 위키백과에 따르면 **이스케이프 시퀀스**(escape sequence)는 정해진 약속에 따라 특별한 뜻을 갖는 글자들의 묶음으로, 맨 앞에 이스케이프 문자를 붙여요. 위키백과는 C 언어와 그 영향을 받은 많은 언어에서 역슬래시로 이스케이프 시퀀스를 시작한다고 설명해요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "두 방법 모두 결과는 같은 문자열이에요.",
+            "text": ">>> 'doesn\\'t'\n\"doesn't\"\n>>> \"doesn't\"\n\"doesn't\""
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              7
+            ],
+            "text": "자주 쓰는 이스케이프 시퀀스로 `\\n`이 있어요. 공식 튜토리얼과 위키백과 모두 `\\n`이 줄바꿈을 뜻한다고 설명해요. 공식 튜토리얼에 따르면 대화형 모드에서 문자열을 그냥 입력하면 `\\n`이 그대로 보이지만, `print()`로 출력하면 감싸는 따옴표가 빠지고 `\\n` 자리에서 실제로 줄이 바뀌어요. 튜토리얼은 `print()`가 더 읽기 좋게 보여 준다고 설명해요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "text": ">>> s = '첫째 줄\\n둘째 줄'\n>>> s\n'첫째 줄\\n둘째 줄'\n>>> print(s)\n첫째 줄\n둘째 줄"
+          }
+        ]
+      },
+      {
+        "heading": "여러 줄 문자열",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2
+            ],
+            "text": "여러 줄에 걸친 문자열은 따옴표 세 개로 감싸 쓸 수도 있어요(`\"\"\"...\"\"\"` 또는 `'''...'''`). 공식 튜토리얼에 따르면 이때 줄 끝의 줄바꿈이 문자열에 자동으로 들어가고, 공식 문서는 따옴표 세 개로 감싼 문자열에는 그 안의 빈칸도 모두 문자열에 들어간다고 설명해요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "`poem` 안에는 줄바꿈이 두 번 들어 있어서, 출력하면 세 줄로 나와요.",
+            "text": ">>> poem = \"\"\"장미\n... 튤립\n... 백합\"\"\"\n>>> print(poem)\n장미\n튤립\n백합"
+          }
+        ]
+      },
+      {
+        "heading": "잇기와 되풀이",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2
+            ],
+            "text": "공식 튜토리얼에 따르면 문자열은 `+`로 이어 붙이고 `*`로 되풀이할 수 있어요. 공식 문서도 `s + t`는 `s`와 `t`를 이어 붙인 것이고, `s * n`은 `s`를 자기 자신에 `n`번 더한 것과 같다고 설명해요. 튜토리얼은 `+`로 변수와 문자열을 이어 붙이는 예도 보여 줘요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "text": ">>> '라벤' + '더'\n'라벤더'\n>>> '꽃' * 3\n'꽃꽃꽃'\n>>> prefix = 'Py'\n>>> prefix + 'thon'\n'Python'"
+          }
+        ]
+      },
+      {
+        "heading": "글자 하나 꺼내기: 인덱스",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2
+            ],
+            "text": "문자열에서 몇 번째 글자 하나만 꺼낼 수도 있어요. 공식 튜토리얼에 따르면 문자열 뒤에 대괄호 `[ ]`와 번호를 써서 글자를 꺼내고, 이 번호를 **인덱스**(index)라고 해요. 첫 글자의 인덱스는 1이 아니라 `0`이에요. 공식 문서와 튜토리얼 모두 파이썬에는 \"글자\"만 따로 나타내는 자료형이 없어서, 글자 하나도 길이가 1인 문자열이라고 설명해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "공식 튜토리얼에 따르면 인덱스는 음수일 수도 있고, 그러면 오른쪽 끝에서부터 세요. `-1`은 마지막 글자, `-2`는 끝에서 두 번째 글자예요. 튜토리얼은 `-0`이 `0`과 같기 때문에 음수 인덱스는 `-1`부터 시작한다고 설명해요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "Python 공식 튜토리얼의 예시를 옮겼어요.",
+            "cites": [
+              1
+            ],
+            "text": ">>> word = 'Python'\n>>> word[0]  # character in position 0\n'P'\n>>> word[5]  # character in position 5\n'n'\n>>> word[-1]  # last character\n'n'\n>>> word[-2]  # second-last character\n'o'"
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "글자가 6개인 문자열에 `word[42]`처럼 없는 인덱스를 쓰면 오류가 나요. 공식 튜토리얼의 예에서는 `IndexError: string index out of range`라는 오류가 나와요. 인덱스가 문자열의 범위를 벗어났다는 뜻이에요."
+          }
+        ]
+      },
+      {
+        "heading": "여러 글자 잘라 내기: 슬라이싱",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "공식 튜토리얼에 따르면 인덱스가 글자 하나를 꺼낼 때 쓰인다면, **슬라이싱**(slicing)은 문자열의 일부분을 잘라 낼 때 써요. `word[0:2]`처럼 대괄호 안에 시작과 끝 번호를 콜론 `:`으로 나눠 써요. 튜토리얼은 시작 위치의 글자는 언제나 들어가고 끝 위치의 글자는 언제나 빠진다고 설명해요. 그래서 `word[0:2]`는 0번과 1번 글자만 담아요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "공식 튜토리얼에 따르면 시작 번호를 빼면 `0`으로, 끝 번호를 빼면 문자열의 길이로 정해져요. 그래서 `word[:2]`는 처음부터 2번 앞까지, `word[4:]`는 4번부터 끝까지예요. 튜토리얼은 인덱스를 글자 \"사이\"를 가리키는 번호로 생각하면 기억하기 쉽다고 하며 아래 그림을 보여 줘요. `i`부터 `j`까지 자르면 `i`라고 적힌 칸 경계와 `j`라고 적힌 칸 경계 사이의 글자들이 나와요."
+          },
+          {
+            "type": "code",
+            "lang": "text",
+            "caption": "Python 공식 튜토리얼의 그림을 옮겼어요. 윗줄은 0부터 6까지의 인덱스, 아랫줄은 그에 맞는 음수 인덱스예요.",
+            "cites": [
+              1
+            ],
+            "text": " +---+---+---+---+---+---+\n | P | y | t | h | o | n |\n +---+---+---+---+---+---+\n 0   1   2   3   4   5   6\n-6  -5  -4  -3  -2  -1"
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "text": ">>> word = 'Python'\n>>> word[0:2]\n'Py'\n>>> word[2:5]\n'tho'\n>>> word[:2]\n'Py'\n>>> word[4:]\n'on'\n>>> word[-2:]\n'on'"
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "인덱스 하나로 꺼낼 때와 달리, 공식 튜토리얼에 따르면 슬라이싱에서는 범위를 벗어난 번호를 써도 오류 없이 처리돼요. 예를 들어 `word[4:42]`는 `'on'`, `word[42:]`는 빈 문자열 `''`이 돼요."
+          }
+        ]
+      },
+      {
+        "heading": "문자열은 바꿀 수 없어요",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              2,
+              8
+            ],
+            "text": "파이썬의 문자열은 한번 만들면 바꿀 수 없어요. 이런 성질을 **불변**(immutable)이라고 해요. 공식 튜토리얼과 공식 문서 모두 파이썬 문자열이 불변이라고 설명해요. MDN 용어집은 불변인 값을 완전히 새 값을 만들지 않고는 내용을 바꿀 수 없는 값이라고 정의해요. 그래서 공식 튜토리얼의 예처럼 인덱스 자리에 다른 글자를 대입하려고 하면 `TypeError`가 나요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "Python 공식 튜토리얼의 예시를 옮겼어요.",
+            "cites": [
+              1
+            ],
+            "text": ">>> word = 'Python'\n>>> word[0] = 'J'\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nTypeError: 'str' object does not support item assignment"
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "공식 튜토리얼은 다른 문자열이 필요하면 새로 만들라고 안내해요. 잘라 낸 조각과 새 글자를 `+`로 이어 붙이면 새 문자열이 생겨요. 원래의 `word`는 그대로 `'Python'`이에요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "text": ">>> 'J' + word[1:]\n'Jython'\n>>> word\n'Python'"
+          }
+        ]
+      },
+      {
+        "heading": "길이 재기와 문자열 메서드",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              4
+            ],
+            "text": "문자열의 길이는 내장 함수 `len()`으로 알 수 있어요. 공식 튜토리얼에 따르면 `len()`은 문자열의 길이를 돌려주고, 공식 문서는 `len()`이 문자열처럼 여러 항목이 늘어선 것에서 항목의 수를 돌려준다고 설명해요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "한글 글자도 한 글자씩 세어요.",
+            "text": ">>> len('Python')\n6\n>>> len('라벤더')\n3"
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              2,
+              9
+            ],
+            "text": "문자열 뒤에 점 `.`을 찍고 이름과 괄호를 붙여 쓰는 기능들도 있어요. 공식 문서는 문자열에 딸린 이런 기능을 문자열 **메서드**(method)라고 부르고, MDN 용어집은 메서드를 객체에 속한 함수라고 정의해요. 공식 문서에 따르면 `upper()`는 글자를 대문자로, `lower()`는 소문자로 바꾼 문자열을, `replace(old, new)`는 `old`를 모두 `new`로 바꾼 문자열을, `strip()`은 앞뒤의 빈칸을 없앤 문자열을 돌려줘요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "공식 문서는 이 메서드들이 문자열의 **복사본**(copy)을 돌려준다고 설명해요. 그래서 아래 예처럼 메서드를 쓴 뒤에도 원래 문자열은 그대로예요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "`upper()`를 쓴 뒤에도 `flower`는 그대로예요.",
+            "text": ">>> flower = 'Lavender'\n>>> flower.upper()\n'LAVENDER'\n>>> flower.lower()\n'lavender'\n>>> flower\n'Lavender'\n>>> 'rose rose'.replace('rose', 'tulip')\n'tulip tulip'\n>>> '  장미  '.strip()\n'장미'"
+          }
+        ]
+      },
+      {
+        "heading": "f-문자열: 문자열 안에 값 넣기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "문자열 안에 변수의 값을 끼워 넣고 싶을 때가 많아요. 공식 튜토리얼에 따르면 **f-문자열**(f-string, 정식 이름은 formatted string literal)을 쓰면 돼요. 따옴표 앞에 `f`나 `F`를 붙이고, 문자열 안에 `{식}`처럼 중괄호로 감싸 파이썬 식을 쓰면 그 자리에 식의 값이 들어가요."
+          },
+          {
+            "type": "code",
+            "lang": "py",
+            "caption": "중괄호 안에는 변수뿐 아니라 `len(name)` 같은 식도 쓸 수 있어요.",
+            "text": ">>> flower = '장미'\n>>> count = 12\n>>> f'{flower} {count}송이'\n'장미 12송이'\n>>> name = '튤립'\n>>> f'{name}은 {len(name)}글자예요'\n'튤립은 2글자예요'"
+          }
+        ]
+      },
+      {
+        "heading": "정리",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "text": "정리하면, 문자열은 글을 나타내는 `str` 자료형이고 따옴표로 감싸 써요. 따옴표 안에 따옴표를 넣을 때는 다른 종류의 따옴표나 `\\`를 쓰고, `\\n`은 줄바꿈이에요. `+`로 잇고 `*`로 되풀이해요. 인덱스로 글자 하나를, 슬라이싱으로 일부분을 꺼내고, 번호는 `0`부터 세요. 문자열은 바꿀 수 없어서, `upper()`나 `replace()` 같은 메서드도 새 문자열을 돌려줘요. 길이는 `len()`으로 재고, 값을 끼워 넣을 때는 f-문자열을 써요. 다음 파이썬 강의에서는 여러 값을 한데 모으는 리스트를 살펴볼게요."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://docs.python.org/3/tutorial/introduction.html",
+        "title": "3. An Informal Introduction to Python — Python 공식 튜토리얼"
+      },
+      {
+        "n": 2,
+        "url": "https://docs.python.org/3/library/stdtypes.html",
+        "title": "Built-in Types — Python 공식 문서"
+      },
+      {
+        "n": 3,
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and Output — Python 공식 튜토리얼"
+      },
+      {
+        "n": 4,
+        "url": "https://docs.python.org/3/library/functions.html",
+        "title": "Built-in Functions — Python 공식 문서"
+      },
+      {
+        "n": 5,
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/String",
+        "title": "String — MDN Glossary"
+      },
+      {
+        "n": 6,
+        "url": "https://en.wikipedia.org/wiki/String_(computer_science)",
+        "title": "String (computer science) — Wikipedia"
+      },
+      {
+        "n": 7,
+        "url": "https://en.wikipedia.org/wiki/Escape_sequence",
+        "title": "Escape sequence — Wikipedia"
+      },
+      {
+        "n": 8,
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/Immutable",
+        "title": "Immutable — MDN Glossary"
+      },
+      {
+        "n": 9,
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/Method",
+        "title": "Method — MDN Glossary"
+      }
+    ],
+    "written": "2026-12-06",
+    "checked": "2026-12-06"
   }
 ]
