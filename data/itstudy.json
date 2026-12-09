@@ -2216,5 +2216,153 @@
     ],
     "written": "2026-12-04",
     "checked": "2026-12-04"
+  },
+  {
+    "id": "it-pronomi-essere-avere",
+    "no": 4,
+    "subject": "이탈리아어 문법",
+    "stage": "입문",
+    "title": "주어 대명사와 essere·avere — io, tu, lui와 \"이다\"·\"가지다\"",
+    "version": "TOLD 디자인 2026/27",
+    "needs": ["it-alfabeto-pronuncia", "it-articoli"],
+    "sections": [
+      {
+        "heading": "Pronomi personali soggetto — 주어 인칭 대명사",
+        "blocks": [
+          { "type": "p", "text": "**인칭 대명사**(pronomi personali)는 이야기에 나오는 \"사람\"을 가리키는 말이에요. **1인칭**은 말하는 사람(io 나, noi 우리), **2인칭**은 듣는 사람(tu 너, voi 너희), **3인칭**은 이야기의 대상(lui 그, lei 그녀, loro 그들)이에요.", "cites": [1, 3, 5], "key": true },
+          { "type": "terms", "items": [
+            { "it": "io", "ko": "나 — 1인칭 단수" },
+            { "it": "tu", "ko": "너 — 2인칭 단수" },
+            { "it": "lui", "ko": "그 (남자) — 3인칭 단수" },
+            { "it": "lei", "ko": "그녀 — 3인칭 단수" },
+            { "it": "noi", "ko": "우리 — 1인칭 복수" },
+            { "it": "voi", "ko": "너희 — 2인칭 복수" },
+            { "it": "loro", "ko": "그들 — 3인칭 복수" }
+          ], "cites": [1, 3, 5, 6] },
+          { "type": "p", "text": "3인칭에는 **egli, ella, esso, essa, essi, esse** 같은 형태도 있어요. 이탈리아어 위키백과에 따르면 이 형태들은 지금은 특히 말할 때 lui, lei, loro로 자주 바뀌어요. 트레카니도 egli, ella, esso, essa, essi, esse가 오늘날, 특히 말할 때 드물고, 과학·행정·문학 같은 글에서 주로 쓰인다고 해요. 공부할 때는 **lui, lei, loro**부터 익히면 돼요.", "cites": [1, 2, 3], "key": true },
+          { "type": "p", "text": "io, tu, noi, voi는 남성·여성에 따라 모양이 바뀌지 않아요 (이탈리아어 위키백과: \"invariabili per genere\").", "cites": [1] },
+          { "type": "it", "it": "Io sono pronto per la partenza, tu no.", "ko": "나는 떠날 준비가 됐어, 너는 아니고.", "cites": [1, 20] },
+          { "type": "it", "it": "Io, tu, noi e voi non cambiano per genere.", "ko": "io, tu, noi, voi는 성(남성·여성)에 따라 바뀌지 않아요.", "cites": [1] }
+        ]
+      },
+      {
+        "heading": "Il soggetto sottinteso — 주어는 자주 빼요",
+        "blocks": [
+          { "type": "p", "text": "이탈리아어에서는 주어 대명사를 **자주 빼요**. 동사의 끝 모양(어미)만 보고도 누가 하는지 알 수 있기 때문이에요. 이탈리아어 위키백과는 이런 언어를 **lingua a soggetto nullo**(주어를 비울 수 있는 언어)라고 불러요. 트레카니도 동사가 인칭에 따라 바뀌는 형태(forme finite)에서는 주어를 뺄 수 있다고 하고, 이탈리아어를 \"주어를 쓸지 말지 고를 수 있는 언어\"(lingua a espressione facoltativa del soggetto)라고 불러요. 영어나 프랑스어는 주어를 꼭 써야 해서 이 점이 달라요.", "cites": [1, 2, 5, 23], "key": true },
+          { "type": "it", "it": "dormo = io dormo", "ko": "(나는) 자요 — dormo만 써도 주어가 io인 걸 알 수 있어요.", "cites": [1] },
+          { "type": "p", "text": "위키백과에 따르면 주어를 일부러 쓰는 때도 있어요. **주어를 강조**하고 싶을 때, 그리고 여러 사람을 **서로 대비**할 때예요. 이탈리아어 위키백과는 남자인지 여자인지 밝혀야 할 때(È stato lui. No, è stata lei.)도 넣어요.", "cites": [1, 2, 5] },
+          { "type": "it", "it": "Sono italiano. — Io sono italiano.", "ko": "나는 이탈리아 사람이에요. — (다른 사람이 아니라) 나는 이탈리아 사람이에요.", "cites": [5, 22] },
+          { "type": "p", "text": "영어 위키백과의 예처럼, io를 넣은 두 번째 문장은 \"다른 사람이 아니라 바로 나\"라는 강조가 돼요.", "cites": [5] },
+          { "type": "terms", "items": [
+            { "it": "pronome", "ko": "대명사" },
+            { "it": "soggetto", "ko": "(문법) 주어" },
+            { "it": "persona", "ko": "사람; (문법) 인칭" }
+          ], "cites": [1, 10, 11, 12] }
+        ]
+      },
+      {
+        "heading": "Tu e Lei — 친한 말과 높임말",
+        "blocks": [
+          { "type": "p", "text": "상대를 부를 때 친한 사이에서는 **tu**를 써요. 처음 보는 사람이나 거리를 두는 사이에서는 높임말 **Lei**를 써요. Lei는 모양으로는 **3인칭 단수 여성** 대명사이고, 글에서는 보통 첫 글자를 대문자로 써서 \"그녀\"(lei)와 구별해요.", "cites": [2, 4, 5], "key": true },
+          { "type": "p", "text": "그래서 Lei에게 말할 때 동사는 **3인칭 단수** 모양(è, ha)이 돼요. 트레카니의 예: 의사에게 \"Ma cos'ha, è stanco?\"라고 물어요. 트레카니에 따르면 Lei를 쓰면 여러 말을 여성형으로 맞추지만, 명사와 형용사는 빼요. 그래서 남자 의사에게는 stanco(남성형)를 썼어요.", "cites": [4, 5] },
+          { "type": "it", "it": "Ma cos'ha, è stanco?", "ko": "그런데 무슨 일 있으세요, 피곤하세요? (높임말 Lei, 주어는 빠짐)", "cites": [4, 19] },
+          { "type": "p", "text": "트레카니에 따르면 여러 사람에게 쓰는 높임말 **Loro**도 있어요. 영어 위키백과에 따르면 예전에는, 그리고 지금도 일부 지역(예: 캄파니아)에서는 **voi**를 한 사람에게 쓰는 높임말로 써요.", "cites": [4, 5] },
+          { "type": "terms", "items": [
+            { "it": "cortesia", "ko": "예의, 정중함 — forma di cortesia: 높임 형태" },
+            { "it": "Lei", "ko": "(높임말) 당신" }
+          ], "cites": [2, 4, 13] }
+        ]
+      },
+      {
+        "heading": "Il verbo essere — \"이다, 있다\"",
+        "blocks": [
+          { "type": "p", "text": "**essere**는 영어의 to be처럼 \"~이다, ~에 있다\"라는 뜻이에요. 현재형은 규칙을 따르지 않는 **불규칙** 모양이라서 통째로 외워야 해요. **sono**는 io와 loro 두 곳에 똑같이 쓰여요.", "cites": [5, 6], "key": true },
+          { "type": "terms", "items": [
+            { "it": "io sono", "ko": "나는 ~이다" },
+            { "it": "tu sei", "ko": "너는 ~이다" },
+            { "it": "lui / lei è", "ko": "그/그녀는 ~이다" },
+            { "it": "noi siamo", "ko": "우리는 ~이다" },
+            { "it": "voi siete", "ko": "너희는 ~이다" },
+            { "it": "loro sono", "ko": "그들은 ~이다" }
+          ], "cites": [5, 6] },
+          { "type": "it", "it": "Siamo qui.", "ko": "우리는 여기 있어요.", "cites": [6, 21] },
+          { "type": "it", "it": "Giovanni è di Napoli.", "ko": "조반니는 나폴리 출신이에요.", "cites": [6] },
+          { "type": "p", "text": "위크셔너리에 따르면 악센트가 있는 **è**는 essere의 3인칭 단수 \"~이다\"이고, 악센트가 없는 **e**는 \"그리고\"예요. 위크셔너리는 è를 e로 쓰는 것을 잘못 쓴 것(misspelling)이라고 해요.", "cites": [15, 16] }
+        ]
+      },
+      {
+        "heading": "Il verbo avere — \"가지다\"",
+        "blocks": [
+          { "type": "p", "text": "**avere**는 \"가지다, 있다\"라는 뜻이에요. 현재형도 불규칙이에요: **ho, hai, ha, abbiamo, avete, hanno**.", "cites": [5, 7], "key": true },
+          { "type": "terms", "items": [
+            { "it": "io ho", "ko": "나는 가지고 있다" },
+            { "it": "tu hai", "ko": "너는 가지고 있다" },
+            { "it": "lui / lei ha", "ko": "그/그녀는 가지고 있다" },
+            { "it": "noi abbiamo", "ko": "우리는 가지고 있다" },
+            { "it": "voi avete", "ko": "너희는 가지고 있다" },
+            { "it": "loro hanno", "ko": "그들은 가지고 있다" }
+          ], "cites": [5, 7] },
+          { "type": "p", "text": "ho, hai, ha, hanno 앞의 **h는 소리가 나지 않아요**. 트레카니는 ho의 h를 어원에서 남은 글자(resto etimologico)라고 해요.", "cites": [8, 9, 24], "key": true },
+          { "type": "p", "text": "위키백과에 따르면 이 h는 소리가 같은 다른 낱말과 **글자로만 구별**해 줘요: ho ↔ o(또는), hai ↔ ai(전치사+관사), ha ↔ a(~에), hanno ↔ anno(해, 년).", "cites": [8, 9] },
+          { "type": "terms", "items": [
+            { "it": "ho / o", "ko": "avere의 1인칭 단수 / 또는" },
+            { "it": "ha / a", "ko": "avere의 3인칭 단수 / ~에, ~로" },
+            { "it": "hanno / anno", "ko": "avere의 3인칭 복수 / 해, 년" }
+          ], "cites": [7, 8, 9, 17] },
+          { "type": "it", "it": "Ho una macchina.", "ko": "나는 차가 있어요.", "cites": [7, 18] },
+          { "type": "it", "it": "Ho diciassette anni.", "ko": "나는 열일곱 살이에요. (말 그대로: 17년을 가지고 있어요)", "cites": [7, 17] },
+          { "type": "p", "text": "위크셔너리의 예문처럼 나이를 말할 때는 **avere**를 써요.", "cites": [7] }
+        ]
+      },
+      {
+        "heading": "Essere e avere ausiliari — 도우미 동사",
+        "blocks": [
+          { "type": "p", "text": "essere와 avere는 다른 동사를 도와 **복합 시제**(tempi composti)를 만드는 **조동사**(verbo ausiliare)로도 쓰여요. 복합 시제는 \"조동사 + 과거 분사\"로 만들어요. 이것은 A2 단계의 근과거(passato prossimo)에서 자세히 배워요.", "cites": [2, 5, 7], "key": true },
+          { "type": "it", "it": "Ho fatto un errore.", "ko": "나는 실수를 했어요. (ho + fatto)", "cites": [7] },
+          { "type": "terms", "items": [
+            { "it": "ausiliare", "ko": "(문법) 조동사, 도우미 동사" }
+          ], "cites": [2, 14] }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          { "type": "p", "text": "문제와 보기를 이탈리아어로 냈어요. 답을 고른 뒤 **정답과 풀이**를 눌러 확인하세요.", "cites": [2] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «Noi ___ qui.»", "choices": ["sono", "siamo", "siete", "è", "sei"], "answer": 2, "explain": "noi(우리)에 맞는 essere의 현재형은 **siamo**예요: Noi siamo qui (우리는 여기 있어요).", "cites": [5, 6] },
+          { "type": "quiz", "lang": "it", "q": "Qual è la forma di «avere» per «loro»?", "choices": ["ha", "hanno", "anno", "avete", "abbiamo"], "answer": 2, "explain": "loro(그들)에 맞는 avere는 **hanno**예요. h가 없는 anno는 \"해, 년\"이라는 다른 낱말이에요.", "cites": [5, 7, 8, 17] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «Tu ___ una macchina.»", "choices": ["ai", "ha", "hai", "hanno", "avete"], "answer": 3, "explain": "tu(너)에 맞는 avere는 **hai**예요: Tu hai una macchina (너는 차가 있어). h가 없는 ai는 전치사+관사예요.", "cites": [5, 7, 8] },
+          { "type": "quiz", "lang": "it", "q": "Quale pronome si usa per parlare a una persona nella forma di cortesia?", "choices": ["tu", "io", "noi", "Lei", "lui"], "answer": 4, "explain": "한 사람에게 높임말(forma di cortesia)로 말할 때는 **Lei**를 써요. 친한 사이에서는 tu를 써요.", "cites": [2, 4, 5] },
+          { "type": "quiz", "lang": "it", "q": "«Sono italiano.» Qual è il soggetto sottinteso?", "choices": ["tu", "lui", "io", "voi", "noi"], "answer": 3, "explain": "sono는 io와 loro에 쓰는데, italiano가 단수라서 빠진 주어는 **io**예요: (Io) sono italiano (나는 이탈리아 사람이에요).", "cites": [5, 6, 22] }
+        ]
+      }
+    ],
+    "sources": [
+      { "n": 1, "url": "https://it.wikipedia.org/wiki/Pronome_personale_in_italiano", "title": "Wikipedia (it) — Pronome personale in italiano" },
+      { "n": 2, "url": "https://it.wikipedia.org/wiki/Grammatica_italiana", "title": "Wikipedia (it) — Grammatica italiana" },
+      { "n": 3, "url": "https://www.treccani.it/enciclopedia/pronomi-personali_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — personali, pronomi (Federica Da Milano, 2011)" },
+      { "n": 4, "url": "https://www.treccani.it/enciclopedia/pronomi-allocutivi_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — allocutivi, pronomi (Piera Molinelli, 2010)" },
+      { "n": 5, "url": "https://en.wikipedia.org/wiki/Italian_grammar", "title": "Wikipedia (en) — Italian grammar" },
+      { "n": 6, "url": "https://en.wiktionary.org/wiki/essere", "title": "Wiktionary — essere" },
+      { "n": 7, "url": "https://en.wiktionary.org/wiki/avere", "title": "Wiktionary — avere" },
+      { "n": 8, "url": "https://it.wikipedia.org/wiki/H", "title": "Wikipedia (it) — H" },
+      { "n": 9, "url": "https://en.wikipedia.org/wiki/Italian_orthography", "title": "Wikipedia (en) — Italian orthography" },
+      { "n": 10, "url": "https://en.wiktionary.org/wiki/pronome", "title": "Wiktionary — pronome" },
+      { "n": 11, "url": "https://en.wiktionary.org/wiki/soggetto", "title": "Wiktionary — soggetto" },
+      { "n": 12, "url": "https://en.wiktionary.org/wiki/persona", "title": "Wiktionary — persona" },
+      { "n": 13, "url": "https://en.wiktionary.org/wiki/cortesia", "title": "Wiktionary — cortesia" },
+      { "n": 14, "url": "https://en.wiktionary.org/wiki/ausiliare", "title": "Wiktionary — ausiliare" },
+      { "n": 15, "url": "https://en.wiktionary.org/wiki/%C3%A8", "title": "Wiktionary — è" },
+      { "n": 16, "url": "https://en.wiktionary.org/wiki/e", "title": "Wiktionary — e" },
+      { "n": 17, "url": "https://en.wiktionary.org/wiki/anno", "title": "Wiktionary — anno" },
+      { "n": 18, "url": "https://en.wiktionary.org/wiki/macchina", "title": "Wiktionary — macchina" },
+      { "n": 19, "url": "https://en.wiktionary.org/wiki/stanco", "title": "Wiktionary — stanco" },
+      { "n": 20, "url": "https://en.wiktionary.org/wiki/pronto", "title": "Wiktionary — pronto" },
+      { "n": 21, "url": "https://en.wiktionary.org/wiki/qui", "title": "Wiktionary — qui" },
+      { "n": 22, "url": "https://en.wiktionary.org/wiki/italiano", "title": "Wiktionary — italiano" },
+      { "n": 23, "url": "https://www.treccani.it/enciclopedia/soggetto_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — soggetto (Massimo Palermo, 2011)" },
+      { "n": 24, "url": "https://www.treccani.it/enciclopedia/alfabeto_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — alfabeto" }
+    ],
+    "written": "2026-12-09",
+    "checked": "2026-12-09"
   }
 ]
