@@ -12439,5 +12439,734 @@
     ],
     "written": "2026-12-08",
     "checked": "2026-12-08"
+  },
+  {
+    "id": "gk-scienziati-italiani",
+    "no": 5,
+    "subject": "일반 상식",
+    "stage": "입문",
+    "title": "이탈리아의 과학자들 — Galilei, Volta, Fermi, Natta, Levi-Montalcini",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "gk-costituzione-istituzioni"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학교 페이지는 일반 상식(cultura generale) 24문제가 학교에서 배우는 여러 과목과 오늘날의 역사·기술·**과학**·정치·사회 상식을 다룬다고 적었어요. 이번에는 과학 차례예요. 이탈리아 과학자(scienziati italiani) 여섯 사람을 **이름 – 발견이나 발명 – 해**로 짝지어 보고, 끝에서 노벨 물리학상을 받은 두 사람을 더 만나요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Galileo Galilei — 망원경으로 본 하늘",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**갈릴레오 갈릴레이**(Galileo Galilei)는 **1564년** 피사(Pisa)에서 태어나 **1642년** 아르체트리(Arcetri)에서 세상을 떠났어요. 이탈리아어 위키백과는 그를 '근대 과학의 아버지'(padre della scienza moderna)로 여겨지는 사람으로 소개해요.",
+            "cites": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**1610년**, 갈릴레이는 망원경(cannocchiale)으로 하늘을 관찰해서 **목성**(Giove) 둘레를 도는 **위성 4개**를 발견했어요. 메디치 가문을 기려 '메디치의 위성'(satelliti medicei)이라고 불렀어요. 이 발견을 『**시데레우스 눈치우스**』(Sidereus Nuncius)라는 책으로 알렸어요.",
+            "cites": [
+              2,
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel 1610 Galileo scopre quattro satelliti di Giove con il cannocchiale.",
+            "ko": "1610년에 갈릴레오는 망원경으로 목성의 위성 네 개를 발견해요.",
+            "cites": [
+              2,
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 네 위성의 이름은 **이오, 에우로파(유로파), 가니메데, 칼리스토**(Io, Europa, Ganimede, Callisto)예요. 모든 천체가 지구 둘레를 도는 것은 아님을 보여 주어서, 코페르니쿠스의 태양 중심설(teoria eliocentrica)을 뒷받침했어요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "갈릴레이는 지구가 움직인다는 생각을 지지했어요. 그래서 교회의 재판(processo)을 받았고, **1633년 6월 22일** 로마에서 유죄 판결을 받고 자기 생각을 거두어들여야 했어요. 이것을 이탈리아어로 **abiura**(포기 선언)라고 해요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Torricelli e Volta — 기압계와 전지",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**에반젤리스타 토리첼리**(Evangelista Torricelli, 1608~1647)는 갈릴레이가 세상을 떠난 뒤 토스카나 대공의 수학자 자리를 이어받았어요. 수은(mercurio)을 채운 유리관으로 **기압**(pressione atmosferica)을 재는 **기압계**(barometro)를 발명했어요.",
+            "cites": [
+              5,
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "발명한 해는 자료마다 달라요. 트레카니 백과사전은 **1644년**으로, 이탈리아어 위키백과의 「기압계」 글은 **1643년**으로 적었어요.",
+            "cites": [
+              8,
+              7
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Evangelista Torricelli ha inventato il barometro, lo strumento che misura la pressione atmosferica.",
+            "ko": "에반젤리스타 토리첼리는 기압을 재는 도구인 기압계를 발명했어요.",
+            "cites": [
+              5,
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**알레산드로 볼타**(Alessandro Volta, 1745~1827)는 코모(Como) 사람이에요. **1799년** 끝 무렵에 **전지**(pila)를 만들고, **1800년 3월 20일** 편지로 런던 왕립 학회(Royal Society)에 알렸어요.",
+            "cites": [
+              9,
+              10,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Alessandro Volta ha costruito la prima pila nel 1799.",
+            "ko": "알레산드로 볼타는 1799년에 첫 전지를 만들었어요.",
+            "cites": [
+              9,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "볼타 전지는 **구리**(rame)와 **아연**(zinco) 원판을 번갈아 쌓고, 사이사이에 젖은 천 같은 것을 끼운 기둥이에요. 적시는 물은 트레카니 백과사전에 산을 탄 물(acqua acidulata), 이탈리아어 위키백과에 소금물(acqua salata)로 나와요.",
+            "cites": [
+              11,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "analogy",
+            "text": "동전을 높이 쌓은 탑을 떠올려 보세요. 구리 동전, 젖은 천, 아연 동전을 되풀이해 쌓은 모양이에요. 이탈리아어 위키백과에 따르면 이렇게 쌓은 생김새 때문에 pila라는 이름이 붙었어요.",
+            "cites": [
+              12
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 전압의 단위 **볼트**(volt)는 볼타의 이름에서 왔어요. 볼타는 **메탄**(metano) 가스도 발견했어요.",
+            "cites": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Enrico Fermi — 원자핵과 첫 원자로",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**엔리코 페르미**(Enrico Fermi, 로마 1901 ~ 시카고 1954)는 물리학자(fisico)예요. 로마의 연구 모임 '**파니스페르나 거리의 청년들**'(i ragazzi di via Panisperna)을 이끌며, 느린 **중성자**(neutroni lenti)가 핵반응을 잘 일으킨다는 것을 발견했어요.",
+            "cites": [
+              13,
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 연구로 **1938년 노벨 물리학상**(premio Nobel per la fisica)을 받았어요. 스톡홀름에서 상을 받은 뒤 이탈리아로 돌아가지 않고 **미국**으로 건너갔어요.",
+            "cites": [
+              13,
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 같은 해 이탈리아에서는 **인종법**(leggi razziali)이 나왔고, 유대인이었던 아내 라우라 카폰(Laura Capon)이 그 박해의 대상이었어요.",
+            "cites": [
+              14
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Enrico Fermi ha ricevuto il premio Nobel per la fisica nel 1938.",
+            "ko": "엔리코 페르미는 1938년에 노벨 물리학상을 받았어요.",
+            "cites": [
+              13,
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "페르미는 세계 **첫 원자로**(reattore nucleare) 만들기를 이끌었어요. 이 원자로는 **1942년 12월 2일** **시카고** 대학교에서 처음으로 스스로 이어지는 핵 연쇄 반응(reazione a catena)을 일으켰어요.",
+            "cites": [
+              16,
+              17,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il 2 dicembre 1942 il primo reattore nucleare entra in funzione a Chicago.",
+            "ko": "1942년 12월 2일, 첫 원자로가 시카고에서 작동을 시작해요.",
+            "cites": [
+              16,
+              17
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Giulio Natta — 폴리미의 화학자와 플라스틱",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**줄리오 나타**(Giulio Natta, 1903~1979)는 화학 공학자예요. **1924년 폴리테크니코 디 밀라노**(Politecnico di Milano)를 졸업했고, 나중에 이 학교의 교수가 되었어요. 여러분이 준비하는 바로 그 학교예요.",
+            "cites": [
+              18,
+              19
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "나타는 **1954년** 3월에 새 플라스틱 재료인 **폴리프로필렌**(polipropilene isotattico)을 얻었어요. 그리고 **1963년**, 독일의 카를 치글러(Karl Ziegler)와 함께 **노벨 화학상**을 받았어요.",
+            "cites": [
+              18,
+              19
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Giulio Natta, professore al Politecnico di Milano, ha ricevuto il premio Nobel per la chimica nel 1963.",
+            "ko": "폴리테크니코 디 밀라노의 교수 줄리오 나타는 1963년에 노벨 화학상을 받았어요.",
+            "cites": [
+              18,
+              19,
+              20
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이 재료는 **모플렌**(Moplen)이라는 상품 이름으로 널리 알려졌어요. 트레카니 백과사전에 따르면 폴리프로필렌은 관, 그릇 같은 용기(contenitori), 전기 기구 부품, 섬유에 두루 쓰여요. 디자인과도 이어지는 재료죠.",
+            "cites": [
+              19,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Rita Levi-Montalcini — 신경을 자라게 하는 물질",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**리타 레비몬탈치니**(Rita Levi-Montalcini, 토리노 1909 ~ 로마 2012)는 신경을 연구한 과학자예요. 유대인 집안에서 태어났고, **1938년** 파시스트 정권의 **인종법**(leggi razziali) 때문에 대학 연구를 이어 갈 수 없었어요. 트레카니 백과사전에 따르면 토리노 집에 작은 '비밀' 실험실을 차리고 연구를 계속했어요.",
+            "cites": [
+              22,
+              23
+            ]
+          },
+          {
+            "type": "p",
+            "text": "전쟁 뒤에는 미국에서 연구하며 **신경 성장 인자**(fattore di crescita nervoso, 줄여서 **NGF**)를 발견했어요. 이 공로로 **1986년** 스탠리 코언(Stanley Cohen)과 함께 **노벨 생리학·의학상**을 받았어요.",
+            "cites": [
+              22,
+              23,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Rita Levi-Montalcini ha ricevuto il premio Nobel per la medicina nel 1986.",
+            "ko": "리타 레비몬탈치니는 1986년에 노벨 의학상을 받았어요.",
+            "cites": [
+              22,
+              23,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**2001년 8월 1일**에는 **종신 상원 의원**(senatrice a vita)이 되었어요. 이탈리아어 위키백과에 따르면 대통령 참피(Carlo Azeglio Ciampi)가 임명했어요.",
+            "cites": [
+              22,
+              23
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Altri due Nobel per la fisica — 물리학상 두 사람 더",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**굴리엘모 마르코니**(Guglielmo Marconi, 볼로냐 1874 ~ 로마 1937)는 선 없이 전파로 소식을 보내는 **무선 전신**(telegrafia senza fili)을 발전시켜 **1909년**에 카를 페르디난트 브라운(Carl Ferdinand Braun)과 함께 노벨 물리학상을 받았어요.",
+            "cites": [
+              25,
+              26
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**조르조 파리시**(Giorgio Parisi, 1948년 로마 출생)는 무질서해 보이는 **복잡계**(sistemi complessi) 연구로 **2021년**에 노벨 물리학상을 받았어요. 상의 절반이 파리시의 몫이었어요.",
+            "cites": [
+              27,
+              28
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "scienziato (남성) / scienziata (여성)",
+                "ko": "과학자"
+              },
+              {
+                "it": "fisico (남성)",
+                "ko": "물리학자"
+              },
+              {
+                "it": "chimica (여성)",
+                "ko": "화학"
+              },
+              {
+                "it": "scoperta (여성)",
+                "ko": "발견"
+              },
+              {
+                "it": "invenzione (여성)",
+                "ko": "발명"
+              },
+              {
+                "it": "premio (남성)",
+                "ko": "상"
+              }
+            ],
+            "cites": [
+              29,
+              30,
+              31,
+              32,
+              33,
+              34
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "cannocchiale (남성)",
+                "ko": "망원경"
+              },
+              {
+                "it": "satellite (남성)",
+                "ko": "위성"
+              },
+              {
+                "it": "barometro (남성)",
+                "ko": "기압계"
+              },
+              {
+                "it": "pressione (여성)",
+                "ko": "압력"
+              },
+              {
+                "it": "pila (여성)",
+                "ko": "전지, 건전지; 더미"
+              },
+              {
+                "it": "neutrone (남성)",
+                "ko": "중성자"
+              },
+              {
+                "it": "plastica (여성)",
+                "ko": "플라스틱"
+              }
+            ],
+            "cites": [
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "문제와 보기를 이탈리아어로 냈어요. 시험도 객관식(risposta multipla)이에요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha inventato la pila?",
+            "choices": [
+              "Galileo Galilei",
+              "Alessandro Volta",
+              "Evangelista Torricelli",
+              "Enrico Fermi",
+              "Giulio Natta"
+            ],
+            "answer": 2,
+            "explain": "전지(pila)를 발명한 사람은 **알레산드로 볼타**(Alessandro Volta)예요. 1799년에 만들어 1800년에 알렸어요. 토리첼리는 기압계(barometro)를 발명했어요.",
+            "cites": [
+              9,
+              12,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Che cosa ha scoperto Galileo nel 1610 con il cannocchiale?",
+            "choices": [
+              "Il gas metano",
+              "La pressione atmosferica",
+              "I neutroni lenti",
+              "Quattro satelliti di Giove",
+              "Il polipropilene"
+            ],
+            "answer": 4,
+            "explain": "갈릴레이는 1610년에 망원경(cannocchiale)으로 **목성의 위성 네 개**(quattro satelliti di Giove)를 발견했어요. 메탄(metano)은 볼타, 기압은 토리첼리, 느린 중성자는 페르미, 폴리프로필렌은 나타와 짝이에요.",
+            "cites": [
+              2,
+              4,
+              10,
+              5,
+              13,
+              18
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha ricevuto il premio Nobel per la medicina nel 1986?",
+            "choices": [
+              "Rita Levi-Montalcini",
+              "Giorgio Parisi",
+              "Guglielmo Marconi",
+              "Enrico Fermi",
+              "Giulio Natta"
+            ],
+            "answer": 1,
+            "explain": "1986년 노벨 의학상(premio Nobel per la medicina)은 **리타 레비몬탈치니**와 스탠리 코언이 받았어요. 파리시·마르코니·페르미는 물리학상(fisica), 나타는 화학상(chimica)이에요.",
+            "cites": [
+              22,
+              24,
+              28,
+              25,
+              15,
+              20
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale città entra in funzione il primo reattore nucleare nel 1942?",
+            "choices": [
+              "Roma",
+              "Milano",
+              "Stoccolma",
+              "Como",
+              "Chicago"
+            ],
+            "answer": 5,
+            "explain": "첫 원자로(primo reattore nucleare)는 1942년 12월 2일 **시카고**(Chicago)에서 작동했어요. 로마는 페르미가 태어난 도시, 스톡홀름은 노벨상을 받은 도시예요.",
+            "cites": [
+              16,
+              17,
+              13
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale premio Nobel ha ricevuto Giulio Natta nel 1963?",
+            "choices": [
+              "Il Nobel per la fisica",
+              "Il Nobel per la medicina",
+              "Il Nobel per la chimica",
+              "Il Nobel per la letteratura",
+              "Il Nobel per la pace"
+            ],
+            "answer": 3,
+            "explain": "나타는 1963년에 카를 치글러와 함께 노벨 **화학상**(premio Nobel per la **chimica**)을 받았어요.",
+            "cites": [
+              18,
+              19,
+              20
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/told/materie-del-told",
+        "title": "Politecnico di Milano — Le materie del TOLD"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/galileo-galilei/",
+        "title": "Treccani Enciclopedia — Galilei, Galileo"
+      },
+      {
+        "n": 3,
+        "url": "https://it.wikipedia.org/wiki/Galileo_Galilei",
+        "title": "Wikipedia (italiano) — Galileo Galilei"
+      },
+      {
+        "n": 4,
+        "url": "https://it.wikipedia.org/wiki/Satelliti_medicei",
+        "title": "Wikipedia (italiano) — Satelliti medicei"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/enciclopedia/evangelista-torricelli/",
+        "title": "Treccani Enciclopedia — Torricelli, Evangelista"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Evangelista_Torricelli",
+        "title": "Wikipedia (italiano) — Evangelista Torricelli"
+      },
+      {
+        "n": 7,
+        "url": "https://it.wikipedia.org/wiki/Barometro",
+        "title": "Wikipedia (italiano) — Barometro"
+      },
+      {
+        "n": 8,
+        "url": "https://www.treccani.it/enciclopedia/barometro/",
+        "title": "Treccani Enciclopedia — barometro"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/alessandro-volta/",
+        "title": "Treccani Enciclopedia — Volta, Alessandro"
+      },
+      {
+        "n": 10,
+        "url": "https://it.wikipedia.org/wiki/Alessandro_Volta",
+        "title": "Wikipedia (italiano) — Alessandro Volta"
+      },
+      {
+        "n": 11,
+        "url": "https://www.treccani.it/enciclopedia/pila/",
+        "title": "Treccani Enciclopedia — pila"
+      },
+      {
+        "n": 12,
+        "url": "https://it.wikipedia.org/wiki/Pila_di_Volta",
+        "title": "Wikipedia (italiano) — Pila di Volta"
+      },
+      {
+        "n": 13,
+        "url": "https://www.treccani.it/enciclopedia/enrico-fermi/",
+        "title": "Treccani Enciclopedia — Fermi, Enrico"
+      },
+      {
+        "n": 14,
+        "url": "https://it.wikipedia.org/wiki/Enrico_Fermi",
+        "title": "Wikipedia (italiano) — Enrico Fermi"
+      },
+      {
+        "n": 15,
+        "url": "https://www.nobelprize.org/prizes/physics/1938/fermi/facts/",
+        "title": "NobelPrize.org — Enrico Fermi, Physics 1938"
+      },
+      {
+        "n": 16,
+        "url": "https://it.wikipedia.org/wiki/Chicago_Pile-1",
+        "title": "Wikipedia (italiano) — Chicago Pile-1"
+      },
+      {
+        "n": 17,
+        "url": "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained",
+        "title": "University of Chicago News — The first nuclear reactor, explained"
+      },
+      {
+        "n": 18,
+        "url": "https://www.treccani.it/enciclopedia/giulio-natta/",
+        "title": "Treccani Enciclopedia — Natta, Giulio"
+      },
+      {
+        "n": 19,
+        "url": "https://it.wikipedia.org/wiki/Giulio_Natta",
+        "title": "Wikipedia (italiano) — Giulio Natta"
+      },
+      {
+        "n": 20,
+        "url": "https://www.nobelprize.org/prizes/chemistry/1963/natta/facts/",
+        "title": "NobelPrize.org — Giulio Natta, Chemistry 1963"
+      },
+      {
+        "n": 21,
+        "url": "https://www.treccani.it/enciclopedia/polipropilene/",
+        "title": "Treccani Enciclopedia — polipropilene"
+      },
+      {
+        "n": 22,
+        "url": "https://www.treccani.it/enciclopedia/rita-levi-montalcini/",
+        "title": "Treccani Enciclopedia — Levi-Montalcini, Rita"
+      },
+      {
+        "n": 23,
+        "url": "https://it.wikipedia.org/wiki/Rita_Levi-Montalcini",
+        "title": "Wikipedia (italiano) — Rita Levi-Montalcini"
+      },
+      {
+        "n": 24,
+        "url": "https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/facts/",
+        "title": "NobelPrize.org — Rita Levi-Montalcini, Physiology or Medicine 1986"
+      },
+      {
+        "n": 25,
+        "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/",
+        "title": "NobelPrize.org — Guglielmo Marconi, Physics 1909"
+      },
+      {
+        "n": 26,
+        "url": "https://it.wikipedia.org/wiki/Guglielmo_Marconi",
+        "title": "Wikipedia (italiano) — Guglielmo Marconi"
+      },
+      {
+        "n": 27,
+        "url": "https://www.treccani.it/enciclopedia/giorgio-parisi/",
+        "title": "Treccani Enciclopedia — Parisi, Giorgio"
+      },
+      {
+        "n": 28,
+        "url": "https://www.nobelprize.org/prizes/physics/2021/parisi/facts/",
+        "title": "NobelPrize.org — Giorgio Parisi, Physics 2021"
+      },
+      {
+        "n": 29,
+        "url": "https://en.wiktionary.org/wiki/scienziato",
+        "title": "Wiktionary — scienziato"
+      },
+      {
+        "n": 30,
+        "url": "https://en.wiktionary.org/wiki/fisico",
+        "title": "Wiktionary — fisico"
+      },
+      {
+        "n": 31,
+        "url": "https://en.wiktionary.org/wiki/chimica",
+        "title": "Wiktionary — chimica"
+      },
+      {
+        "n": 32,
+        "url": "https://en.wiktionary.org/wiki/scoperta",
+        "title": "Wiktionary — scoperta"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wiktionary.org/wiki/invenzione",
+        "title": "Wiktionary — invenzione"
+      },
+      {
+        "n": 34,
+        "url": "https://en.wiktionary.org/wiki/premio",
+        "title": "Wiktionary — premio"
+      },
+      {
+        "n": 35,
+        "url": "https://en.wiktionary.org/wiki/cannocchiale",
+        "title": "Wiktionary — cannocchiale"
+      },
+      {
+        "n": 36,
+        "url": "https://en.wiktionary.org/wiki/satellite",
+        "title": "Wiktionary — satellite"
+      },
+      {
+        "n": 37,
+        "url": "https://en.wiktionary.org/wiki/barometro",
+        "title": "Wiktionary — barometro"
+      },
+      {
+        "n": 38,
+        "url": "https://en.wiktionary.org/wiki/pressione",
+        "title": "Wiktionary — pressione"
+      },
+      {
+        "n": 39,
+        "url": "https://en.wiktionary.org/wiki/pila",
+        "title": "Wiktionary — pila"
+      },
+      {
+        "n": 40,
+        "url": "https://en.wiktionary.org/wiki/neutrone",
+        "title": "Wiktionary — neutrone"
+      },
+      {
+        "n": 41,
+        "url": "https://en.wiktionary.org/wiki/plastica",
+        "title": "Wiktionary — plastica"
+      }
+    ],
+    "written": "2026-12-10",
+    "checked": "2026-12-10"
   }
 ]
