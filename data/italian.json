@@ -4870,5 +4870,871 @@
       "https://logos.edu.iwate-u.ac.jp/jhoffice/class-4-communicative-ability-according-to-cefr/"
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "id": "progetto",
+    "name": "progetto",
+    "ipa": "proˈd͡ʒɛt.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "progetti",
+    "meanings": [
+      "계획, 구상",
+      "(건축·기술 등의) 설계, 프로젝트"
+    ],
+    "examples": [
+      {
+        "it": "Che progetti hai per quest'estate?",
+        "ko": "올여름에 어떤 계획이 있어?"
+      }
+    ],
+    "note": "Treccani는 essere in progetto를 \"(어떤 일이) 계획·설계 단계에 있다\"는 뜻으로 싣는다.",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A1",
+    "related": [
+      "modello",
+      "tecnica"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/progetto/",
+      "https://en.wiktionary.org/wiki/progetto",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "modello",
+    "name": "modello",
+    "ipa": "moˈdɛl.lo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "modelli",
+    "meanings": [
+      "본보기, 모범",
+      "(만들 때 기준이 되는) 모형, 원형",
+      "(예술가가 그리는) 모델, 패션모델"
+    ],
+    "examples": [
+      {
+        "it": "Attenersi al modello.",
+        "ko": "본보기를 따르다."
+      }
+    ],
+    "note": "모델이 여성이면 modella라고 한다(Treccani·Wiktionary). Treccani는 조각에서 최종 작품의 바탕이 되는 점토·석고 등의 모형도 modello라고 적는다.",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A1",
+    "related": [
+      "progetto",
+      "forma"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/modello/",
+      "https://en.wiktionary.org/wiki/modello",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "funzione",
+    "name": "funzione",
+    "ipa": "funˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "funzioni",
+    "meanings": [
+      "기능, 역할",
+      "직무, 직책",
+      "함수(수학)",
+      "(종교) 의식, 예식"
+    ],
+    "topics": [
+      "디자인"
+    ],
+    "level": "A1",
+    "related": [
+      "tecnica"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/funzione/",
+      "https://en.wiktionary.org/wiki/funzione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "creare",
+    "name": "creare",
+    "ipa": "kreˈa.re",
+    "pos": "동사",
+    "meanings": [
+      "만들어 내다, 창조하다",
+      "(상황·분위기 등을) 일으키다, 낳다"
+    ],
+    "examples": [
+      {
+        "it": "Ha creato un capolavoro, una vera opera d’arte.",
+        "ko": "그는 걸작, 진짜 예술 작품을 만들어 냈다."
+      }
+    ],
+    "note": "현재형은 io creo, 과거분사는 creato, 복합 시제는 avere로 만든다(Wiktionary).",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A1",
+    "related": [
+      "realizzare",
+      "produrre"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/creare/",
+      "https://en.wiktionary.org/wiki/creare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "realizzare",
+    "name": "realizzare",
+    "ipa": "re.a.lidˈd͡za.re",
+    "pos": "동사",
+    "meanings": [
+      "실현하다, 이루다",
+      "(영어 realize의 영향으로) 깨닫다, 실감하다"
+    ],
+    "examples": [
+      {
+        "it": "Finalmente ha realizzato il suo sogno di costruirsi una villa.",
+        "ko": "그는 마침내 별장을 짓겠다는 꿈을 이루었다."
+      }
+    ],
+    "note": "Treccani는 두 번째 뜻이 영어 to realize를 본뜬 것이라고 적고, Wiktionary도 영어에서 빌려 온 뜻이라고 적는다.",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A1",
+    "related": [
+      "creare",
+      "produrre"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/realizzare/",
+      "https://en.wiktionary.org/wiki/realizzare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "produrre",
+    "name": "produrre",
+    "ipa": "proˈdur.re",
+    "pos": "동사",
+    "meanings": [
+      "(땅·식물이) 내다, 열매를 맺다",
+      "생산하다, 제조하다",
+      "(결과·효과를) 일으키다"
+    ],
+    "examples": [
+      {
+        "it": "È un melo che produce ottime mele.",
+        "ko": "아주 좋은 사과가 열리는 사과나무다."
+      }
+    ],
+    "note": "불규칙 동사다: io produco, 과거분사 prodotto(두 사전 모두). Treccani는 작품을 만들어 내는 뜻(예술가가 작품을 produrre)도 싣는다.",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A1",
+    "related": [
+      "creare",
+      "realizzare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/produrre/",
+      "https://en.wiktionary.org/wiki/produrre",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "tecnica",
+    "name": "tecnica",
+    "ipa": "ˈtɛk.ni.ka",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "tecniche",
+    "meanings": [
+      "기술, 기법"
+    ],
+    "note": "Treccani는 tecnica del disegno(소묘 기법), tecnica dell’acquerello(수채화 기법)처럼 미술에도 쓰는 말로 보여 준다. 같은 꼴이 형용사 tecnico의 여성형이기도 하다(Wiktionary).",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A2",
+    "related": [
+      "tecnologia",
+      "progetto"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/tecnica/",
+      "https://en.wiktionary.org/wiki/tecnica",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "tecnologia",
+    "name": "tecnologia",
+    "ipa": "tek.no.loˈd͡ʒi.a",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "tecnologie",
+    "meanings": [
+      "기술, 테크놀로지"
+    ],
+    "note": "Treccani는 기술적 도구와 그 응용을 다루는 넓은 분야라고 풀고, 복수형 tecnologie를 자주 쓴다고 적는다.",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A1",
+    "related": [
+      "tecnica",
+      "innovazione"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/tecnologia/",
+      "https://en.wiktionary.org/wiki/tecnologia",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "innovazione",
+    "name": "innovazione",
+    "ipa": "in.no.vatˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "innovazioni",
+    "meanings": [
+      "혁신, 새로운 것을 도입함"
+    ],
+    "note": "Treccani는 새 방식·제도를 들이는 행위와, 그 결과로 생긴 새로운 변화(구체적인 새것) 둘 다를 가리킨다고 적는다.",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A2",
+    "related": [
+      "tecnologia"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/innovazione/",
+      "https://en.wiktionary.org/wiki/innovazione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "pratico",
+    "name": "pratico",
+    "ipa": "ˈpra.ti.ko",
+    "pos": "형용사",
+    "meanings": [
+      "실제적인, 실용적인",
+      "(어떤 일에) 능숙한, 경험이 있는"
+    ],
+    "note": "여성형 pratica, 남성 복수 pratici, 여성 복수 pratiche(Wiktionary). 능숙하다는 뜻일 때는 essere pratico di + 일·분야 꼴로 쓴다(Treccani).",
+    "topics": [
+      "디자인"
+    ],
+    "level": "A2",
+    "related": [
+      "tecnica"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/pratico/",
+      "https://en.wiktionary.org/wiki/pratico",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "lezione",
+    "name": "lezione",
+    "ipa": "letˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "lezioni",
+    "meanings": [
+      "수업, 강의",
+      "(비유) 교훈, 가르침"
+    ],
+    "note": "Treccani에 따르면 학교 수업 한 시간(보통 1시간)과 그 수업의 내용 둘 다를 lezione라고 한다. 어원인 라틴어 lectio는 \"읽기\"라는 뜻이다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A2",
+    "related": [
+      "insegnante",
+      "corso"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/lezione/",
+      "https://en.wiktionary.org/wiki/lezione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "esame",
+    "name": "esame",
+    "ipa": "eˈza.me",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "esami",
+    "meanings": [
+      "시험",
+      "검사, 살펴봄"
+    ],
+    "note": "Wiktionary는 전통 발음으로 eˈsa.me도 적는다. Treccani는 esame di maturità(졸업·입시 시험), esame universitario(대학 시험)처럼 학교 시험을 예로 든다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "voto",
+      "domanda"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/esame/",
+      "https://en.wiktionary.org/wiki/esame",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "corso",
+    "name": "corso",
+    "ipa": "ˈkor.so",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "corsi",
+    "meanings": [
+      "강좌, 수업 과정",
+      "(강물·시간·일 등의) 흐름, 진행"
+    ],
+    "note": "철자가 같은 corso(코르시카의·코르시카 사람)는 별개의 낱말이다(두 사전 모두 따로 싣고, Wiktionary는 발음을 ˈkɔr.so로 적는다). Treccani는 corso di cucina(요리 강좌), corso di fotografia(사진 강좌)처럼 쓴다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "lezione",
+      "scuola"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/corso2/",
+      "https://en.wiktionary.org/wiki/corso",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "studente",
+    "name": "studente",
+    "ipa": "stuˈdɛn.te",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "studenti",
+    "meanings": [
+      "학생(중·고등·대학교)"
+    ],
+    "examples": [
+      {
+        "it": "Ci conosciamo da quando eravamo studenti.",
+        "ko": "우리는 학생이던 때부터 알고 지냈다."
+      }
+    ],
+    "note": "여성형은 studentessa다(두 사전 모두).",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "insegnante",
+      "scuola"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/studente/",
+      "https://en.wiktionary.org/wiki/studente",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "scuola",
+    "name": "scuola",
+    "ipa": "ˈskwɔ.la",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "scuole",
+    "meanings": [
+      "학교"
+    ],
+    "note": "Treccani는 scuola materna(유치원), scuola elementare(초등학교)처럼 뒤에 말을 붙여 학교의 종류를 나타낸다고 적는다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "universita",
+      "studente"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/scuola/",
+      "https://en.wiktionary.org/wiki/scuola",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "universita",
+    "name": "università",
+    "ipa": "u.ni.ver.siˈta",
+    "pos": "명사",
+    "gender": "여성",
+    "meanings": [
+      "대학교"
+    ],
+    "note": "복수형이 단수와 같은 불변 명사다(Wiktionary). 끝의 à에 강세가 있다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "scuola",
+      "laurea"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/universita/",
+      "https://en.wiktionary.org/wiki/universit%C3%A0",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "laurea",
+    "name": "laurea",
+    "ipa": "ˈlaw.re.a",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "lauree",
+    "meanings": [
+      "대학 졸업 학위"
+    ],
+    "note": "Treccani에 따르면 이탈리아에서 laurea를 받으면 dottore라는 칭호를 쓸 수 있다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A2",
+    "related": [
+      "universita",
+      "esame"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/laurea/",
+      "https://en.wiktionary.org/wiki/laurea",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "compito",
+    "name": "compito",
+    "ipa": "ˈkom.pi.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "compiti",
+    "meanings": [
+      "해야 할 일, 임무",
+      "(학교) 숙제, 과제"
+    ],
+    "note": "Wiktionary는 o를 닫힌 소리(ˈkom.pi.to)와 열린 소리(ˈkɔm.pi.to)로 적는다. Treccani는 교실에서 치르는 필기시험(compito in classe)도 compito라고 한다. Wiktionary에는 어원이 다른 형용사 compito(\"예의 바른\")도 따로 실려 있다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "lezione",
+      "esame"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/compito/",
+      "https://en.wiktionary.org/wiki/compito",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "classe",
+    "name": "classe",
+    "ipa": "ˈklas.se",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "classi",
+    "meanings": [
+      "(학교의) 학급, 반, 학년",
+      "(사회의) 계급, 계층"
+    ],
+    "examples": [
+      {
+        "it": "Ripetere la classe.",
+        "ko": "같은 학년을 다시 다니다."
+      }
+    ],
+    "note": "Wiktionary는 수학·컴퓨터 등에서 쓰는 \"류, 클래스\"도 같은 낱말로 싣는다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "scuola",
+      "studente"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/classe/",
+      "https://en.wiktionary.org/wiki/classe",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "voto",
+    "name": "voto",
+    "ipa": "ˈvo.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "voti",
+    "meanings": [
+      "(학교의) 성적, 점수",
+      "투표, 표",
+      "(종교의) 서원, 서약"
+    ],
+    "examples": [
+      {
+        "it": "Presi un buon voto in inglese.",
+        "ko": "나는 영어에서 좋은 점수를 받았다."
+      },
+      {
+        "it": "Ogni voto conta.",
+        "ko": "모든 한 표가 중요하다."
+      }
+    ],
+    "note": "Treccani에 따르면 이탈리아의 점수는 고등학교 10점 만점, 대학 시험 30점 만점, 학위 심사 110점 만점이다.",
+    "topics": [
+      "학교"
+    ],
+    "level": "A1",
+    "related": [
+      "esame"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/voto/",
+      "https://en.wiktionary.org/wiki/voto",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "ipotesi",
+    "name": "ipotesi",
+    "ipa": "iˈpɔ.te.zi",
+    "pos": "명사",
+    "gender": "여성",
+    "meanings": [
+      "가설",
+      "(앞으로 있을 일에 대한) 가정"
+    ],
+    "note": "Treccani는 과학에서는 아직 실험으로 확인되지 않았지만 실험 결과를 설명할 수 있는 임시 법칙의 첫 공식을 뜻한다고 적는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "quesito",
+      "problema"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/ipotesi/",
+      "https://en.wiktionary.org/wiki/ipotesi",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "dimostrare",
+    "name": "dimostrare",
+    "ipa": "di.mosˈtra.re",
+    "pos": "동사",
+    "meanings": [
+      "(마음·태도 등을) 드러내 보이다",
+      "증명하다"
+    ],
+    "examples": [
+      {
+        "it": "Il candidato ha dimostrato sufficiente preparazione.",
+        "ko": "그 응시자는 충분한 준비를 갖추었음을 보여 주었다."
+      }
+    ],
+    "note": "Treccani는 두 번째 뜻의 예로 dimostrare un teorema(정리를 증명하다)를 든다. 현재형은 io dimostro다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "ipotesi",
+      "spiegare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/dimostrare/",
+      "https://en.wiktionary.org/wiki/dimostrare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "sezione",
+    "name": "sezione",
+    "ipa": "setˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "sezioni",
+    "meanings": [
+      "부문, 부서, 구획"
+    ],
+    "note": "Treccani는 원래 \"자름\"을 뜻하며, 기하에서는 도형을 직선이나 평면으로 자른 것(단면)도 가리킨다고 적는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "esame"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/sezione/",
+      "https://en.wiktionary.org/wiki/sezione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "calcolare",
+    "name": "calcolare",
+    "ipa": "kal.koˈla.re",
+    "pos": "동사",
+    "meanings": [
+      "계산하다, 산출하다"
+    ],
+    "note": "현재형은 io calcolo(Wiktionary). Treccani는 \"(비용 등을) 계산에 넣다\"는 뜻도 싣는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A2",
+    "related": [
+      "risolvere",
+      "problema"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/calcolare/",
+      "https://en.wiktionary.org/wiki/calcolare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "risolvere",
+    "name": "risolvere",
+    "ipa": "riˈzɔl.ve.re",
+    "pos": "동사",
+    "meanings": [
+      "(문제를) 풀다, 해결하다"
+    ],
+    "note": "과거분사가 사전마다 다르다. Treccani는 risoluto 또는 risolto를 싣고, Wiktionary는 이 뜻에서 risoluto는 옛 꼴이며 risolto를 쓴다고 적는다. Wiktionary는 전통 발음 riˈsɔl.ve.re도 적는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "problema",
+      "soluzione"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/risolvere/",
+      "https://en.wiktionary.org/wiki/risolvere",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "problema",
+    "name": "problema",
+    "ipa": "proˈblɛ.ma",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "problemi",
+    "meanings": [
+      "(풀어야 할) 문제",
+      "(해결해야 할) 어려운 일, 골칫거리"
+    ],
+    "note": "-a로 끝나지만 남성 명사다(두 사전 모두 남성). 복수형은 problemi다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "soluzione",
+      "quesito"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/problema/",
+      "https://en.wiktionary.org/wiki/problema",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "soluzione",
+    "name": "soluzione",
+    "ipa": "so.lutˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "soluzioni",
+    "meanings": [
+      "(문제의) 해답, 해결",
+      "(수학) 해",
+      "(화학) 용액"
+    ],
+    "note": "Treccani는 대수학에서 방정식을 만족시키는 수를 soluzione(또는 radice)라고 부른다고 적는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "problema",
+      "risolvere"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/soluzione/",
+      "https://en.wiktionary.org/wiki/soluzione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "esempio",
+    "name": "esempio",
+    "ipa": "eˈzɛm.pjo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "esempi",
+    "meanings": [
+      "예, 보기"
+    ],
+    "note": "\"예를 들어\"는 per esempio 또는 ad esempio라고 한다(Wiktionary). Wiktionary는 eˈzem.pjo 발음도 적는다. Treccani는 따라 할 만한 (또는 피해야 할) 본보기라는 뜻도 싣는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "modello",
+      "spiegare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/esempio/",
+      "https://en.wiktionary.org/wiki/esempio",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "spiegare",
+    "name": "spiegare",
+    "ipa": "spjeˈɡa.re",
+    "pos": "동사",
+    "meanings": [
+      "설명하다",
+      "(접힌 것을) 펼치다"
+    ],
+    "note": "현재형은 io spiego, tu spieghi처럼 h가 들어간다(Treccani). Wiktionary는 spiègo와 spiégo 두 가지 강세를 적는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "dimostrare",
+      "esempio"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/spiegare/",
+      "https://en.wiktionary.org/wiki/spiegare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "confrontare",
+    "name": "confrontare",
+    "ipa": "kon.fronˈta.re",
+    "pos": "동사",
+    "meanings": [
+      "비교하다, 대조하다",
+      "(사람·의견을) 맞대다, 대면시키다"
+    ],
+    "note": "현재형은 io confronto(두 사전 모두).",
+    "topics": [
+      "시험"
+    ],
+    "level": "A2",
+    "related": [
+      "dimostrare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/confrontare/",
+      "https://en.wiktionary.org/wiki/confrontare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-11"
   }
 ]
