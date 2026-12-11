@@ -2364,5 +2364,100 @@
     ],
     "written": "2026-12-09",
     "checked": "2026-12-09"
+  },
+  {
+    "id": "moka-bialetti-reading",
+    "no": 6,
+    "subject": "이탈리아어 독해",
+    "stage": "입문",
+    "title": "모카 포트 — 부엌의 이탈리아 디자인 읽기",
+    "version": "TOLD 디자인 2026/27",
+    "needs": ["salone-mobile-reading", "it-pronomi-essere-avere"],
+    "sections": [
+      {
+        "heading": "Prima di leggere — 읽기 전에",
+        "blocks": [
+          { "type": "p", "text": "이번 지문은 이탈리아 집에서 커피를 끓이는 도구, **모카**(moka)예요. 이탈리아어 위키백과는 모카를 이탈리아 산업 디자인 제품이라고 소개하고, 일 포스트(Il Post)는 모카가 이탈리아 공예와 디자인을 가장 잘 보여 주는 물건 가운데 하나로 인정받는다고 적어요.", "cites": [1, 3], "key": true },
+          { "type": "p", "text": "아래 지문은 이탈리아어 위키백과, 일 포스트, 도무스(Domus), 오메로 박물관, 아르트리부네(Artribune)의 내용을 쉬운 이탈리아어로 다시 쓴 거예요. 낱말을 먼저 훑어보고, 이탈리아어로 한 번 읽은 다음 한국어 뜻을 확인하세요.", "cites": [1, 2, 3, 4, 5, 6] }
+        ]
+      },
+      {
+        "heading": "Parole nuove — 새 낱말",
+        "blocks": [
+          { "type": "terms", "items": [{ "it": "caffettiera", "ko": "커피 끓이는 주전자, 커피포트" }, { "it": "officina", "ko": "작업장, 공방" }, { "it": "frazione", "ko": "(큰 마을에 딸린) 작은 마을" }, { "it": "alluminio", "ko": "알루미늄" }, { "it": "forma", "ko": "모양, 형태" }, { "it": "ottagonale", "ko": "팔각형의" }, { "it": "manico", "ko": "손잡이" }, { "it": "bachelite", "ko": "베이클라이트" }, { "it": "guerra", "ko": "전쟁" }, { "it": "figlio", "ko": "아들" }, { "it": "pubblicità", "ko": "광고" }, { "it": "omino", "ko": "작은 남자" }, { "it": "baffo (복수 baffi)", "ko": "콧수염" }, { "it": "personaggio", "ko": "(이야기·광고 속의) 인물, 캐릭터" }, { "it": "inventare", "ko": "발명하다" }, { "it": "venire da", "ko": "…에서 오다" }], "cites": [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 29, 27] }
+        ]
+      },
+      {
+        "heading": "Il testo — 지문",
+        "blocks": [
+          { "type": "it", "it": "La moka è una caffettiera italiana per la casa.", "ko": "모카는 집에서 쓰는 이탈리아 커피포트예요.", "cites": [1, 3, 7], "key": true },
+          { "type": "it", "it": "Secondo molte fonti, Alfonso Bialetti inventa la moka nel 1933.", "ko": "여러 자료에 따르면, 알폰소 비알레티가 1933년에 모카를 발명해요.", "cites": [1, 3, 4, 5], "key": true },
+          { "type": "it", "it": "La sua officina è a Crusinallo, una piccola frazione di Omegna.", "ko": "그의 작업장은 오메냐에 딸린 작은 마을 크루시날로에 있어요.", "cites": [2, 3], "key": true },
+          { "type": "it", "it": "La moka è di alluminio e ha una forma ottagonale.", "ko": "모카는 알루미늄으로 되어 있고 팔각형 모양이에요.", "cites": [1, 3, 5], "key": true },
+          { "type": "it", "it": "Il manico è di bachelite.", "ko": "손잡이는 베이클라이트로 되어 있어요.", "cites": [1, 3], "key": true },
+          { "type": "it", "it": "Il nome «moka» viene da Mokha, una città dello Yemen.", "ko": "'모카'라는 이름은 예멘의 도시 모카(Mokha)에서 왔어요.", "cites": [1, 3, 4, 6], "key": true },
+          { "type": "it", "it": "Dopo la guerra, il figlio Renato fa molta pubblicità.", "ko": "전쟁이 끝난 뒤, 아들 레나토가 광고를 많이 해요.", "cites": [2, 3], "key": true },
+          { "type": "it", "it": "Paul Campani disegna l'omino con i baffi, il personaggio della pubblicità.", "ko": "폴 캄파니가 광고 캐릭터인 '콧수염 난 작은 남자'를 그려요.", "cites": [2, 3, 4], "key": true },
+          { "type": "it", "it": "Oggi la moka è in due musei importanti: il MoMA di New York e la Triennale di Milano.", "ko": "지금 모카는 중요한 박물관 두 곳, 뉴욕 MoMA와 밀라노 트리엔날레에 있어요.", "cites": [1, 3], "key": true }
+        ]
+      },
+      {
+        "heading": "Note sul testo — 지문 더 알기",
+        "blocks": [
+          { "type": "p", "text": "**발명 이야기**: 일 포스트, 도무스, 오메로 박물관은 모두 알폰소 비알레티가 1933년에 모카를 만들었다고 적어요. 그런데 이탈리아어 위키백과의 'Bialetti' 글은 1933년에 발명했다는 것은 회사의 주장이고 확실한 증거는 없다고 해요. 이 글은 모카가 'Triplerapid miracol 900'(1937년 특허)에서 직접 영감을 받았다고도 적어요. 아르트리부네는 비알레티가 1933년에 발명가 루이지 데 폰티(Luigi De Ponti)와 함께 내놓았다고 적어요. 그래서 지문에 \"Secondo molte fonti\"(여러 자료에 따르면)를 붙였어요.", "cites": [2, 3, 4, 5, 6], "key": true },
+          { "type": "p", "text": "**이름이 붙은 때**도 자료마다 달라요. 아르트리부네는 알폰소가 '모카'라는 이름을 붙였다고 적고, 오메로 박물관이 실은 키아라 알레시(Chiara Alessi)의 글은 알폰소가 'macchinetta'(작은 기계, 커피 끓이는 기구)라고만 불렀고 '모카'라는 이름은 1950년대에 레나토가 붙였다고 해요.", "cites": [5, 6, 28] },
+          { "type": "p", "text": "**콧수염 난 작은 남자**가 태어난 해도 위키백과의 'Bialetti' 글은 1952년, 도무스는 1953년이라고 적어요. 1958년에 텔레비전 광고 프로그램 '카로셀로'(Carosello)에 나오기 시작했다는 점은 두 자료가 같아요.", "cites": [2, 4] },
+          { "type": "p", "text": "지문의 **di**를 보세요. \"di alluminio\", \"di bachelite\"처럼 **di + 재료**는 '…(으)로 된'이라는 뜻이에요. 제품이 무엇으로 만들어졌는지 말할 때 쓸 수 있어요.", "cites": [26] }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          { "type": "p", "text": "실제 시험처럼 **지문에 적힌 내용만으로** 답을 고르세요. 문제와 보기는 이탈리아어예요. 문제와 보기에 나오는 새 낱말은 바로 아래에 있어요.", "cites": [1, 3] },
+          { "type": "terms", "items": [{ "it": "legno", "ko": "나무(재료)" }, { "it": "vetro", "ko": "유리" }, { "it": "carta", "ko": "종이" }, { "it": "rotondo (여성형 rotonda)", "ko": "둥근" }, { "it": "sedia", "ko": "의자" }, { "it": "materiale", "ko": "재료" }, { "it": "artista", "ko": "예술가" }], "cites": [22, 23, 24, 25, 30, 31, 32] },
+          { "type": "quiz", "lang": "it", "q": "Che cos'è la moka?", "choices": ["Un museo", "Una città italiana", "Una caffettiera", "Una sedia", "Una fiera"], "answer": 3, "explain": "첫째 문장 \"La moka è **una caffettiera** italiana per la casa.\"에 답이 있어요.", "cites": [1, 3, 7] },
+          { "type": "quiz", "lang": "it", "q": "Secondo il testo, chi inventa la moka?", "choices": ["Renato Bialetti", "Paul Campani", "Un designer di New York", "Alfonso Bialetti", "Un artista di Milano"], "answer": 4, "explain": "둘째 문장 \"…**Alfonso Bialetti** inventa la moka nel 1933.\"에 답이 있어요. 레나토(Renato)는 광고를 많이 한 아들이고(일곱째 문장), 캄파니(Campani)는 광고 캐릭터를 그린 사람이에요(여덟째 문장).", "cites": [1, 2, 3, 4, 5] },
+          { "type": "quiz", "lang": "it", "q": "Di che materiale è il manico della moka?", "choices": ["Di bachelite", "Di alluminio", "Di legno", "Di vetro", "Di carta"], "answer": 1, "explain": "다섯째 문장 \"Il manico è **di bachelite**.\"에 답이 있어요. 지문은 모카가 알루미늄으로 되어 있다고 하지만(넷째 문장), 손잡이(manico)의 재료는 따로 말해요.", "cites": [1, 3] },
+          { "type": "quiz", "lang": "it", "q": "Da dove viene il nome «moka»?", "choices": ["Dal nome del figlio di Alfonso", "Da una città dello Yemen", "Da un museo di New York", "Dal nome dell'officina", "Da un personaggio della pubblicità"], "answer": 2, "explain": "여섯째 문장 \"Il nome «moka» viene da Mokha, **una città dello Yemen**.\"에 답이 있어요. venire da는 '…에서 오다'예요.", "cites": [1, 3, 4, 6, 27] },
+          { "type": "quiz", "lang": "it", "q": "Secondo il testo, quale frase è vera?", "choices": ["La moka ha una forma rotonda.", "L'officina di Alfonso è a Milano.", "Renato è il padre di Alfonso.", "Paul Campani inventa la moka.", "La moka è in un museo di New York."], "answer": 5, "explain": "아홉째 문장 \"Oggi la moka è in due musei importanti: **il MoMA di New York**…\" 때문에 E가 맞아요. 지문에서 모카는 팔각형이고(넷째 문장), 작업장은 크루시날로에 있고(셋째 문장), 레나토는 알폰소의 아들이고(일곱째 문장), 캄파니는 광고 캐릭터를 그렸어요(여덟째 문장).", "cites": [1, 2, 3, 4, 5] }
+        ]
+      }
+    ],
+    "sources": [
+      { "n": 1, "url": "https://it.wikipedia.org/wiki/Moka", "title": "Wikipedia (it) — Moka" },
+      { "n": 2, "url": "https://it.wikipedia.org/wiki/Bialetti", "title": "Wikipedia (it) — Bialetti" },
+      { "n": 3, "url": "https://www.ilpost.it/2013/08/21/moka-bialetti-caffe/", "title": "Il Post — Gli 80 anni della moka (2013)" },
+      { "n": 4, "url": "https://www.domusweb.it/en/design/2023/02/12/moka-express-a-masterpiece-of-design-and-communication.html", "title": "Domus — Moka Express, a masterpiece of design and communication (2023)" },
+      { "n": 5, "url": "https://museoomero.it/opere/moka/", "title": "Museo Tattile Statale Omero — Moka" },
+      { "n": 6, "url": "https://www.artribune.com/progettazione/design/2025/04/bialetti-design-progetto/", "title": "Artribune — I dimenticati dell'arte: la storia di Alfonso Bialetti (2025)" },
+      { "n": 7, "url": "https://www.treccani.it/vocabolario/moka/", "title": "Treccani, Vocabolario — mòka" },
+      { "n": 8, "url": "https://en.wiktionary.org/wiki/caffettiera", "title": "Wiktionary — caffettiera" },
+      { "n": 9, "url": "https://en.wiktionary.org/wiki/officina", "title": "Wiktionary — officina" },
+      { "n": 10, "url": "https://en.wiktionary.org/wiki/frazione", "title": "Wiktionary — frazione" },
+      { "n": 11, "url": "https://en.wiktionary.org/wiki/alluminio", "title": "Wiktionary — alluminio" },
+      { "n": 12, "url": "https://en.wiktionary.org/wiki/forma", "title": "Wiktionary — forma" },
+      { "n": 13, "url": "https://en.wiktionary.org/wiki/ottagonale", "title": "Wiktionary — ottagonale" },
+      { "n": 14, "url": "https://en.wiktionary.org/wiki/manico", "title": "Wiktionary — manico" },
+      { "n": 15, "url": "https://en.wiktionary.org/wiki/bachelite", "title": "Wiktionary — bachelite" },
+      { "n": 16, "url": "https://en.wiktionary.org/wiki/guerra", "title": "Wiktionary — guerra" },
+      { "n": 17, "url": "https://en.wiktionary.org/wiki/figlio", "title": "Wiktionary — figlio" },
+      { "n": 18, "url": "https://en.wiktionary.org/wiki/pubblicit%C3%A0", "title": "Wiktionary — pubblicità" },
+      { "n": 19, "url": "https://en.wiktionary.org/wiki/omino", "title": "Wiktionary — omino" },
+      { "n": 20, "url": "https://en.wiktionary.org/wiki/baffo", "title": "Wiktionary — baffo" },
+      { "n": 21, "url": "https://en.wiktionary.org/wiki/personaggio", "title": "Wiktionary — personaggio" },
+      { "n": 22, "url": "https://en.wiktionary.org/wiki/legno", "title": "Wiktionary — legno" },
+      { "n": 23, "url": "https://en.wiktionary.org/wiki/vetro", "title": "Wiktionary — vetro" },
+      { "n": 24, "url": "https://en.wiktionary.org/wiki/carta", "title": "Wiktionary — carta" },
+      { "n": 25, "url": "https://en.wiktionary.org/wiki/rotondo", "title": "Wiktionary — rotondo" },
+      { "n": 26, "url": "https://en.wiktionary.org/wiki/di", "title": "Wiktionary — di" },
+      { "n": 27, "url": "https://en.wiktionary.org/wiki/venire", "title": "Wiktionary — venire" },
+      { "n": 28, "url": "https://en.wiktionary.org/wiki/macchinetta", "title": "Wiktionary — macchinetta" },
+      { "n": 29, "url": "https://en.wiktionary.org/wiki/inventare", "title": "Wiktionary — inventare" },
+      { "n": 30, "url": "https://en.wiktionary.org/wiki/sedia", "title": "Wiktionary — sedia" },
+      { "n": 31, "url": "https://en.wiktionary.org/wiki/materiale", "title": "Wiktionary — materiale" },
+      { "n": 32, "url": "https://en.wiktionary.org/wiki/artista", "title": "Wiktionary — artista" }
+    ],
+    "written": "2026-12-11",
+    "checked": "2026-12-11"
   }
 ]
