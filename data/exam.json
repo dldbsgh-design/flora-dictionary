@@ -13168,5 +13168,712 @@
     ],
     "written": "2026-12-10",
     "checked": "2026-12-10"
+  },
+  {
+    "id": "art-romanico",
+    "no": 9,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "로마네스크 미술 — arco a tutto sesto, Duomo di Modena, Wiligelmo, Pisa",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "art-paleocristiana-bizantina"
+    ],
+    "sections": [
+      {
+        "heading": "L'arte romanica — 로마네스크 미술이란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "앞 글의 초기 기독교·비잔틴 미술 다음 차례는 **로마네스크 미술**(arte romanica)이에요. 트레카니 백과사전은 이것을 **11~12세기**의 중세 미술 시기로 풀고, 이탈리아어 위키백과는 로마네스크 건축이 **11세기와 12세기**에 유럽, 특히 이탈리아에 퍼졌다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'arte romanica si sviluppa in Europa nell'XI e nel XII secolo.",
+            "ko": "로마네스크 미술은 11세기와 12세기에 유럽에서 발전해요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "시작과 끝을 적는 방식은 자료마다 조금 달라요. 이탈리아어 위키백과의 「Arte romanica」 글은 **10세기 끝** 무렵부터 고딕 미술이 자리 잡을 때까지로 보고, 그 끝이 프랑스에서는 12세기 중반, 이탈리아 같은 다른 나라에서는 그다음 세기 초였다고 설명해요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 \"로마네스크\"(romanico)라는 이름은 **로마 건축과 이어져 있다**는 뜻으로 붙었어요. 로마 건축에서 **아치**(arco), **기둥**(colonna), **각기둥**(pilastro), **둥근 천장**(volta) 같은 구조를 다시 가져왔기 때문이에요. 같은 글은 이 해석을 모두가 받아들이지는 않고, 비잔틴 건축에서 왔다고 보는 의견도 있다고 덧붙여요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 1000년 무렵 뒤 농사 기술이 좋아져 먹을 것이 늘고, 사람이 늘고, 장사와 도시가 다시 살아났어요. 그래서 새 건물, 특히 **교회**가 많이 필요해졌다고 해요. 트레카니 백과사전도 이 시기가 서유럽의 경제·정치·문화 변화와 겹친다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Archi, volte e muri — 아치, 둥근 천장, 두꺼운 벽",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 로마네스크 시기 내내 가장 많이 쓴 것은 **반원 아치**(arco a tutto sesto)이고, 이것이 다음 시기인 고딕 건축과 로마네스크를 가르는 점이에요. 트레카니 사전은 arco a tutto sesto를 **반원 모양**(semicircolare)의 아치로 풀어요.",
+            "cites": [
+              2,
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'arco a tutto sesto è un arco semicircolare.",
+            "ko": "반원 아치(arco a tutto sesto)는 반원 모양의 아치예요.",
+            "cites": [
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 **sesto**가 옛말로 **컴퍼스**(compasso)를 뜻한다고 적었고, 트레카니 사전도 sesto의 옛 뜻을 컴퍼스로 풀어요. 컴퍼스로 그린 반원을 떠올리면 기억하기 쉬워요.",
+            "cites": [
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 로마네스크 건축의 특징은 **여러 갈래 각기둥**(pilastri composti), **버팀벽**(contrafforti), **갈빗대 천장과 교차 천장**(volte a costoloni e a crociera)이에요. 이탈리아어 위키백과도 벽을 **아주 두껍고 튼튼하게** 쌓고, 창은 비교적 **작게** 냈다고 설명해요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 **교차 천장**(volta a crociera)은 두 개의 **반원통 천장**(volte a botte)이 서로 엇갈려 만나서 생기는 천장이에요.",
+            "cites": [
+              17
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 창이 작아서 교회 안은 꽤 **어두웠고**, 로마네스크에서 고딕으로 넘어가는 변화는 **더 밝은 빛**을 찾아 창을 넓혀 간 과정이었어요. 같은 글은 튼튼한 로마네스크 교회를 \"믿음의 요새\"(fortezza della fede)라고 불러요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il romanico in Italia — 이탈리아의 로마네스크",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "트레카니 백과사전은 이탈리아다운 특징으로 **종탑**(campanile)을 교회 몸체와 **따로 세운 것**, **정면**(facciata)을 중요하게 다룬 것, 작은 아치 장식과 **로지아**(logge)를 널리 쓴 것, 건물에 **조각**을 어울려 넣은 것을 들어요. 이탈리아어 위키백과도 이탈리아에서는 종탑이 따로 서 있다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "In Italia il campanile è spesso separato dalla chiesa.",
+            "ko": "이탈리아에서는 종탑이 교회와 떨어져 있는 일이 많아요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이탈리아의 교회 정면에는 둥근 **장미창**(rosone)이 있는 일이 많아요. 같은 글은 이탈리아에서 로마네스크를 대표하는 건물이 **대성당**(cattedrale)이고, 프랑스에서는 **수도원**(abbazia)이라고 설명해요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이탈리아의 로마네스크는 지역마다 많이 달라요. 북쪽은 **벽돌**(laterizio)을 많이 쓴 묵직한 모습이고, 토스카나의 도시들은 저마다 알아보기 쉬운 양식을 만들었어요. 트레카니 백과사전도 이탈리아에서 **롬바르디아 흐름**(corrente lombarda, 밀라노·파비아)이 두드러진다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 밀라노의 **산탐브로조 성당**(Basilica di Sant'Ambrogio)은 4세기에 처음 지어졌고, **1088년**부터 주교 안셀모 3세의 뜻으로 로마네스크 방식으로 거의 새로 지어졌어요. 옛 초기 기독교 성당의 평면(세 개의 네이브, 앞마당 회랑)은 그대로 이어받았다고 해요. 같은 위키백과의 「Architettura romanica」 글은 이 성당의 **갈빗대 교차 천장**이 유럽에서 가장 오래된 것 가운데 하나라고 적었어요.",
+            "cites": [
+              2,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il Duomo di Modena e Lanfranco — 모데나 대성당과 란프랑코",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**모데나 대성당**(Duomo di Modena)은 **1099년**에 짓기 시작했어요. 이탈리아어 위키백과는 바깥 벽의 비석에 **1099년 5월 26일**이 적혀 있다고 하고, 유네스코 누리집과 트레카니 백과사전도 1099년에 시작했다고 적었어요.",
+            "cites": [
+              4,
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La costruzione del Duomo di Modena è iniziata nel 1099.",
+            "ko": "모데나 대성당은 1099년에 짓기 시작했어요.",
+            "cites": [
+              4,
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "건축가는 **란프랑코**(Lanfranco)예요. 트레카니 백과사전은 그를 **롬바르디아 출신**(아마 코모 출신)의 건축가로 소개하고, 모데나 대성당을 에밀리아 로마네스크 건축의 **걸작**이라고 불러요. 유네스코 누리집도 대성당을 란프랑코의 작품으로 적었어요.",
+            "cites": [
+              4,
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 모데나 대성당은 처음에는 **나무 들보가 보이는 천장**이었고, 둥근 돌 천장(volte)은 나중에 덮었어요. 이탈리아어 위키백과도 모데나 대성당이 처음에는 나무 지붕틀(capriate)로 덮였다가 나중에 둥근 천장으로 바뀌었다고 적었어요.",
+            "cites": [
+              2,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "누가 짓게 했는지는 자료의 강조점이 달라요. 이탈리아어 위키백과는 주교 자리가 비어 있던 때 **시민들**이 새 대성당을 짓기로 정했다고 설명하고, 유네스코 누리집은 이 건물이 지은 사람들의 믿음과 함께 이를 맡긴 **카노사 가문**(Canossa)의 힘을 보여 준다고 적었어요.",
+            "cites": [
+              4,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "모데나 대성당은 종탑 **기를란디나**(Ghirlandina, Torre Civica)와 **그란데 광장**(Piazza Grande)과 함께 **1997년**에 유네스코 세계 유산이 되었어요. 이탈리아어 위키백과와 유네스코 누리집 모두 1997년으로 적었어요.",
+            "cites": [
+              4,
+              5
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Wiligelmo, lo scultore — 조각가 빌리겔모",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "모데나 대성당의 조각가는 **빌리겔모**(Wiligelmo)예요. 트레카니 백과사전에 따르면 그의 이름은 서양 조각사에서 **가장 이른 서명** 가운데 하나로, 대성당 정면의 기초 비석에 새겨져 있어요. 이탈리아어 위키백과도 그를 이탈리아에서 **자기 작품에 처음으로 서명한** 조각가 가운데 한 사람이라고 적었어요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Wiligelmo è tra i primi scultori a firmare le proprie opere.",
+            "ko": "빌리겔모는 자기 작품에 서명한 첫 조각가들 가운데 한 사람이에요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 빌리겔모를 칭찬하는 이 라틴어 글귀가 다른 글씨체로 쓰여 있어서, 분명히 **그가 죽은 뒤에**(postumi) 덧붙인 것이라고 설명해요. 유네스코 누리집은 모데나 대성당이 건축가(란프랑코)와 조각가(빌리겔모)의 협업이 건물 안의 글귀로 **기록된** 첫 건물들 가운데 하나라고 적었어요.",
+            "cites": [
+              5,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "가장 유명한 작품은 정면의 **대리석 부조 네 판**이에요. 트레카니 백과사전은 이것을 **창세기 이야기**(storie della Genesi) 부조라고 부르고, 이탈리아어 위키백과는 **천지 창조부터 노아까지**의 성경 이야기라고 적었어요. 아담과 하와의 창조, 원죄, 카인과 아벨, 노아의 방주 같은 장면이 있어요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "I quattro rilievi di Wiligelmo raccontano storie della Genesi.",
+            "ko": "빌리겔모의 부조 네 판은 창세기 이야기를 들려줘요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이 네 판은 처음부터 정면을 위해 만든 것이 아니었어요. 연구자 퀸타발레(Quintavalle)는 원래 성당 안 설교단의 판이었다가, 아마 **1117년 지진** 뒤에 정면 장식으로 다시 쓴 것이라고 보았어요.",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 빌리겔모의 조각은 매끈한 바탕에서 **묵직하게 튀어나오고**, 모양을 크게 **단순하게** 다듬었어요. 이탈리아어 위키백과는 배경을 거의 그리지 않고 인물이 **움직이는 순간**을 잡는다고 설명해요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Pisa: Cattedrale e Torre — 피사 대성당과 기울어진 탑",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과와 유네스코 누리집에 따르면 **피사 대성당**(Cattedrale di Pisa)은 **피사 로마네스크**의 첫 건물이에요. 짓기 시작한 해는 자료마다 달라요. 피사 대성당 관리처(Opera della Primaziale Pisana), 유네스코 누리집, 이탈리아어 위키백과의 「Duomo di Pisa」 글은 **1064년**, 트레카니 백과사전은 **1063년**으로 적었고, 위키백과의 「Architettura romanica」 글은 1063~1064년이라고 적었어요.",
+            "cites": [
+              2,
+              3,
+              9,
+              10,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "두 자료 모두 대성당이 **1118년**에 봉헌되었다고 적었어요. 처음 설계는 건축가 **부스케토**(Buscheto)가 했고, 건물을 늘리고 **정면**을 만든 사람은 **라이날도**(Rainaldo)예요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Cattedrale di Pisa è stata consacrata nel 1118.",
+            "ko": "피사 대성당은 1118년에 봉헌되었어요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "피사 대성당 관리처에 따르면 바깥벽에는 **아랍에서 온** 흰색과 검은색의 대비가 있어요. 이탈리아어 위키백과도 벽에 띠처럼 번갈아 넣은 **두 색 무늬**(bicromia a fasce)가 이슬람 스페인의 본보기에서 왔다고 적었어요. 관리처는 로마 시대 건물의 돌을 **다시 쓴 것**이 피사를 \"또 하나의 로마\"로 보이게 하려는 뜻이었다고 설명해요.",
+            "cites": [
+              2,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 대성당을 짓는 돈은 **1064년** 시칠리아 팔레르모 원정에서 얻은 전리품의 10분의 1에서 나왔어요.",
+            "cites": [
+              9
+            ]
+          },
+          {
+            "type": "p",
+            "text": "대성당이 있는 **두오모 광장**(Piazza del Duomo, 흔히 Piazza dei Miracoli)은 **1987년**에 유네스코 세계 유산이 되었어요. 유네스코 누리집과 이탈리아어 위키백과 모두 이곳의 네 건물을 **대성당, 세례당, 종탑, 묘지**(Camposanto)로 들어요. 유네스코 누리집은 이 피사 양식이 루카와 피스토이아, 그리고 사르데냐와 코르시카까지 퍼졌다고 적었어요.",
+            "cites": [
+              11,
+              27
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "유명한 **피사의 탑**(Torre di Pisa)은 사실 대성당의 **종탑**이에요. 피사 대성당 관리처는 이 탑이 도시를 지키는 데 쓰인 적이 없고, **종 일곱 개**로 시간을 알렸다고 설명해요. 이탈리아어 위키백과도 이 탑을 대성당의 따로 선 종탑으로 소개해요.",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Torre di Pisa è il campanile della cattedrale.",
+            "ko": "피사의 탑은 대성당의 종탑이에요.",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 공사는 **1173년** 8월 9일에 시작되었고, 짓는 첫 단계부터 **땅이 내려앉아** 기울기 시작했어요. 피사 대성당 관리처도 기초를 놓은 지 얼마 안 되어 탑에 \"알 수 없는 병\"(male oscuro)이 생겼다고 표현해요. 높이는 관리처가 **58.36m**로 적었고, 위키백과는 57m(기초까지 세면 58.36m)라고 풀어요. 기울어진 각도는 두 자료의 숫자가 달라서 여기에는 적지 않았어요.",
+            "cites": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "romanico (형용사, 여성 romanica)",
+                "ko": "로마네스크의"
+              },
+              {
+                "it": "arco a tutto sesto (남성)",
+                "ko": "반원 아치"
+              },
+              {
+                "it": "volta (여성)",
+                "ko": "(건축) 둥근 천장, 볼트"
+              },
+              {
+                "it": "volta a crociera (여성)",
+                "ko": "교차 천장 (두 반원통 천장이 엇갈린 천장)"
+              },
+              {
+                "it": "campanile (남성)",
+                "ko": "종탑"
+              }
+            ],
+            "cites": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              25
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "facciata (여성)",
+                "ko": "(건물의) 정면"
+              },
+              {
+                "it": "rosone (남성)",
+                "ko": "(건축) 둥근 장미창"
+              },
+              {
+                "it": "capitello (남성)",
+                "ko": "(기둥 위의) 기둥머리"
+              },
+              {
+                "it": "bassorilievo (남성)",
+                "ko": "얕은 부조"
+              },
+              {
+                "it": "cattedrale (여성)",
+                "ko": "대성당"
+              },
+              {
+                "it": "scultore (남성)",
+                "ko": "조각가"
+              }
+            ],
+            "cites": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "실제 시험처럼 문제와 보기를 이탈리아어로 냈어요.",
+            "cites": [
+              2,
+              4,
+              7
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi è l'architetto del Duomo di Modena?",
+            "choices": [
+              "Buscheto",
+              "Lanfranco",
+              "Wiligelmo",
+              "Rainaldo",
+              "Diotisalvi"
+            ],
+            "answer": 2,
+            "explain": "모데나 대성당의 건축가(architetto)는 **란프랑코**(Lanfranco)예요. 빌리겔모(Wiligelmo)는 같은 성당의 조각가(scultore)이고, 부스케토와 라이날도는 피사 대성당의 건축가예요.",
+            "cites": [
+              4,
+              5,
+              6,
+              9,
+              10
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale tipo di arco è tipico dell'architettura romanica?",
+            "choices": [
+              "Arco acuto",
+              "Arco a tutto sesto",
+              "Arco ribassato",
+              "Arco rialzato",
+              "Arco a ferro di cavallo"
+            ],
+            "answer": 2,
+            "explain": "로마네스크 건축에서 가장 많이 쓴 것은 **반원 아치**(arco a tutto sesto)예요. 이탈리아어 위키백과에 따르면 이것이 고딕 건축과 로마네스크를 가르는 점이에요.",
+            "cites": [
+              2,
+              15
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale anno è iniziata la costruzione del Duomo di Modena?",
+            "choices": [
+              "1064",
+              "1099",
+              "1118",
+              "1173",
+              "1997"
+            ],
+            "answer": 2,
+            "explain": "모데나 대성당은 **1099년**에 짓기 시작했어요. 1064년은 피사 대성당을 시작한 해(트레카니는 1063년), 1118년은 피사 대성당이 봉헌된 해, 1173년은 피사의 탑 공사가 시작된 해, 1997년은 모데나가 세계 유산이 된 해예요.",
+            "cites": [
+              4,
+              5,
+              9,
+              10,
+              12
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Che cosa raccontano i quattro rilievi di Wiligelmo sulla facciata del Duomo di Modena?",
+            "choices": [
+              "Storie della Genesi",
+              "La vita di san Geminiano",
+              "Giustiniano e Teodora",
+              "La costruzione della torre",
+              "Le crociate"
+            ],
+            "answer": 1,
+            "explain": "빌리겔모의 부조(rilievi) 네 판은 **창세기 이야기**(storie della Genesi), 곧 천지 창조부터 노아까지를 들려줘요. 유스티니아누스와 테오도라(Giustiniano e Teodora)는 앞 글 「초기 기독교·비잔틴 미술」에 나온 인물들이에요.",
+            "cites": [
+              7,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Che cosa è, in realtà, la Torre di Pisa?",
+            "choices": [
+              "Una torre di difesa",
+              "Il campanile della cattedrale",
+              "Un faro per le navi",
+              "Il palazzo del Comune",
+              "Una torre di una famiglia nobile"
+            ],
+            "answer": 2,
+            "explain": "피사의 탑은 도시를 지키는 탑이 아니라 대성당의 **종탑**(campanile della cattedrale)이에요. 피사 대성당 관리처에 따르면 종 일곱 개로 시간을 알렸어요.",
+            "cites": [
+              12,
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://it.wikipedia.org/wiki/Arte_romanica",
+        "title": "Wikipedia (italiano) — Arte romanica"
+      },
+      {
+        "n": 2,
+        "url": "https://it.wikipedia.org/wiki/Architettura_romanica",
+        "title": "Wikipedia (italiano) — Architettura romanica"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/romanico/",
+        "title": "Treccani Enciclopedia — Romanico"
+      },
+      {
+        "n": 4,
+        "url": "https://it.wikipedia.org/wiki/Duomo_di_Modena",
+        "title": "Wikipedia (italiano) — Duomo di Modena"
+      },
+      {
+        "n": 5,
+        "url": "https://whc.unesco.org/en/list/827/",
+        "title": "UNESCO World Heritage Centre — Cathedral, Torre Civica and Piazza Grande, Modena"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/enciclopedia/lanfranco/",
+        "title": "Treccani Enciclopedia — Lanfranco"
+      },
+      {
+        "n": 7,
+        "url": "https://it.wikipedia.org/wiki/Wiligelmo",
+        "title": "Wikipedia (italiano) — Wiligelmo"
+      },
+      {
+        "n": 8,
+        "url": "https://www.treccani.it/enciclopedia/wiligelmo/",
+        "title": "Treccani Enciclopedia — Wiligelmo"
+      },
+      {
+        "n": 9,
+        "url": "https://it.wikipedia.org/wiki/Duomo_di_Pisa",
+        "title": "Wikipedia (italiano) — Duomo di Pisa"
+      },
+      {
+        "n": 10,
+        "url": "https://www.opapisa.it/visita/cattedrale/",
+        "title": "Opera della Primaziale Pisana — Cattedrale"
+      },
+      {
+        "n": 11,
+        "url": "https://whc.unesco.org/en/list/395/",
+        "title": "UNESCO World Heritage Centre — Piazza del Duomo, Pisa"
+      },
+      {
+        "n": 12,
+        "url": "https://it.wikipedia.org/wiki/Torre_di_Pisa",
+        "title": "Wikipedia (italiano) — Torre di Pisa"
+      },
+      {
+        "n": 13,
+        "url": "https://www.opapisa.it/visita/torre-pendente/",
+        "title": "Opera della Primaziale Pisana — Torre Pendente"
+      },
+      {
+        "n": 14,
+        "url": "https://it.wikipedia.org/wiki/Basilica_di_Sant'Ambrogio",
+        "title": "Wikipedia (italiano) — Basilica di Sant'Ambrogio"
+      },
+      {
+        "n": 15,
+        "url": "https://www.treccani.it/vocabolario/sesto2/",
+        "title": "Treccani Vocabolario — sesto²"
+      },
+      {
+        "n": 16,
+        "url": "https://it.wikipedia.org/wiki/Arco_a_tutto_sesto",
+        "title": "Wikipedia (italiano) — Arco a tutto sesto"
+      },
+      {
+        "n": 17,
+        "url": "https://it.wikipedia.org/wiki/Volta_a_crociera",
+        "title": "Wikipedia (italiano) — Volta a crociera"
+      },
+      {
+        "n": 18,
+        "url": "https://en.wiktionary.org/wiki/romanico",
+        "title": "Wiktionary — romanico"
+      },
+      {
+        "n": 19,
+        "url": "https://en.wiktionary.org/wiki/campanile",
+        "title": "Wiktionary — campanile"
+      },
+      {
+        "n": 20,
+        "url": "https://en.wiktionary.org/wiki/facciata",
+        "title": "Wiktionary — facciata"
+      },
+      {
+        "n": 21,
+        "url": "https://en.wiktionary.org/wiki/rosone",
+        "title": "Wiktionary — rosone"
+      },
+      {
+        "n": 22,
+        "url": "https://en.wiktionary.org/wiki/capitello",
+        "title": "Wiktionary — capitello"
+      },
+      {
+        "n": 23,
+        "url": "https://en.wiktionary.org/wiki/bassorilievo",
+        "title": "Wiktionary — bassorilievo"
+      },
+      {
+        "n": 24,
+        "url": "https://en.wiktionary.org/wiki/cattedrale",
+        "title": "Wiktionary — cattedrale"
+      },
+      {
+        "n": 25,
+        "url": "https://en.wiktionary.org/wiki/volta",
+        "title": "Wiktionary — volta"
+      },
+      {
+        "n": 26,
+        "url": "https://en.wiktionary.org/wiki/scultore",
+        "title": "Wiktionary — scultore"
+      },
+      {
+        "n": 27,
+        "url": "https://it.wikipedia.org/wiki/Piazza_dei_Miracoli",
+        "title": "Wikipedia (italiano) — Piazza dei Miracoli"
+      }
+    ],
+    "written": "2026-12-12",
+    "checked": "2026-12-12"
   }
 ]
