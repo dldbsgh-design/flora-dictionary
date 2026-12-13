@@ -13875,5 +13875,597 @@
     ],
     "written": "2026-12-12",
     "checked": "2026-12-12"
+  },
+  {
+    "id": "logic-sillogismo",
+    "no": 5,
+    "subject": "논리",
+    "stage": "기초",
+    "title": "삼단 논법 — sillogismo, premesse, termine medio, A E I O",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "logic-insiemi-venn",
+      "logic-proposizioni-negazione",
+      "logic-ipotesi-tesi"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "폴리테크니코 학교 페이지에 따르면 TOLD의 **논리**(Logica) 영역은 말이나 기호로 된 문제로 추상적인 추론 능력을 봐요. 오늘은 두 문장에서 세 번째 문장을 끌어내는 가장 오래된 추론 틀인 **삼단 논법**(sillogismo)을 공부해요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Il test di Logica verifica la capacità di ragionamento astratto.",
+            "ko": "논리 시험은 추상적으로 추론하는 능력을 확인해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Che cos'è un sillogismo — 삼단 논법이란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**삼단 논법**(sillogismo)은 **세 문장**으로 된 추론이에요. 앞의 두 문장을 **전제**(premesse)로 놓고, 거기서 **결론**(conclusione)을 끌어내요. 트레카니 사전은 '처음 두 문장을 전제로 놓아 결론을 끌어낼 수 있게 이어진 세 개의 평서문'이라고 풀고, 트레카니 수학 백과도 '두 전제를 놓으면 거기서 반드시 결론이 나오는 논증'이라고 설명해요. 학교 공부 사이트 Virgilio Sapere의 철학 교사 글도 '세 문장, 곧 두 전제와 하나의 결론'으로 이루어진다고 적었어요.",
+            "cites": [
+              2,
+              4,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Un sillogismo ha due premesse e una conclusione.",
+            "ko": "삼단 논법에는 전제 두 개와 결론 하나가 있어요.",
+            "cites": [
+              2,
+              4,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 말을 처음 쓰고 이론으로 만든 사람은 **아리스토텔레스**(Aristotele)예요. 트레카니 백과와 이탈리아어 위키백과가 모두 그렇게 적었고, 트레카니 수학 백과에 따르면 그 연구는 『분석론 전서』(Analitici Primi)에서 시작됐어요.",
+            "cites": [
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 사전과 트레카니 수학 백과가 드는 예는 다음과 같아요. ① 모든 사람은 죽는다. ② 모든 그리스 사람은 사람이다. ③ 그러므로 모든 그리스 사람은 죽는다. 이탈리아어 위키백과에도 같은 예가 있어요.",
+            "cites": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Tutti gli uomini sono mortali. Tutti i greci sono uomini. Quindi tutti i greci sono mortali.",
+            "ko": "모든 사람은 죽는다. 모든 그리스 사람은 사람이다. 그러므로 모든 그리스 사람은 죽는다.",
+            "cites": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "결론 앞에 오는 '그러므로'는 이탈리아어로 **quindi**예요. 트레카니 사전의 예문에서도 결론을 quindi로 시작해요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "I tre termini — 세 개의 개념 (대개념, 소개념, 매개념)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "삼단 논법에는 **개념**(termine)이 세 개 나와요. 트레카니 사전은 termine을 논리에서 '삼단 논법을 이루는 세 개념'이라고도 풀어요.",
+            "cites": [
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "두 전제에 **모두** 나오고 결론에는 나오지 않는 개념이 **매개념**(termine medio)이에요. 위의 예에서는 '사람'(uomini)이에요. 트레카니 사전과 트레카니 수학 백과가 같은 예로 설명하고, Virgilio Sapere의 글도 매개념이 '두 전제에 나오지만 결론에는 나오지 않는다'고 적었어요.",
+            "cites": [
+              2,
+              4,
+              6,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il termine medio compare in entrambe le premesse.",
+            "ko": "매개념은 두 전제에 모두 나와요.",
+            "cites": [
+              2,
+              6,
+              5,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "결론의 **술어**(predicato)가 **대개념**(termine maggiore), 결론의 **주어**(soggetto)가 **소개념**(termine minore)이에요. 위의 예에서 대개념은 '죽는다'(mortali), 소개념은 '그리스 사람'(greci)이에요. 트레카니 백과, 트레카니 수학 백과, 이탈리아어 위키백과가 모두 같은 뜻으로 설명해요.",
+            "cites": [
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il termine maggiore è il predicato della conclusione; il termine minore è il soggetto della conclusione.",
+            "ko": "대개념은 결론의 술어이고, 소개념은 결론의 주어예요.",
+            "cites": [
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 사전과 트레카니 수학 백과에 따르면, 대개념이 들어 있는 전제를 **대전제**(premessa maggiore), 소개념이 들어 있는 전제를 **소전제**(premessa minore)라고 해요. 위의 예에서 대전제는 ①, 소전제는 ②예요.",
+            "cites": [
+              7,
+              4
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La premessa maggiore contiene il termine maggiore; la premessa minore contiene il termine minore.",
+            "ko": "대전제에는 대개념이, 소전제에는 소개념이 들어 있어요.",
+            "cites": [
+              7,
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 매개념은 다른 두 개념을 이어 주는 연결 고리예요. 지난 시간에 배운 벤 다이어그램으로 보면, 위의 예에서 '그리스 사람'의 원은 '사람'의 원 안에 있고, '사람'의 원은 '죽는 것'의 원 안에 있어요. 위키백과도 '모든 A는 B다'를 'A가 B의 부분 집합이다'로 바꿔 쓸 수 있다고 적었어요.",
+            "cites": [
+              5
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "sillogismo",
+                "ko": "삼단 논법"
+              },
+              {
+                "it": "premessa (plurale: premesse)",
+                "ko": "전제"
+              },
+              {
+                "it": "premessa maggiore",
+                "ko": "대전제 (대개념이 든 전제)"
+              },
+              {
+                "it": "premessa minore",
+                "ko": "소전제 (소개념이 든 전제)"
+              },
+              {
+                "it": "conclusione",
+                "ko": "결론"
+              },
+              {
+                "it": "termine medio",
+                "ko": "매개념 (두 전제에 모두 나오는 개념)"
+              },
+              {
+                "it": "termine maggiore",
+                "ko": "대개념 (결론의 술어)"
+              },
+              {
+                "it": "termine minore",
+                "ko": "소개념 (결론의 주어)"
+              },
+              {
+                "it": "quindi",
+                "ko": "그러므로"
+              }
+            ],
+            "cites": [
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le proposizioni A, E, I, O — 네 가지 문장",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "삼단 논법의 문장은 네 가지 꼴로 나눠요. 트레카니 백과와 이탈리아어 위키백과('Quadrato delle opposizioni')가 같은 이름과 글자로 설명해요.\n- **A** 전칭 긍정(universale affermativa): 모든 S는 P다.\n- **E** 전칭 부정(universale negativa): 어떤 S도 P가 아니다.\n- **I** 특칭 긍정(particolare affermativa): 어떤 S는 P다.\n- **O** 특칭 부정(particolare negativa): 어떤 S는 P가 아니다.",
+            "cites": [
+              3,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "A: «Tutti gli S sono P». E: «Nessun S è P». I: «Qualche S è P». O: «Qualche S non è P».",
+            "ko": "A: 모든 S는 P다. E: 어떤 S도 P가 아니다. I: 어떤 S는 P다. O: 어떤 S는 P가 아니다.",
+            "cites": [
+              3,
+              8,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과에 따르면 이 글자들은 라틴어 동사 **affirmo**(나는 긍정한다)와 **nego**(나는 부정한다)에서 왔어요. 이탈리아어 위키백과도 같은 두 동사의 모음으로 분류한다고 적었어요.",
+            "cites": [
+              3,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 'Quadrato delle opposizioni' 글에 따르면 **A와 O**, **E와 I**는 **모순 관계**(contraddittorie)예요. 하나가 참이면 다른 하나는 반드시 거짓이에요. 예를 들어 '모든 사람은 희다'의 모순은 '어떤 사람은 희지 않다'예요. 지난 시간에 배운 '모두 그렇다'의 부정과 같은 이야기예요.",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La contraddittoria di «ogni uomo è bianco» è «qualche uomo non è bianco».",
+            "ko": "'모든 사람은 희다'의 모순은 '어떤 사람은 희지 않다'예요.",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "같은 글에 따르면 **A와 E**는 **반대 관계**(contrarie)라서 둘이 함께 참일 수는 없어요. 그래서 '모든 S는 P다'의 부정을 '어떤 S도 P가 아니다'로 고르면 틀려요.",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "universale affermativa",
+                "ko": "전칭 긍정 (A)"
+              },
+              {
+                "it": "universale negativa",
+                "ko": "전칭 부정 (E)"
+              },
+              {
+                "it": "particolare affermativa",
+                "ko": "특칭 긍정 (I)"
+              },
+              {
+                "it": "particolare negativa",
+                "ko": "특칭 부정 (O)"
+              },
+              {
+                "it": "qualche",
+                "ko": "어떤, 몇몇의"
+              },
+              {
+                "it": "contraddittorie",
+                "ko": "모순 관계인 (문장들)"
+              },
+              {
+                "it": "contrarie",
+                "ko": "반대 관계인 (문장들)"
+              }
+            ],
+            "cites": [
+              3,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Validità e verità — 타당함과 참",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "트레카니 백과에 따르면 삼단 논법은 **전제가 둘 다 참인데 결론이 거짓인 일이 없을 때, 그리고 그때만** **타당**(valida)해요. 트레카니 사전은 삼단 논법이 맞는지가 낱말의 뜻이 아니라 **형식**(forma)에 달려 있다고 하고, 이탈리아어 위키백과도 타당함은 문장들이 참인지에 달려 있지 않다고 해요.",
+            "cites": [
+              3,
+              2,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La validità di un sillogismo dipende dalla forma, non dalla verità delle premesse.",
+            "ko": "삼단 논법이 타당한지는 전제가 참인지가 아니라 형식에 달려 있어요.",
+            "cites": [
+              2,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 전제가 거짓인데도 타당한 삼단 논법의 예를 들어요. '기차는 연기를 낸다. 잔니는 기차다. 그러므로 잔니는 연기를 낸다.' 형식은 맞지만, 잔니가 기차라는 전제가 사실이 아니에요.",
+            "cites": [
+              5
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Il treno fuma. Gianni è un treno. Quindi Gianni fuma.",
+            "ko": "기차는 연기를 낸다. 잔니는 기차다. 그러므로 잔니는 연기를 낸다.",
+            "cites": [
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "타당하려면 **매개념이 적어도 한 번은 '주연'(distribuito)되어야 해요.** 트레카니 백과와 이탈리아어 위키백과가 모두 이 규칙을 적었어요.",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과는 타당한 삼단 논법의 규칙 네 가지를 드는데, 그 가운데 하나는 이래요. **두 전제가 모두 부정문이면 타당하지 않다.**",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Se entrambe le premesse sono negative, il sillogismo non è valido.",
+            "ko": "두 전제가 모두 부정문이면, 그 삼단 논법은 타당하지 않아요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "'주연'이란 그 개념 전체에 대해 말한다는 뜻이에요. 트레카니 백과에 따르면 **전칭 문장의 주어**와 **부정문의 술어**는 주연되고, 특칭 문장의 주어와 긍정문의 술어는 주연되지 않아요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "매개념이 전제에서 어디에 오느냐에 따라 삼단 논법을 **격**(figura)으로 나눠요. 트레카니 백과와 이탈리아어 위키백과가 같은 뜻으로 설명해요. 이탈리아어 위키백과에 따르면 아리스토텔레스는 세 격을 나눴고, 스콜라 학자들이 네 번째 격을 더했어요.",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "타당한 꼴(modo)이 몇 개인지는 **자료마다 달라요**. 트레카니 백과는 256개 가운데 24개, 트레카니 수학 백과와 이탈리아어 위키백과는 19개라고 하고, 위키백과는 15개만 타당하다는 학자들의 주장도 소개해요. 이탈리아어 위키백과에 따르면 첫째 격의 네 꼴에는 **Barbara, Celarent, Darii, Ferio**라는 이름이 붙어 있어요. 시험에서는 개수를 외우기보다 문장을 벤 다이어그램으로 직접 확인하는 것이 안전해요.",
+            "cites": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "valido / valida",
+                "ko": "타당한"
+              },
+              {
+                "it": "validità",
+                "ko": "타당함, 타당성"
+              },
+              {
+                "it": "forma",
+                "ko": "형식"
+              },
+              {
+                "it": "figura",
+                "ko": "(삼단 논법의) 격"
+              },
+              {
+                "it": "modo",
+                "ko": "(삼단 논법의) 꼴, 식"
+              },
+              {
+                "it": "distribuito",
+                "ko": "주연된 (개념 전체에 대해 말하는)"
+              }
+            ],
+            "cites": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학교 페이지에 따르면 TOLD는 객관식(risposta multipla) 문제로 되어 있어요. 여기서는 문제와 보기를 이탈리아어로 냈고, 정답은 하나예요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Nel sillogismo «Tutti i mammiferi sono animali. Il gatto è un mammifero. Quindi il gatto è un animale.», qual è il termine medio?",
+            "choices": [
+              "gatto",
+              "animale",
+              "mammifero",
+              "tutti",
+              "quindi"
+            ],
+            "answer": 3,
+            "explain": "**매개념**(termine medio)은 두 전제에 모두 나오고 결론에는 없는 개념이에요. 'mammifero'(포유류)는 첫째 전제와 둘째 전제에 다 나오고 결론에는 없어요. 그래서 C가 정답이에요. 'gatto'(고양이)는 결론의 주어라서 소개념, 'animale'(동물)은 결론의 술어라서 대개념이에요. tutti는 양을 나타내는 말(모두), quindi는 결론을 이끄는 말이라 둘 다 개념이 아니에요. 이 삼단 논법은 이탈리아어 위키백과의 첫째 격 예예요.",
+            "cites": [
+              5,
+              6,
+              3
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Nello stesso sillogismo («Tutti i mammiferi sono animali. Il gatto è un mammifero. Quindi il gatto è un animale.»), qual è la premessa minore?",
+            "choices": [
+              "Tutti i mammiferi sono animali.",
+              "Il gatto è un mammifero.",
+              "Quindi il gatto è un animale.",
+              "Tutti gli animali sono mammiferi.",
+              "Nessun gatto è un animale."
+            ],
+            "answer": 2,
+            "explain": "**소전제**(premessa minore)는 소개념이 든 전제예요. 소개념은 결론의 주어 'gatto'이고, 이것이 든 전제는 'Il gatto è un mammifero'(B)예요. A는 대개념 'animali'가 든 **대전제**(premessa maggiore)이고, C는 결론이에요. D와 E는 이 삼단 논법에 나오지 않는 문장이에요.",
+            "cites": [
+              7,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Qual è la contraddittoria di «Tutti i gatti sono neri»?",
+            "choices": [
+              "Nessun gatto è nero.",
+              "Qualche gatto è nero.",
+              "Tutti i cani sono neri.",
+              "Qualche gatto non è nero.",
+              "Tutti i gatti sono bianchi."
+            ],
+            "answer": 4,
+            "explain": "'모든 고양이는 검다'는 A 문장이고, A의 **모순**(contraddittoria)은 O 문장 '어떤 고양이는 검지 않다'(D)예요. 둘 가운데 하나는 꼭 참이고 하나는 꼭 거짓이에요. 보기 A '어떤 고양이도 검지 않다'는 E 문장으로 **반대**(contraria) 관계예요. 둘이 함께 참일 수는 없지만, 검은 고양이와 검지 않은 고양이가 섞여 있으면 둘 다 거짓이 되니 모순은 아니에요. B는 I 문장으로 A 문장과 함께 참일 수 있고, C와 E는 다른 개념(개, 흰색)에 대한 문장이라 모순이 아니에요.",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Considera il sillogismo: «Il treno fuma. Gianni è un treno. Quindi Gianni fuma.» Quale affermazione è corretta?",
+            "choices": [
+              "Il sillogismo non è valido perché una premessa è falsa.",
+              "La conclusione è sicuramente vera perché il sillogismo è valido.",
+              "Il sillogismo è valido, anche se la premessa «Gianni è un treno» è falsa.",
+              "Il sillogismo non ha un termine medio.",
+              "Il sillogismo ha tre premesse."
+            ],
+            "answer": 3,
+            "explain": "이탈리아어 위키백과의 예예요. **타당함**(validità)은 전제가 참인지가 아니라 **형식**(forma)에 달려 있어서, 전제가 거짓이어도 삼단 논법은 타당할 수 있어요. 그래서 C가 정답이고 A는 틀려요. B도 틀려요. 타당하다는 것은 '전제가 참이면 결론도 참'이라는 뜻이라, 전제가 거짓이면 결론이 참인지 알 수 없어요. D: 'treno'(기차)가 두 전제에 모두 나오는 매개념이에요. E: 전제는 두 개예요.",
+            "cites": [
+              5,
+              3,
+              2
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "«Nessun pittore è un musicista. Nessun musicista è un architetto.» Che cosa segue necessariamente da queste due premesse?",
+            "choices": [
+              "Nessun pittore è un architetto.",
+              "Tutti i pittori sono architetti.",
+              "Qualche pittore è un architetto.",
+              "Qualche pittore non è un architetto.",
+              "Non segue nessuna conclusione necessaria sui pittori e gli architetti."
+            ],
+            "answer": 5,
+            "explain": "트레카니 백과의 규칙대로 **두 전제가 모두 부정문**(premesse negative)이면 타당한 결론이 나오지 않아요. 벤 다이어그램으로 확인해요. '화가'의 원과 '음악가'의 원은 겹치지 않고, '음악가'의 원과 '건축가'의 원도 겹치지 않아요. 하지만 이 두 사실은 '화가'와 '건축가'의 원에 대해서는 아무것도 정하지 않아요. 두 원은 ① 전혀 안 겹칠 수도(A와 D가 참), ② 화가 원이 건축가 원 안에 다 들어갈 수도(B와 C가 참), ③ 일부만 겹칠 수도(C와 D가 참) 있어요. ①에서는 B·C가 거짓, ②에서는 A·D가 거짓이므로 A~D 어느 것도 '반드시' 나오지 않아요. 그래서 E가 정답이에요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/told/materie-del-told",
+        "title": "Politecnico di Milano — Le materie del TOLD (Test di Design)"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/vocabolario/sillogismo/",
+        "title": "Treccani Vocabolario — sillogismo"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/sillogismo/",
+        "title": "Treccani Enciclopedia — sillogismo"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/enciclopedia/sillogismo_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — sillogismo"
+      },
+      {
+        "n": 5,
+        "url": "https://it.wikipedia.org/wiki/Sillogismo",
+        "title": "Wikipedia (italiano) — Sillogismo"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/vocabolario/termine/",
+        "title": "Treccani Vocabolario — termine"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/vocabolario/premessa/",
+        "title": "Treccani Vocabolario — premessa"
+      },
+      {
+        "n": 8,
+        "url": "https://it.wikipedia.org/wiki/Quadrato_delle_opposizioni",
+        "title": "Wikipedia (italiano) — Quadrato delle opposizioni"
+      },
+      {
+        "n": 9,
+        "url": "https://sapere.virgilio.it/scuola/superiori/letteratura-storia-filosofia/filosofia-antica/sillogismo-aristotele",
+        "title": "Virgilio Sapere (Andrea Bosio) — Cos'è il sillogismo in Aristotele e come funziona"
+      }
+    ],
+    "written": "2026-12-13",
+    "checked": "2026-12-13"
   }
 ]
