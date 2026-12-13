@@ -3381,5 +3381,190 @@
     },
     "sources": ["https://en.wikipedia.org/wiki/Daphne_odora", "https://ko.wikipedia.org/wiki/서향", "https://www.rhs.org.uk/plants/31151/daphne-odora/details"],
     "checked": "2026-11-29"
+  },
+  {
+    "id": "camellia-sasanqua",
+    "name": "카멜리아 사상콰",
+    "latin": "Camellia sasanqua",
+    "aka": ["Sasanqua camellia", "Christmas camellia", "Sazanka (サザンカ, 山茶花)"],
+    "family": "차나무과",
+    "origin": "일본 남부 (시코쿠·규슈)와 류큐 제도",
+    "note": "늘푸른 떨기나무 또는 작은 나무로 보통 6m까지 자란다. 지름 5~7.6cm의 꽃이 가지 끝이나 잎겨드랑이에 하나씩 피며, 야생종은 흰 꽃잎이 6~7장이고 재배 품종은 분홍·빨강 또는 두 색이 섞인 꽃이다. 품종 무리에 따라 9~10월부터 이듬해 4월까지 피고, 사상콰 그룹은 대개 향기가 있다. 일본 이름 사잔카(山茶花)는 중국어 산차화(동백꽃)에서 왔다.",
+    "colors": ["흰색", "분홍", "빨강"],
+    "seasons": ["가을", "겨울", "봄"],
+    "moods": ["단단함", "우아함", "따뜻함"],
+    "meanings": [
+      {
+        "text": "어려움을 이겨냄",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/sazanka/", "https://www.veltra.com/jp/yokka/article/how-to-grow-sasanqua-camellia/"]
+      },
+      {
+        "text": "한결같음",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/sazanka/", "https://www.veltra.com/jp/yokka/article/how-to-grow-sasanqua-camellia/"]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/camellia-sasanqua.jpg",
+      "author": "Rexness from Melbourne, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sasanqua_Camellia_(4508266376).jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Camellia_sasanqua"],
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "osmanthus-fragrans",
+    "name": "목서",
+    "latin": "Osmanthus fragrans",
+    "aka": ["Sweet osmanthus", "Sweet olive", "Tea olive", "Fragrant olive", "Kinmokusei (金木犀, 주황 꽃)"],
+    "family": "물푸레나무과",
+    "origin": "중국·일본·타이완·히말라야·아삼·미얀마·타이·베트남·캄보디아",
+    "note": "늦여름과 가을에 길이 1cm쯤의 작은 꽃이 작은 무리로 피며, 향기가 아주 강해 잘 익은 복숭아나 살구 같은 향이 난다. 꽃 색은 흰색·연노랑·노랑·주황빛 노랑이다. 키 3~12m의 늘푸른 떨기나무 또는 작은 나무다. 속명 Osmanthus는 그리스어 osma(냄새)와 anthos(꽃)에서 왔다. 주황색 꽃이 피는 변종(var. aurantiacus)을 금목서라고 하며, 아래 꽃말은 금목서의 꽃말이다.",
+    "colors": ["흰색", "노랑", "주황"],
+    "seasons": ["여름", "가을"],
+    "moods": ["그리움", "따뜻함", "향수"],
+    "meanings": [
+      {
+        "text": "겸허",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/kinmokusei/", "https://www.veltra.com/jp/yokka/article/how-to-grow-kinmokusei/"]
+      },
+      {
+        "text": "고귀한 사람",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/kinmokusei/", "https://www.veltra.com/jp/yokka/article/how-to-grow-kinmokusei/"]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/osmanthus-fragrans.jpg",
+      "author": "Laitr Keiows",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans_(orange_flowers).jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Osmanthus_fragrans", "https://ko.wikipedia.org/wiki/금목서"],
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "lycoris-radiata",
+    "name": "석산",
+    "latin": "Lycoris radiata",
+    "aka": ["꽃무릇", "Red spider lily", "Higanbana (彼岸花)", "Manjushage (曼珠沙華)"],
+    "family": "수선화과",
+    "origin": "중국·일본·한국·네팔",
+    "note": "늦여름에서 가을에, 잎이 나기 전에 30~70cm의 꽃줄기가 솟아 끝에 붉은 꽃 4~6송이가 산형꽃차례로 핀다. 뒤로 말린 가는 화피와 거미 다리처럼 길게 뻗어 나온 수술이 특징이다. 꽃이 진 뒤 10월쯤 잎이 나와 겨울을 난다. 알뿌리에는 유독한 알칼로이드(리코린)가 들어 있다. 일본 이름 히간바나는 추분 무렵 불교 절기 히간(彼岸)의 꽃이라는 뜻이다.",
+    "colors": ["빨강"],
+    "seasons": ["여름", "가을"],
+    "moods": ["강렬함", "고독", "신비"],
+    "meanings": [
+      {
+        "text": "정열",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/higanbana/", "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/nochi/center/migoro/shokai/higanbana.html"]
+      },
+      {
+        "text": "독립",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/higanbana/", "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/nochi/center/migoro/shokai/higanbana.html"]
+      },
+      {
+        "text": "체념",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/higanbana/", "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/nochi/center/migoro/shokai/higanbana.html"]
+      },
+      {
+        "text": "슬픈 추억",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/higanbana/", "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/nochi/center/migoro/shokai/higanbana.html"]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/lycoris-radiata.jpg",
+      "author": "Jim Evans",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Spider_Lily----Lycoris_radiata.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Lycoris_radiata", "https://ko.wikipedia.org/wiki/석산"],
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "jasminum-nudiflorum",
+    "name": "영춘화",
+    "latin": "Jasminum nudiflorum",
+    "aka": ["Winter jasmine", "Oubai (黄梅)", "Gelsomino d'inverno"],
+    "family": "물푸레나무과",
+    "origin": "중국 (간쑤·산시·쓰촨·티베트·윈난)",
+    "note": "북반구에서는 11월부터 3월 사이, 잎이 나기 전 맨가지의 잎겨드랑이에 지름 1cm쯤의 노란 꽃이 핀다. 꽃잎은 여섯 장이다. 가지가 늘어지며 덩굴처럼 퍼지는 갈잎떨기나무로, 땅에 닿은 가지에서 뿌리를 내린다. 종소명 nudiflorum은 '맨 꽃', 중국 이름 영춘(迎春)은 '봄을 맞이하는 꽃'이라는 뜻이다.",
+    "colors": ["노랑"],
+    "seasons": ["겨울", "봄"],
+    "moods": ["명랑", "생명력", "소박함"],
+    "meanings": [
+      {
+        "text": "기대",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/oubai/", "https://greensnap.jp/article/8666"]
+      },
+      {
+        "text": "은혜",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/oubai/", "https://greensnap.jp/article/8666"]
+      },
+      {
+        "text": "수수한 아름다움",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/oubai/", "https://greensnap.jp/article/8666"]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/jasminum-nudiflorum.jpg",
+      "author": "Jean-Jacques MILAN",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Jasminum_nudiflorum.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Jasminum_nudiflorum", "https://ko.wikipedia.org/wiki/영춘화", "https://hananokotoba.com/oubai/"],
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "nerium-oleander",
+    "name": "협죽도",
+    "latin": "Nerium oleander",
+    "aka": ["유도화", "Oleander", "Rose laurel", "Rosebay", "Adelfa", "Laurier rose"],
+    "family": "협죽도과",
+    "origin": "지중해 지역에서 남아시아까지 (모로코·포르투갈에서 인도·미얀마까지)",
+    "note": "가지 끝에 지름 2.5~3cm의 꽃이 모여 피며, 야생종은 분홍색이고 화관이 다섯 갈래로 깊게 갈라진다. 흰색에서 짙은 빨강까지, 더 크고 겹꽃인 재배 품종도 흔하다. 꽃은 흔히 달콤한 향이 나지만 늘 그렇지는 않다. 키 2~6m의 떨기나무 또는 작은 나무로, 식물 전체에 강한 독이 있다. 속명 Nerium은 물을 뜻하는 그리스어에서 왔는데, 냇가에 자라기 때문이다.",
+    "colors": ["분홍", "흰색", "빨강"],
+    "seasons": ["여름"],
+    "moods": ["강렬함", "우아함", "생명력"],
+    "meanings": [
+      {
+        "text": "조심",
+        "region": "일본",
+        "sources": ["https://hananokotoba.com/kyouchikutou/", "https://greensnap.jp/article/9824"]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/nerium-oleander.jpg",
+      "author": "Alvesgaspar",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flowers_leaves.jpg"
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Nerium", "https://ko.wikipedia.org/wiki/협죽도", "https://greensnap.jp/article/9824"],
+    "checked": "2026-12-13"
   }
 ]
