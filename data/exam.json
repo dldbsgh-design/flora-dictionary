@@ -14467,5 +14467,725 @@
     ],
     "written": "2026-12-13",
     "checked": "2026-12-13"
+  },
+  {
+    "id": "design-futurismo",
+    "no": 10,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "미래주의 — Futurismo, Marinetti, velocità, Sant'Elia, Depero",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "design-deutscher-werkbund"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa studiamo — 무엇을 배우나",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "지난 디자인사 글(독일 공작 연맹)로 강의 1주 차가 끝났어요. 강의 페이지에 따르면 2주 차는 **1910~40년**이고, 제목은 「Il contesto europeo e Italiano dagli anni '10 agli anni '40」예요. 강의 소개는 이 시기에 **미술의 아방가르드**(avanguardie artistiche)가 **근대 운동**(movimento moderno)의 바탕이 되었다고 적었어요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "text": "강의 소개 글에는 미래주의라는 이름이 직접 나오지 않아요. 하지만 이탈리아어 위키백과는 미래주의를 «유럽의 첫 아방가르드 가운데 하나»(una delle prime avanguardie europee)라고 불러요. 그래서 2주 차의 첫 글로, 이탈리아에서 시작된 아방가르드인 **미래주의**(Futurismo)를 공부해요.",
+            "cites": [
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Che cos'è il Futurismo — 미래주의란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "트레카니 백과사전은 미래주의를 **1909년 F. T. 마리네티**(Filippo Tommaso Marinetti)가 세운 «문학, 예술, 정치 운동»(movimento letterario, artistico e politico)이라고 적었어요. 이탈리아어 위키백과는 20세기 초 이탈리아의 문학·문화·예술·영화·음식·음악 운동이라고 적었고, 영어 위키백과는 1909년 **밀라노**에서 마리네티가 세웠다고 적었어요.",
+            "cites": [
+              2,
+              3,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Futurismo è un movimento italiano fondato nel 1909 da Filippo Tommaso Marinetti.",
+            "ko": "미래주의는 1909년 필리포 톰마소 마리네티가 세운(fondato) 이탈리아의 운동(movimento)이에요.",
+            "cites": [
+              2,
+              3,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니에 따르면 미래주의는 **과거를 깨끗이 지우는**(fare tabula rasa del passato) 예술을 내세웠고, **현대 생활의 역동성**(il dinamismo della vita moderna)과 **기계 문명**(civiltà meccanica)에서 영감을 받았어요. 이탈리아어 위키백과도 미래주의자들이 역동성, **속도**(velocità), 산업을 높이 받들었다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 미래주의자들은 군국주의, 민족주의, **전쟁**도 찬양했어요. 선언문 9번은 전쟁을 «세상의 유일한 위생»(sola igiene del mondo)이라고 불렀어요. 디자인사를 배울 때 이런 어두운 면도 함께 알아 두어야 해요.",
+            "cites": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il Manifesto del 1909 — 1909년 선언문",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "미래주의는 신문에 실린 **선언문**(manifesto)으로 시작했어요. 이탈리아어 위키백과(「미래주의 선언」), 영어 위키백과, 트레카니에 따르면 선언문은 **1909년 2월 5일** 볼로냐의 이탈리아 신문 **«Gazzetta dell'Emilia»**에 처음 실렸어요.",
+            "cites": [
+              2,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "그리고 **1909년 2월 20일**, 프랑스어판이 **파리**의 신문 **«Le Figaro»**에 실렸어요. 이탈리아어 위키백과(「미래주의 선언」)에 따르면 1면(prima pagina)이었어요. 트레카니, 두 이탈리아어 위키백과 쪽, 영어 위키백과가 모두 이 날짜를 적었어요. 프랑스 신문에 실리면서 유럽 전체에 알려졌어요.",
+            "cites": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Manifesto del Futurismo esce su Le Figaro, a Parigi, il 20 febbraio 1909.",
+            "ko": "미래주의 선언(Manifesto)은 1909년 2월 20일 파리(Parigi)의 «르 피가로»에 실려요(esce).",
+            "cites": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "처음 실린 이탈리아 신문은 자료마다 조금 달라요. 이탈리아어 위키백과의 「미래주의」 쪽은 나폴리의 «La Tavola Rotonda», 볼로냐의 «Gazzetta dell'Emilia», «Gazzetta di Mantova», 베로나의 «L'Arena» 등 여러 신문을 함께 적었고, 「미래주의 선언」 쪽은 2월 5일 볼로냐의 «Gazzetta dell'Emilia»를 처음으로 꼽았어요.",
+            "cites": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La bellezza della velocità — 속도의 아름다움",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "선언문 4번은 세상이 새로운 아름다움, 곧 **«속도의 아름다움»**(la bellezza della velocità)으로 더 풍부해졌다고 말해요. 같은 곳에서 으르렁거리는 **경주용 자동차**가 고대 그리스 조각 **«사모트라케의 니케»**(Vittoria di Samotracia)보다 더 아름답다고 했어요. 트레카니도 이 두 구절을 인용했어요.",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Per i futuristi, un'automobile da corsa è più bella della Vittoria di Samotracia.",
+            "ko": "미래주의자들에게는 경주용 자동차(automobile da corsa)가 사모트라케의 니케보다 더 아름다워요(più bella).",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "작은 이탈리아어 공부도 해요. 위크셔너리에 따르면 오늘날 automobile은 **여성 명사**라서 «un'automobile … più bella»라고 써요. 그런데 트레카니와 이탈리아어 위키백과가 인용한 1909년 원문은 «Un automobile da corsa … più bello»처럼 남성으로 썼어요.",
+            "cites": [
+              2,
+              4,
+              23
+            ]
+          },
+          {
+            "type": "p",
+            "text": "과거에 대한 태도도 강했어요. 선언문 10번은 **박물관**, 도서관, 온갖 아카데미를 부수고 싶다고 말해요. 이탈리아어 위키백과는 미래주의자들이 낡은 생각을 **«과거주의»**(passatismo)라고 부르며 거부했다고 적었어요.",
+            "cites": [
+              3,
+              4
+            ]
+          },
+          {
+            "type": "it",
+            "it": "I futuristi rifiutano il passato e amano la velocità.",
+            "ko": "미래주의자들은 과거(passato)를 거부하고(rifiutano) 속도(velocità)를 사랑해요.",
+            "cites": [
+              2,
+              3,
+              4
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "I pittori futuristi — 미래주의 화가들",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "미술에서도 선언문이 나왔어요. 트레카니에 따르면 **1910년 2월 11일** 「미래주의 화가 선언」(Manifesto dei pittori futuristi)에 **보초니**(Boccioni), **카라**(Carrà), **루솔로**(Russolo), **발라**(Balla), **세베리니**(Severini)가 서명했어요. 이탈리아어 위키백과도 1910년 2월 밀라노에서 같은 다섯 명이 서명했다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "같은 해 4월에 「미래주의 회화 기술 선언」(Manifesto tecnico della pittura futurista)이 이어졌어요. 트레카니와 영어 위키백과는 날짜를 **1910년 4월 11일**로 적었어요.",
+            "cites": [
+              2,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel 1910 Boccioni, Carrà, Russolo, Balla e Severini firmano il manifesto dei pittori futuristi.",
+            "ko": "1910년 보초니, 카라, 루솔로, 발라, 세베리니가 미래주의 화가 선언에 서명해요(firmano).",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Parole in libertà — 자유로운 낱말",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "미래주의는 글자 디자인에도 흔적을 남겼어요. 트레카니에 따르면 마리네티는 **«자유로운 낱말»**(parole in libertà)을 내세웠고, 이것이 시각적인 시와 **«타이포그래피 혁명»**(la rivoluzione tipografica)으로 이어졌어요. 이탈리아어 위키백과(「미래주의 선언」)에 따르면 자유로운 낱말은 옛 수사법을 대신해야 했어요.",
+            "cites": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "트레카니는 여러 **선언문**(manifesti) 자체가 이 운동의 가장 눈에 띄는 결과라고 적었어요. 이 점에서, 신문·전단·인쇄물로 생각을 널리 퍼뜨린 점이 그래픽 디자인과도 이어져요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Antonio Sant'Elia e la Città nuova — 안토니오 산텔리아와 새로운 도시",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**안토니오 산텔리아**(Antonio Sant'Elia)는 미래주의 건축가예요. 트레카니와 이탈리아어 위키백과에 따르면 **1888년 코모**(Como)에서 태어나 **1916년 몬팔코네**(Monfalcone)에서 제1차 세계 대전 중에 죽었어요.",
+            "cites": [
+              11,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**1914년** 산텔리아는 밀라노에서 미래 도시를 그린 그림 **«새로운 도시»**(Città nuova)를 전시했어요. 트레카니(「미래주의」)는 «누오베 텐덴체»(Nuove Tendenze) 전시에서라고 적었고, 이탈리아어 위키백과는 1914년 3월 밀라노 «Permanente»의 전시를 적고 다른 곳에서 누오베 텐덴체 전시도 언급해요. 전시 이름은 자료마다 달리 적었어요.",
+            "cites": [
+              2,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel 1914 Sant'Elia espone a Milano i disegni della Città nuova.",
+            "ko": "1914년 산텔리아는 밀라노에서 «새로운 도시»의 그림(disegni)을 전시해요(espone).",
+            "cites": [
+              2,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "같은 해 「미래주의 건축 선언」(Manifesto dell'architettura futurista)이 나왔어요. 트레카니 두 항목은 1914년이라고만 적었고, 이탈리아어 위키백과는 **1914년 7월 11일** 전단으로 나왔다고 적었어요. 이탈리아어 위키백과가 인용한 1914년 6월의 글은 현대의 집을 **«거대한 기계를 닮은»**(simile ad una macchina gigantesca) 것으로 만들자고 말해요.",
+            "cites": [
+              2,
+              11,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니에 따르면 산텔리아는 아카데미의 고전주의와 아르누보(art nouveau)를 비판했어요. 그가 1914년에 그린 그림을 바탕으로, 뒤에 건축가 **G.와 A. 테라니**(Terragni)가 코모의 전몰자 기념비를 지었어요(1931~33년).",
+            "cites": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ricostruzione futurista dell'universo — 미래주의의 우주 재건",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**1915년**, 화가 **자코모 발라**(Giacomo Balla)와 **포르투나토 데페로**(Fortunato Depero)가 선언문 **«미래주의의 우주 재건»**(Ricostruzione futurista dell'universo)을 썼어요. 트레카니(「미래주의」), 이탈리아어 위키백과, 영어 위키백과(데페로)가 모두 1915년, 발라와 데페로라고 적었어요.",
+            "cites": [
+              2,
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니와 이탈리아어 위키백과에 따르면 두 사람은 이 선언문에서 스스로를 **«미래주의 추상주의자»**(astrattisti futuristi)라고 불렀어요. 트레카니는 이 선언이 «낙관적이고 놀이 같은»(in chiave ottimistica e giocosa) 방식으로 모든 것을 새로 만들자는 뜻이었다고 설명해요.",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel 1915 Balla e Depero scrivono il manifesto «Ricostruzione futurista dell'universo».",
+            "ko": "1915년 발라와 데페로가 선언문 «미래주의의 우주 재건»을 써요(scrivono).",
+            "cites": [
+              2,
+              7,
+              8
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le arti applicate — 응용 미술로",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "미래주의는 그림만이 아니라 생활 속 물건으로 넓어졌어요. 트레카니(「미래주의」)에 따르면 미래주의의 두 번째 세대는 도시 풍경, **가구·실내 장식**(arredamento), **패션**(moda), **타이포그래피**(tipografia), **광고**(pubblicità)로 활동을 넓혔어요. 트레카니(「데페로」)도 데페로가 발라, 프람폴리니와 함께 미래주의를 응용 미술(타이포그래피, 광고, 특히 태피스트리)에 쓰는 법을 연구했다고 적었어요.",
+            "cites": [
+              2,
+              9
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Il Futurismo entra anche nell'arredamento, nella moda e nella pubblicità.",
+            "ko": "트레카니에 따르면, 미래주의는 실내 장식(arredamento), 패션(moda), 광고(pubblicità)에도 들어가요.",
+            "cites": [
+              2,
+              9
+            ]
+          },
+          {
+            "type": "p",
+            "text": "트레카니에 따르면 **보초니**와 **산텔리아**가 1916년에 죽은 뒤 «두 번째 세대»가 이어졌어요. 이탈리아어 위키백과는 이른바 **«두 번째 미래주의»**(Secondo Futurismo)를 1918~28년과 1929~39년의 두 단계로 나누고, 두 번째 단계는 **초현실주의**(surrealismo)와 더 가까웠다고 적었어요. 또 이 두 번째 시기의 미래주의가 **파시스트 정권**과 실제로 이어져 있었다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Fortunato Depero — 포르투나토 데페로",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "데페로는 화가이자 디자이너예요. 트레카니와 영어 위키백과에 따르면 **1892년 폰도**(Fondo)에서 태어나 **1960년 로베레토**(Rovereto)에서 죽었어요.",
+            "cites": [
+              8,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**1919년** 데페로는 **로베레토**에 **«미래주의 예술의 집»**(Casa d'arte futurista)을 세웠어요. 이탈리아어 위키백과와 영어 위키백과가 모두 1919년이라고 적었어요(트레카니에는 이 내용이 없어요). 영어 위키백과에 따르면 이곳은 미래주의 양식의 장난감, 태피스트리, 가구를 만들었어요.",
+            "cites": [
+              7,
+              8
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Nel 1919 Depero fonda a Rovereto la Casa d'arte futurista.",
+            "ko": "두 위키백과에 따르면, 1919년 데페로는 로베레토에 «미래주의 예술의 집»을 세워요(fonda).",
+            "cites": [
+              7,
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "영어 위키백과에 따르면 데페로는 1928~30년 **뉴욕**에서 살았어요. 또 영어 위키백과는 지금의 «Casa d'Arte Futurista Depero»가 미술관 MART의 전시관 가운데 하나이고 2009년에 다시 문을 열었다고 적었어요.",
+            "cites": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Depero e Campari — 데페로와 캄파리",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "데페로는 술 회사 **캄파리**(Campari)의 광고를 많이 만들었어요. 이탈리아어 위키백과에 따르면 1926년 베네치아 비엔날레에 낸 캄파리 그림이 회사와 함께 일하는 시작이었고, 1924~28년에 광고 제안을 «수백 개» 만들었어요. 영어 위키백과는 1925~39년에 캄파리 광고를 여럿 만들었다고 적어, 기간은 자료마다 달라요.",
+            "cites": [
+              7,
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "가장 유명한 것은 **캄파리 소다**(Campari Soda)의 **병**(bottiglia)이에요. 이탈리아어 위키백과(「Campari Soda」, 「데페로」)와 영어 위키백과(데페로)가 모두 데페로가 **1932년**에 디자인했다고 적었어요.",
+            "cites": [
+              7,
+              8,
+              10
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La bottiglia del Campari Soda è stata disegnata da Fortunato Depero nel 1932.",
+            "ko": "위키백과(이탈리아어·영어)에 따르면, 캄파리 소다의 병(bottiglia)은 1932년 포르투나토 데페로가 디자인했어요(è stata disegnata).",
+            "cites": [
+              7,
+              8,
+              10
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과(「Campari Soda」)에 따르면 이 병은 미래주의 양식의 **원뿔 모양**(conica) 작은 병이고, 거꾸로 놓은 술잔(calice rovesciato) 모양이에요. 영어 위키백과는 이 병이 지금도 만들어진다고 적었어요. 그림 운동이 실제 **산업 제품**의 디자인까지 이어진 예예요.",
+            "cites": [
+              8,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Dopo — 그 뒤",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "강의 페이지에 따르면 2주 차에는 아방가르드에 이어 **바우하우스**(Bauhaus)의 새로운 힘을 배우고, 기능주의, 합리주의(razionalismo), 스칸디나비아 디자인, 이탈리아의 «노베첸토»(Novecento Italiano)로 이어지는 흐름을 공부해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "movimento (남성)",
+                "ko": "운동, 움직임"
+              },
+              {
+                "it": "avanguardia (여성)",
+                "ko": "아방가르드, 전위"
+              },
+              {
+                "it": "manifesto (남성)",
+                "ko": "선언문; 포스터"
+              },
+              {
+                "it": "velocità (여성)",
+                "ko": "속도, 빠르기"
+              },
+              {
+                "it": "passato (남성)",
+                "ko": "과거"
+              },
+              {
+                "it": "macchina (여성)",
+                "ko": "기계; (구어) 자동차"
+              },
+              {
+                "it": "arredamento (남성)",
+                "ko": "가구, 실내 장식"
+              },
+              {
+                "it": "tipografia (여성)",
+                "ko": "타이포그래피, 인쇄(소)"
+              },
+              {
+                "it": "pubblicità (여성)",
+                "ko": "광고, 홍보"
+              },
+              {
+                "it": "bottiglia (여성)",
+                "ko": "병"
+              }
+            ],
+            "cites": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "강의(POK)가 이탈리아어로 진행되니, 문제와 보기도 이탈리아어로 냈어요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale anno Marinetti ha fondato il Futurismo?",
+            "choices": [
+              "1907",
+              "1909",
+              "1915",
+              "1919",
+              "1932"
+            ],
+            "answer": 2,
+            "explain": "마리네티는 미래주의(Futurismo)를 **1909년**에 세웠어요. 1915년은 «우주 재건» 선언, 1919년은 데페로의 «미래주의 예술의 집», 1932년은 캄파리 소다 병의 해예요.",
+            "cites": [
+              2,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Su quale giornale di Parigi è uscito il Manifesto del Futurismo il 20 febbraio 1909?",
+            "choices": [
+              "Le Monde",
+              "Corriere della Sera",
+              "Le Figaro",
+              "La Stampa",
+              "Gazzetta dell'Emilia"
+            ],
+            "answer": 3,
+            "explain": "1909년 2월 20일 파리의 신문 **«Le Figaro»**에 선언문(Manifesto)이 실렸어요. «Gazzetta dell'Emilia»는 그보다 앞선 2월 5일에 실은 볼로냐의 이탈리아 신문이라 파리 신문이 아니에요.",
+            "cites": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Secondo il Manifesto del 1909, un'automobile da corsa è più bella di quale opera?",
+            "choices": [
+              "La Gioconda",
+              "Il Colosseo",
+              "Il Partenone",
+              "La Vittoria di Samotracia",
+              "Il Pantheon"
+            ],
+            "answer": 4,
+            "explain": "선언문 4번은 경주용 자동차(automobile da corsa)가 **«사모트라케의 니케»**(Vittoria di Samotracia)보다 아름답다고 말해요. 속도의 아름다움(la bellezza della velocità)을 보여 주는 구절이에요.",
+            "cites": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha disegnato la «Città nuova» nel 1914?",
+            "choices": [
+              "Antonio Sant'Elia",
+              "Umberto Boccioni",
+              "Giacomo Balla",
+              "Fortunato Depero",
+              "Peter Behrens"
+            ],
+            "answer": 1,
+            "explain": "«새로운 도시»(Città nuova)를 그린 사람은 미래주의 건축가 **안토니오 산텔리아**(Antonio Sant'Elia)예요. 1914년 밀라노에서 전시했어요.",
+            "cites": [
+              2,
+              11
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Con chi Giacomo Balla ha scritto «Ricostruzione futurista dell'universo» nel 1915?",
+            "choices": [
+              "Filippo Tommaso Marinetti",
+              "Carlo Carrà",
+              "Fortunato Depero",
+              "Gino Severini",
+              "Luigi Russolo"
+            ],
+            "answer": 3,
+            "explain": "1915년 발라와 함께 «미래주의의 우주 재건»(Ricostruzione futurista dell'universo)을 쓴 사람은 **포르투나토 데페로**(Fortunato Depero)예요. 두 사람은 스스로를 «astrattisti futuristi»라고 불렀어요.",
+            "cites": [
+              2,
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.pok.polimi.it/course/view.php?id=115",
+        "title": "Politecnico di Milano (POK) — Introduzione alla Storia del Design"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/futurismo/",
+        "title": "Treccani Enciclopedia — Futurismo"
+      },
+      {
+        "n": 3,
+        "url": "https://it.wikipedia.org/wiki/Futurismo",
+        "title": "Wikipedia (italiano) — Futurismo"
+      },
+      {
+        "n": 4,
+        "url": "https://it.wikipedia.org/wiki/Manifesto_del_Futurismo",
+        "title": "Wikipedia (italiano) — Manifesto del Futurismo"
+      },
+      {
+        "n": 5,
+        "url": "https://en.wikipedia.org/wiki/Manifesto_of_Futurism",
+        "title": "Wikipedia (English) — Manifesto of Futurism"
+      },
+      {
+        "n": 6,
+        "url": "https://en.wikipedia.org/wiki/Futurism",
+        "title": "Wikipedia (English) — Futurism"
+      },
+      {
+        "n": 7,
+        "url": "https://it.wikipedia.org/wiki/Fortunato_Depero",
+        "title": "Wikipedia (italiano) — Fortunato Depero"
+      },
+      {
+        "n": 8,
+        "url": "https://en.wikipedia.org/wiki/Fortunato_Depero",
+        "title": "Wikipedia (English) — Fortunato Depero"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/fortunato-depero/",
+        "title": "Treccani Enciclopedia — Depero, Fortunato"
+      },
+      {
+        "n": 10,
+        "url": "https://it.wikipedia.org/wiki/Campari_Soda",
+        "title": "Wikipedia (italiano) — Campari Soda"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/Antonio_Sant%27Elia",
+        "title": "Wikipedia (italiano) — Antonio Sant'Elia"
+      },
+      {
+        "n": 12,
+        "url": "https://www.treccani.it/enciclopedia/antonio-sant-elia/",
+        "title": "Treccani Enciclopedia — Sant'Elia, Antonio"
+      },
+      {
+        "n": 13,
+        "url": "https://en.wiktionary.org/wiki/movimento",
+        "title": "Wiktionary — movimento"
+      },
+      {
+        "n": 14,
+        "url": "https://en.wiktionary.org/wiki/avanguardia",
+        "title": "Wiktionary — avanguardia"
+      },
+      {
+        "n": 15,
+        "url": "https://en.wiktionary.org/wiki/manifesto",
+        "title": "Wiktionary — manifesto"
+      },
+      {
+        "n": 16,
+        "url": "https://en.wiktionary.org/wiki/velocit%C3%A0",
+        "title": "Wiktionary — velocità"
+      },
+      {
+        "n": 17,
+        "url": "https://en.wiktionary.org/wiki/passato",
+        "title": "Wiktionary — passato"
+      },
+      {
+        "n": 18,
+        "url": "https://en.wiktionary.org/wiki/macchina",
+        "title": "Wiktionary — macchina"
+      },
+      {
+        "n": 19,
+        "url": "https://en.wiktionary.org/wiki/arredamento",
+        "title": "Wiktionary — arredamento"
+      },
+      {
+        "n": 20,
+        "url": "https://en.wiktionary.org/wiki/tipografia",
+        "title": "Wiktionary — tipografia"
+      },
+      {
+        "n": 21,
+        "url": "https://en.wiktionary.org/wiki/pubblicit%C3%A0",
+        "title": "Wiktionary — pubblicità"
+      },
+      {
+        "n": 22,
+        "url": "https://en.wiktionary.org/wiki/bottiglia",
+        "title": "Wiktionary — bottiglia"
+      },
+      {
+        "n": 23,
+        "url": "https://en.wiktionary.org/wiki/automobile",
+        "title": "Wiktionary — automobile"
+      }
+    ],
+    "written": "2026-12-14",
+    "checked": "2026-12-14"
   }
 ]
