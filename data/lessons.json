@@ -11953,5 +11953,762 @@
     ],
     "written": "2026-12-14",
     "checked": "2026-12-14"
+  },
+  {
+    "id": "making-loops",
+    "no": 8,
+    "subject": "작곡",
+    "stage": "기초",
+    "title": "짧은 반복 음악(루프) 만들기: GarageBand와 BandLab, 두 앱 사이에 작업 옮기기",
+    "needs": [
+      "sound-pitch-beat-rhythm",
+      "garageband-first-steps",
+      "bandlab-first-steps",
+      "song-form-basics"
+    ],
+    "sections": [
+      {
+        "heading": "들어가며",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "text": "지난 글에서는 반복과 대비로 곡 전체의 큰 틀을 짜는 법을 배웠어요. 이번 글에서는 그 반복을 아주 작은 단위로 가져와서, 짧은 음악 한 조각을 만들고 계속 되풀이시키는 **루프**를 만들어 봐요. 먼저 루프가 무엇이고 얼마나 길게 만드는지 알아보고, 아이패드의 GarageBand와 Windows 브라우저의 BandLab에서 각각 루프를 만드는 방법을 살펴볼게요. 마지막에는 5편과 6편에서 미뤄 둔 이야기, 곧 두 앱 사이에 작업을 옮기는 방법을 순서대로 다뤄요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              6,
+              3
+            ],
+            "text": "이 글의 앱 설명은 Apple 지원 사이트의 한국어 GarageBand 사용 설명서와 BandLab 공식 도움말(영어)을 바탕으로 했어요. 앱이 바뀌면 화면이나 단추가 이 글과 조금 다를 수 있어요. 자동으로 음악을 만들어 주는 기능은 다루지 않고, 직접 고르고 치고 배치하는 방법만 볼게요."
+          }
+        ]
+      },
+      {
+        "heading": "루프란 무엇일까요",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              7,
+              8
+            ],
+            "text": "**루프**(loop)는 되풀이되는 소리의 한 부분이에요. 영어판 위키백과는 음악에서 루프를 소리 재료의 되풀이되는 부분이라고 정의하고, 오디오 편집 프로그램 Audacity의 도움말은 몇 마디를 계속 반복해서 들려주는 음악이라고 설명해요. 음악 소프트웨어 회사 Native Instruments의 글도 이어지는 악구나 부분을 되풀이하는 것을 루프라고 설명해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              8
+            ],
+            "text": "이름은 어디에서 왔을까요? Native Instruments의 글에 따르면 루프라는 말은 녹음테이프로 하던 초기 실험에서 나왔어요. 녹음된 테이프 조각을 잘라 처음과 끝이 만나도록 이어 붙이면, 소리가 그 고리를 따라 끝없이 돌게 돼요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "영어판 위키백과에 따르면 이런 뜻의 루프를 처음 쓴 음악가들은 1940년대에 녹음된 소리로 음악을 만들던 개척자들이에요. 이 항목은 피에르 셰페르, 할림 엘다브 같은 이름을 들고, 이들이 테이프 루프로 미리 녹음한 소리를 다루어 새 작품을 만들었다고 설명해요."
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              9,
+              10,
+              1
+            ],
+            "text": "짧은 것을 되풀이하는 방법은 음악에서 아주 오래됐어요. 이것을 **오스티나토**(ostinato)라고 하는데, 브리태니커에 따르면 서양 음악에는 13세기부터 나타나요. 브리태니커는 오스티나토를 곡 내내 되풀이되는 짧은 선율 악구라고 설명하고, 때로는 조금 바뀌거나 다른 음높이로 옮겨지기도 한다고 적어요. 짧은 리듬 패턴을 계속 되풀이하는 것은 리듬 오스티나토라고 해요. 영어판 위키백과도 같은 성부에서 끈질기게 되풀이되는 동기나 악구라고 설명하고, 이탈리아어로 '고집스러운'이라는 뜻이라고 적어요. 루프와도 이어져서, 영어판 위키백과의 루프 항목은 한두 마디 같은 짧은 부분을 되풀이하면 오스티나토 패턴을 만들 수 있다고 설명해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              8
+            ],
+            "text": "**샘플**(sample)이라는 말도 자주 함께 나와요. Native Instruments의 글에 따르면 루프는 되풀이되는 이어진 악구나 부분이고, 샘플은 이미 있는 녹음의 한 조각을 새 작품에 넣어 쓴 것이에요. 샘플을 되풀이시켜 루프로 쓰기도 해서, 두 말이 한 작업에서 함께 쓰일 수 있다고 해요."
+          }
+        ]
+      },
+      {
+        "heading": "얼마나 길게 만들까요",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              11,
+              8
+            ],
+            "text": "루프의 길이는 자료마다 달라요. 영어판 위키백과가 인용한 정의는 루프를 아마도 한 마디에서 네 마디 사이의 짧은 부분이라고 하고, Adobe의 오디오 편집 프로그램 도움말은 루프에 보통 한두 마디(4~8박)의 음악만 들어 있다고 설명해요. 반면 Native Instruments의 글은 요즘 음악의 루프가 대부분 대략 4~8마디라고 하고, 그 정도면 악구가 마무리되고 다시 시작할 준비를 할 시간이 된다고 설명해요. 정해진 규칙이 아니라 자료마다 다른 기준이니, 처음에는 한두 마디나 네 마디처럼 짧게 시작해 보면 돼요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              12
+            ],
+            "text": "마디 수를 알면 루프가 몇 초인지도 계산할 수 있어요. 1편에서 배운 BPM은 1분에 들어가는 박의 수예요. 영어판 위키백과의 템포 항목에 따르면 60BPM은 1초에 한 박이고, 120BPM은 1초에 두 박이에요. 그러니 4분의 4박자(한 마디에 네 박)로 네 마디를 만들면 모두 16박이고, 120BPM에서는 8초, 60BPM에서는 16초가 돼요."
+          }
+        ]
+      },
+      {
+        "heading": "이음매가 들리지 않게 하려면",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              7
+            ],
+            "text": "루프는 끝에서 처음으로 돌아갈 때 자연스러워야 해요. 영어판 위키백과는 루프를 오디오 파일을 이어서 틀었을 때 이음매 없이 되풀이되도록 편집한 연주라고 설명한 정의를 소개하고, Audacity 도움말도 기존 소리에서 한 부분을 떼어 이음매 없이 되풀이시켜 루프를 만들 수 있다고 설명해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              7,
+              13
+            ],
+            "text": "Audacity 도움말은 루프의 시작점과 끝점을 **제로 크로싱**(zero crossing)에 두라고 권해요. 소리를 그림으로 나타낸 선인 파형이 가운데 0의 선을 지나는 자리를 말해요. 이 도움말은 이 방법을 이음매의 '딸깍' 소리를 없애는 부분에서 소개해요. GarageBand에서도 파란색 리전 안에 오디오 파형이 보여요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              14
+            ],
+            "text": "BandLab에는 다른 방법도 있어요. BandLab 도움말에 따르면 리전이 다음 리전으로 넘어갈 때 딸깍 소리가 두드러지면 **페이드**를 써서 없앨 수 있어요. 여기서 페이드 인과 페이드 아웃은 리전의 처음과 끝을 부드럽게 이어 주는 기능이에요. 웹에서는 리전을 클릭해 고른 다음, 리전의 처음과 끝에 있는 페이더를 끌면 돼요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              1,
+              7
+            ],
+            "text": "이음매 없는 루프는 벽지 무늬와 같아요. 한 장의 오른쪽 끝과 다음 장의 왼쪽 끝이 잘 맞아야, 여러 장을 이어 붙여도 어디가 경계인지 눈에 띄지 않아요."
+          }
+        ]
+      },
+      {
+        "heading": "GarageBand에서 루프 만들기 1: 비트 시퀀서로 드럼 직접 찍기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "GarageBand에서 반복되는 드럼을 손으로 하나하나 만들고 싶다면 **비트 시퀀서**가 잘 맞아요. Apple 사용 설명서에 따르면 비트 시퀀서는 격자(그리드)의 칸을 탭해서 반복되는 드럼 패턴을 만드는 악기예요. 가로줄(행) 하나가 드럼 소리 하나를 맡고, 세로줄(열)은 패턴의 비트를 나타내요. 칸 하나를 **스텝**이라고 하고, 비트 시퀀서가 돌아가는 동안 불이 켜진 스텝의 소리가 나요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "Apple 사용 설명서에 나온 순서를 따라가 볼게요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              2
+            ],
+            "items": [
+              "브라우저 버튼을 탭하고 드럼으로 쓸어 넘긴 다음 비트 시퀀서 버튼을 탭해요.",
+              "비어 있는 상태에서 시작하려면 인스펙터 버튼을 탭하고 '패턴 지우기'를 탭한 다음 '지우기'를 탭해요.",
+              "그리드 아래쪽의 '스텝 켬/끔' 버튼을 탭하고, 소리를 내고 싶은 칸을 탭해서 켜요. 다시 탭하면 꺼져요.",
+              "비트 시퀀서의 시작/중단 버튼을 탭해서 들어 보고, 마음에 들 때까지 칸을 바꿔요.",
+              "제어 막대의 녹음 버튼을 탭해 패턴을 녹음하고, 재생 버튼을 탭해 녹음을 끝내요. 녹음한 패턴은 트랙 보기에 리전으로 나타나요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "조금 더 다듬을 수도 있어요. Apple 사용 설명서에 따르면 '벨로시티' 버튼을 탭한 뒤 스텝을 위아래로 끌면 그 스텝의 음량이 바뀌어요. 여기서 **벨로시티**는 스텝마다 정하는 세기 값이에요. 패턴의 길이는 인스펙터 버튼의 '길이'에서 스텝 수로 정해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "**찬스** 값을 쓰면 드럼 패턴이 되풀이될 때마다 조금씩 다른 소리가 나게 할 수 있어요. Apple 사용 설명서에 따르면 찬스 값은 불이 켜진 스텝이 실제로 소리 날 확률이에요. 똑같은 반복이 지루하게 느껴질 때 한두 칸에만 써 볼 수 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              15,
+              2
+            ],
+            "text": "아이폰에서 다른 점도 있어요. Apple의 iPhone용 설명서에 따르면 벨로시티, 찬스 같은 항목은 그리드 아래쪽 버튼이 아니라 '스텝 설정' 버튼을 먼저 탭한 뒤 골라요. 드럼 키트도 아이패드에서는 화면 아래쪽의 키트 이름을 탭해 바꾸지만, 아이폰에서는 탐색 버튼을 탭한 뒤 사운드 버튼을 탭해 바꿔요."
+          }
+        ]
+      },
+      {
+        "heading": "GarageBand에서 루프 만들기 2: 리전을 되풀이시키기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              13
+            ],
+            "text": "드럼뿐 아니라 5편에서 해 본 것처럼 건반으로 녹음한 리전도 되풀이시킬 수 있어요. Apple 사용 설명서에 따르면 트랙 보기에서 리전을 탭해 고르고, 한 번 더 탭한 다음 '루프'를 탭해요. 그러면 그 리전이 노래 섹션의 끝까지, 또는 같은 트랙에 있는 다음 리전의 시작까지 되풀이돼요. 되풀이하는 길이는 리전의 오른쪽 가장자리를 끌어 바꿔요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              13
+            ],
+            "text": "되풀이하기 전에 리전의 앞뒤를 마디에 맞춰 두면 좋아요. 리전의 왼쪽 가장자리를 눈금자의 마디나 비트에 맞추는 방법은 Apple 사용 설명서에도 나와요. 이 설명서에 따르면 리전을 탭한 뒤 프레임의 왼쪽이나 오른쪽 가장자리를 끌면 길이를 다듬을 수 있어요. 이미 되풀이되고 있는 리전이라면, 한 번 더 탭해서 '다듬기'를 탭한 뒤 가장자리를 끌어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              16,
+              13
+            ],
+            "text": "지난 글에서 본 노래 섹션도 함께 생각해야 해요. Apple 사용 설명서에 따르면 새 노래의 첫 섹션은 기본으로 8마디예요. 그래서 두 마디짜리 리전을 첫 마디에 놓고 '루프'를 탭하면, 뒤에 다른 리전이 없을 때 8마디까지 네 번 들리게 돼요. 섹션을 늘리면 리전도 새 끝까지 되풀이돼요."
+          }
+        ]
+      },
+      {
+        "heading": "미리 만들어진 Apple Loop를 재료로 쓰기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              6
+            ],
+            "text": "GarageBand에는 미리 만들어진 루프도 들어 있어요. 5편에서 잠깐 소개한 **Apple Loop**예요. Apple 사용 설명서에 따르면 Apple Loop에는 계속 되풀이할 수 있는 음악 패턴이 들어 있어서 원하는 길이만큼 늘릴 수 있고, 노래의 템포나 키를 바꾸면 루프도 새 템포와 키에 맞춰 바뀌어요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              6
+            ],
+            "items": [
+              "트랙 보기에서 제어 막대의 루프 브라우저 버튼을 탭해요. 이 버튼은 트랙 보기에서만 쓸 수 있어요.",
+              "'악기', '장르', '설명'을 탭해 조건을 좁혀요. 세 가지를 함께 쓰면 모두 맞는 루프만 나와요.",
+              "결과 목록에서 루프를 탭해 미리 들어 봐요. 다시 탭하면 멈춰요.",
+              "루프를 트랙 보기의 빈 곳으로 끌어다 놓고, 왼쪽 가장자리를 시작할 마디나 비트에 맞춰요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              6,
+              13
+            ],
+            "text": "Apple 사용 설명서에 따르면 루프의 색은 종류를 알려 줘요. 오디오 루프는 파란색, Touch 악기 루프는 초록색, Drummer(드럼 연주 기능) 루프는 노란색이에요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              17
+            ],
+            "text": "아이폰에서는 끌어다 놓는 방법이 조금 달라요. Apple의 iPhone용 설명서에 따르면 루프를 먼저 왼쪽이나 오른쪽으로 끌어 트랙 보기가 나타나게 한 다음, 빈 곳에 놓아요."
+          }
+        ]
+      },
+      {
+        "heading": "Live Loops: 루프를 칸에 넣고 켜고 끄기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              18,
+              19
+            ],
+            "text": "5편에서 나중에 다루기로 한 **Live Loops**를 볼 차례예요. Apple 사용 설명서에 따르면 Live Loops는 악구나 루프를 **셀**이라는 칸에 하나씩 담아 격자로 늘어놓고, 실시간으로 켜고 끄며 음악을 만드는 기능이에요. 셀에는 Touch 악기 녹음, 루프, 오디오 파일을 담을 수 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              19,
+              20
+            ],
+            "text": "Apple 사용 설명서에 따르면 가로줄(행) 하나는 같은 Touch 악기를 쓰고, 한 행에서는 한 번에 셀 하나만 재생할 수 있어요. 셀을 탭하면 재생되고 다시 탭하면 멈춰요. 세로줄(열) 아래의 **트리거**를 탭하면 그 열의 셀이 모두 함께 시작돼요. 예를 들어 첫째 열에는 조용한 조합을, 둘째 열에는 악기가 더 많은 조합을 담아 두고 트리거로 오갈 수 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              19,
+              21
+            ],
+            "text": "박자에 딱 맞춰 누르지 않아도 되는 까닭은 **타임 스냅**이에요. Apple 사용 설명서에 따르면 타임 스냅은 셀을 켜고 끄는 동작이 음악적으로 의미 있는 지점에서 박자에 맞춰 시작되게 해서, 다른 셀과 맞물리게 해 줘요. 아이패드에서는 그리드 오른쪽 위에서 값을 고르고, 아이폰에서는 설정 버튼을 탭한 뒤 '타임 스냅'을 골라요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              19,
+              20
+            ],
+            "text": "Live Loops의 한 행은 한 사람만 설 수 있는 무대 자리와 같아요. 같은 자리에 다른 사람이 올라오면 앞사람은 내려가고, 다른 자리에 선 사람들은 그대로 함께 연주해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              18,
+              22
+            ],
+            "text": "직접 만든 소리로 채우고 싶다면 사운드 브라우저에서 Live Loops를 탭하고 템플릿 대신 빈 그리드를 골라요. Apple 사용 설명서에 따르면 셀을 탭하고 '녹음'을 탭하면 Touch 악기가 열려요. 제어 막대의 녹음 버튼을 탭해 연주하고, 녹음 버튼을 다시 탭해 끝내요. 그리드로 돌아갈 때는 Live Loops 버튼을 탭해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              23
+            ],
+            "text": "켜고 끄는 연주 자체를 곡으로 남길 수도 있어요. Apple 사용 설명서에 따르면 제어 막대의 녹음 버튼을 탭한 뒤 셀과 트리거를 탭하며 연주하면, 그 연주가 행마다 짝이 되는 트랙 보기의 트랙에 녹음돼요. 끝나면 중단 버튼을 탭하고 트랙 버튼을 탭해 결과를 봐요."
+          }
+        ]
+      },
+      {
+        "heading": "BandLab에서 루프 만들기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              24,
+              25
+            ],
+            "text": "이번에는 Windows 브라우저예요. 6편에서 본 것처럼 가상 악기 트랙을 만들고 컴퓨터 키보드로 녹음하거나, MIDI 편집기의 피아노 롤에 음을 직접 그려 넣어 짧은 패턴을 만들어요. BandLab 도움말에 따르면 MIDI 편집기에서는 음을 골라 Ctrl + C로 복사하고, 붙일 자리를 오른쪽 클릭해 붙여 넣기를 고르거나 Ctrl + V를 눌러 음 패턴을 되풀이해 그릴 수도 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "이렇게 만든 패턴이 담긴 리전을 되풀이시키는 방법은 간단해요. BandLab 도움말에 따르면 리전을 고르고, 리전 오른쪽 위의 루프 아이콘을 오른쪽으로 끌면 돼요. 여러 트랙의 리전을 함께 골라서 할 수도 있고, 오디오 리전과 MIDI 리전 모두 되풀이할 수 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "**사이클**(Cycle)은 이름은 비슷하지만 다른 기능이에요. BandLab 도움말에 따르면 사이클은 재생하거나 녹음하는 동안 고른 구간을 계속 돌려 주는 기능이에요. 눈금자의 사이클 막대를 클릭하고 끝 손잡이를 끌어 구간을 정하고, C 키로 켜고 꺼요. 켜져 있으면 재생과 녹음이 늘 구간의 시작점에서 시작돼요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              3
+            ],
+            "text": "리전의 루프는 도장을 옆으로 여러 번 찍어 악보를 길게 만드는 것이고, 사이클은 악보는 그대로 둔 채 같은 줄을 되풀이해 연습하는 것과 같아요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              26,
+              27
+            ],
+            "text": "길이를 바꾸는 두 가지 방법도 구별해 둘게요. BandLab 도움말에 따르면 리전의 시작점이나 끝점을 끌면 리전이 짧아지거나 길어져요. 반면 Studio 왼쪽 위에서 **Timestretch** 모드를 켜고 오디오 리전의 끝 손잡이를 끌면, 음높이는 그대로 둔 채 소리 자체가 늘어나거나 줄어요. 다 쓴 뒤에는 Timestretch 모드를 다시 눌러 꺼요."
+          }
+        ]
+      },
+      {
+        "heading": "반복이 지루해지지 않게",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              9,
+              8
+            ],
+            "text": "루프는 되풀이되기 때문에 지루해지기도 쉬워요. 영어판 위키백과의 오스티나토 항목은 지나치게 쓰면 금세 단조로워질 수 있으니 잘 가려 써야 한다는 말을 소개하고, Native Instruments의 글은 루프를 곡에 쓸 때 작은 변화가 중요한 경우가 많다고 설명해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              8
+            ],
+            "text": "Native Instruments의 글에는 두 가지 방법이 나와요. 하나는 **겹치기**예요. 드럼 위에 베이스, 그 위에 화음처럼 여러 겹을 쌓아요. 이 글은 새 루프를 고를 때 앞서 쓴 베이스와 조가 맞는지 확인해요. 다른 하나는 **조금 바꾸기**예요. 루프를 복제한 다음 복사본의 음 몇 개를 바꿔 원래 것과 다르게 만들어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              16,
+              1
+            ],
+            "text": "지난 글의 말로 하면, 같은 루프를 다시 들려주는 것은 반복이고, 복사본을 조금 바꾸는 것은 변형이에요. GarageBand에서는 노래 섹션을 '복제'한 뒤 복사본의 리전 하나만 바꾸거나 빼 보는 식으로 A와 A′를 만들 수 있어요. 영어판 위키백과는 루프가 비디오 게임 음악의 가장 중요한 특징 가운데 하나라고도 소개해요."
+          }
+        ]
+      },
+      {
+        "heading": "옮기기 전에: 무엇을 어떤 형식으로 보낼까요",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              28
+            ],
+            "text": "이제 두 앱 사이에 작업을 옮겨 볼게요. 먼저 5편에서 본 한계를 다시 짚어요. Apple 사용 설명서에 따르면 Windows 컴퓨터에서는 GarageBand 프로젝트를 열 수 없어요. 그래서 프로젝트가 아니라 소리 파일로 옮겨야 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              4,
+              29,
+              30
+            ],
+            "text": "형식은 **WAV**가 무난해요. Apple 지원 문서에 따르면 GarageBand에서 노래를 오디오 파일로 내보낼 때 '압축되지 않음(WAV)'이나 '압축되지 않음(AIFF)'을 고를 수 있어요. 그런데 BandLab 도움말의 가져오기 표에는 WAV는 있지만 AIFF는 없어요. 반대 방향도 WAV가 통해요. BandLab 웹은 믹스다운을 M4A나 16비트 44.1kHz WAV로 내보낼 수 있고, GarageBand가 가져올 수 있는 형식에도 WAV가 들어 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              29,
+              4,
+              30
+            ],
+            "text": "MP3는 어떨까요? BandLab 도움말의 표에서 웹 믹스다운 형식은 M4A와 WAV뿐이고, 이 글에서 확인한 Apple 문서에는 GarageBand가 MP3로 내보낸다는 설명이 없었어요. 두 앱 모두 MP3를 가져올 수는 있지만, 내보내는 형식으로는 WAV를 생각해 두는 편이 안전해요. 실제 메뉴에 어떤 형식이 보이는지는 앱에서 확인해 보세요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              30,
+              13,
+              31,
+              32,
+              33
+            ],
+            "text": "소리 파일로 옮기면 두 앱의 **템포와 키를 미리 똑같이** 맞춰 두어야 해요. Apple 사용 설명서에 따르면 GarageBand로 가져온 오디오 파일은 Apple Loop가 아니면 노래의 템포나 키를 바꿔도 따라 바뀌지 않아요. GarageBand에서는 노래 설정의 '템포'와 '조표'에서, BandLab에서는 메트로놈 옆 화살표와 'Key' 설정에서 값을 정해요. 파일 이름에 템포와 키를 적어 두면 나중에 헷갈리지 않아요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              7
+            ],
+            "text": "파일 이름에 적는 요령은 Audacity 도움말에도 나와요. 이 도움말은 루프 파일 이름에 템포와 키를 바로 적어 두라고 권하고, 'piano calm - 89 bpm - Amin.wav' 같은 이름을 예로 들어요. 또 MP3는 다시 저장할 때마다 정보를 잃기 때문에 루프를 보관하기에는 WAV 같은 무손실 형식이 좋다고 설명해요. **무손실**은 저장해도 소리 정보를 잃지 않는다는 뜻이에요."
+          }
+        ]
+      },
+      {
+        "heading": "GarageBand에서 BandLab으로 옮기기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              4,
+              34,
+              5
+            ],
+            "text": "아이패드에서 만든 루프를 Windows의 BandLab으로 옮기는 순서예요. 두 기기 사이의 다리로는 Apple의 온라인 저장 공간인 **iCloud Drive**를 쓸게요. 앞쪽 단계는 Apple 지원 문서를, 마지막 단계는 BandLab 도움말을 따랐어요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              4,
+              28,
+              34,
+              5
+            ],
+            "items": [
+              "GarageBand의 나의 노래 브라우저에서 노래를 길게 터치하고 '공유'를 탭한 다음 '노래'를 탭해요.",
+              "오디오 품질에서 '압축되지 않음(WAV)'을 고르고, 노래 정보를 입력한 뒤 '공유'를 탭해요.",
+              "'파일 앱에 저장'(사용 설명서에는 '파일에 저장'이라고 나와요. 보이지 않으면 '더 보기'를 탭해요)을 탭하고 iCloud Drive 안의 폴더를 골라 '저장'을 탭해요. Apple 지원 문서는 GarageBand 프로젝트가 기본으로 저장되는 'iOS용 GarageBand' 폴더는 고르지 말라고 안내해요.",
+              "Windows 브라우저에서 icloud.com/iclouddrive에 들어가 Apple 계정으로 로그인해요. 파일을 고르고 도구 막대의 다운로드 버튼을 눌러요.",
+              "BandLab Studio에서 이미 있는 프로젝트에 파일을 끌어다 놓아요. 새 프로젝트라면 'New Track' 화면 아래쪽의 'Import Audio/MIDI'를 눌러 파일을 골라요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              5,
+              27,
+              3
+            ],
+            "text": "가져온 다음 확인할 것이 있어요. BandLab 도움말에 따르면 가져온 오디오 파일은 앞에 몇 초쯤 조용한 부분이 있을 수 있고, 리전에 희미한 세로 점선으로 표시된 원래 시작점까지 리전의 시작을 끌면 돼요. 끝부분에도 필요 없는 소리가 있으면 리전의 끝점을 끌어 줄이고, 그다음 루프 아이콘을 끌어 되풀이시켜요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              28
+            ],
+            "text": "파일이 하나뿐이라면 메일도 쓸 수 있어요. Apple 사용 설명서에 따르면 공유할 때 Mail을 탭하면 노래가 첨부 파일로 붙은 새 이메일이 만들어져요. 자기 주소로 보내고 컴퓨터에서 첨부 파일을 내려받는 방법이에요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              4,
+              28
+            ],
+            "text": "알아 둘 한계도 있어요. 이렇게 내보낸 파일은 모든 트랙이 하나로 합쳐진 스테레오 오디오 파일이에요. Apple 사용 설명서의 공유 안내에는 노래, 프로젝트, 벨소리로 보내는 방법만 나오고, 트랙을 하나씩 따로 내보내는 방법은 나오지 않아요. BandLab에서 드럼과 베이스를 따로 다루고 싶다면, 드럼만 있는 노래와 베이스만 있는 노래를 따로 만들어 각각 내보내는 방법을 생각해 볼 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "BandLab에서 GarageBand로 옮기기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              35,
+              34,
+              30
+            ],
+            "text": "반대 방향은 BandLab에서 내려받아 iCloud Drive에 올리고, GarageBand의 루프 브라우저로 가져오는 순서예요. 내려받기는 BandLab 도움말을, 나머지는 Apple 지원 문서를 따랐어요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              35,
+              34,
+              30
+            ],
+            "items": [
+              "BandLab Studio 왼쪽 위의 프로젝트 메뉴에서 'Project' > 'Download' > 'Mixdown As'를 누르고 WAV를 골라요. 트랙마다 따로 받고 싶으면 'Project' > 'Download' > 'Tracks'에서 WAV를 고르고 하나씩 내려받아요.",
+              "Windows 브라우저에서 icloud.com/iclouddrive에 들어가 파일 업로드 버튼을 누르거나, 파일을 창으로 끌어다 놓아요.",
+              "아이패드의 GarageBand에서 트랙 보기를 열고, 제어 막대의 루프 브라우저 버튼을 탭한 다음 '파일'을 탭해요.",
+              "'파일 앱에서 항목 탐색'을 탭하고 올려 둔 파일을 찾아 탭해요.",
+              "목록에 나타난 파일을 트랙 보기로 끌어다 놓고, 왼쪽 가장자리를 시작할 마디나 비트에 맞춰요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              30,
+              36
+            ],
+            "text": "가져온 소리가 중간에 잘린다면 노래 섹션 길이를 확인해요. Apple 사용 설명서에 따르면 섹션 길이가 '자동'이 아니면 가져온 파일은 지금 섹션의 끝에 맞춰 잘려요. 전체를 가져오려면 섹션 길이를 '자동'으로 두면 돼요. 아이폰에서는 파일을 먼저 왼쪽이나 오른쪽으로 끌어 트랙 보기가 나타나게 한 다음 놓아요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              35,
+              29,
+              30,
+              25,
+              13
+            ],
+            "text": "BandLab의 가상 악기로 만든 것은 **MIDI** 파일로도 옮길 수 있어요. 6편에서 배운 것처럼 MIDI는 소리가 아니라 음의 정보를 담아요. BandLab 도움말에 따르면 트랙의 점 세 개 아이콘이나 리전의 오른쪽 클릭 메뉴에서 'Export as Audio/MIDI'를 고를 수 있고, Apple 사용 설명서에 따르면 GarageBand는 MIDI 파일을 기존 키보드 트랙이나 드럼 트랙, 또는 새 트랙에 추가할 수 있어요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              29,
+              30,
+              13
+            ],
+            "text": "소리 파일을 보내는 것은 완성된 요리를 보내는 것이고, MIDI 파일을 보내는 것은 조리법을 보내는 것과 같아요. 조리법을 받으면 받은 쪽의 재료, 곧 그 앱의 악기 소리로 다시 만들게 돼요."
+          }
+        ]
+      },
+      {
+        "heading": "정리",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              7,
+              8,
+              11,
+              9,
+              2,
+              13,
+              18,
+              3,
+              4,
+              29,
+              30
+            ],
+            "text": "정리해 볼게요. **루프**는 되풀이되는 소리의 한 부분이고, 길이는 자료마다 한두 마디에서 여덟 마디까지 다르게 설명해요. 처음과 끝이 매끄럽게 이어져야 이음매가 들리지 않아요. GarageBand에서는 **비트 시퀀서**로 드럼을 직접 찍고, 리전을 골라 '루프'로 되풀이하고, **Live Loops**의 셀을 켜고 끄며 조합을 바꿔 볼 수 있어요. BandLab에서는 리전의 루프 아이콘을 끌어 되풀이해요. 두 앱 사이는 템포와 키를 똑같이 맞춘 뒤 **WAV** 파일로 오가고, BandLab에서 GarageBand로는 MIDI 파일도 옮길 수 있어요. 다음 글에서는 악기와 음색을 살펴볼게요."
+          }
+        ]
+      }
+    ],
+    "listen": [
+      {
+        "title": "Home Base Groove — Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Home_Base_Groove_(Kevin_MacLeod)_Time_4-01_(ISRC_USUAN1100563).oga",
+        "note": "영어판 위키백과의 루프 항목이 예로 싣는 곡이에요. 이 항목은 22초 뒤부터 되풀이된다고 적어요. 같은 부분이 돌아오는 순간을 찾아 들어 보세요. (만든 사람: Kevin MacLeod, CC BY 3.0 US)"
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://en.wikipedia.org/wiki/Loop_(music)",
+        "title": "Loop (music) — Wikipedia (영어)"
+      },
+      {
+        "n": 2,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs2fd3ab74e/ipados",
+        "title": "iPad용 GarageBand에서 비트 시퀀서 사용하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 3,
+        "url": "https://help.bandlab.com/hc/en-us/articles/57252306473497-Looping-Regions-and-Setting-a-Playback-Cycle",
+        "title": "Looping Regions and Setting a Playback Cycle — BandLab Help Center (영어)"
+      },
+      {
+        "n": 4,
+        "url": "https://support.apple.com/ko-kr/105033",
+        "title": "iOS용 GarageBand와 iPad용 Logic Pro 노래를 SoundCloud에 공유하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 5,
+        "url": "https://help.bandlab.com/hc/en-us/articles/900003008403-Importing-Audio-and-MIDI-Files",
+        "title": "Importing Audio and MIDI Files — BandLab Help Center (영어)"
+      },
+      {
+        "n": 6,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsb34bb00c/ipados",
+        "title": "iPad용 GarageBand에서 Apple Loop 추가하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 7,
+        "url": "https://support.audacityteam.org/music/working-with-audio-loops/making-audio-loops",
+        "title": "Making audio loops — Audacity Support (영어)"
+      },
+      {
+        "n": 8,
+        "url": "https://www.native-instruments.com/blogs/blog/loops-in-music",
+        "title": "What is looping in music? — Native Instruments Blog (영어)"
+      },
+      {
+        "n": 9,
+        "url": "https://en.wikipedia.org/wiki/Ostinato",
+        "title": "Ostinato — Wikipedia (영어)"
+      },
+      {
+        "n": 10,
+        "url": "https://www.britannica.com/art/ostinato",
+        "title": "Ostinato — Britannica (영어)"
+      },
+      {
+        "n": 11,
+        "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/looping-clips.html",
+        "title": "Looping clips — Adobe Audition (영어)"
+      },
+      {
+        "n": 12,
+        "url": "https://en.wikipedia.org/wiki/Tempo",
+        "title": "Tempo — Wikipedia (영어)"
+      },
+      {
+        "n": 13,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsec12c15d/ipados",
+        "title": "iPad용 GarageBand에서 리전 편집하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 14,
+        "url": "https://help.bandlab.com/hc/en-us/articles/900003878046-Editing-Audio-Regions",
+        "title": "Editing Audio Regions — BandLab Help Center (영어)"
+      },
+      {
+        "n": 15,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chs2fd3ab74e/ios",
+        "title": "iPhone용 GarageBand에서 비트 시퀀서 사용하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 16,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs3c3ef5dc/ipados",
+        "title": "iPad용 GarageBand에서 노래 섹션 추가하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 17,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chsb34bb00c/ios",
+        "title": "iPhone용 GarageBand에서 Apple Loop 추가하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 18,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsca7ff9ced/ipados",
+        "title": "iPad용 GarageBand의 Live Loops 개요 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 19,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsd95b06794/ipados",
+        "title": "iPad용 GarageBand의 Live Loops 그리드에서 작업하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 20,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsb722a0c39/ipados",
+        "title": "iPad용 GarageBand에서 Live Loops 셀 재생하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 21,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chsd95b06794/ios",
+        "title": "iPhone용 GarageBand의 Live Loops 그리드에서 작업하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 22,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsd0ccaf923/ipados",
+        "title": "iPad용 GarageBand에서 셀에 녹음하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 23,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs02aae0e6b/ipados",
+        "title": "iPad용 GarageBand에서 Live Loops 연주 녹음하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 24,
+        "url": "https://help.bandlab.com/hc/en-us/articles/46380376077593-Using-BandLab-Virtual-Instruments",
+        "title": "Using BandLab Virtual Instruments — BandLab Help Center (영어)"
+      },
+      {
+        "n": 25,
+        "url": "https://help.bandlab.com/hc/en-us/articles/360022659314-Editing-MIDI-Regions",
+        "title": "Editing MIDI Regions — BandLab Help Center (영어)"
+      },
+      {
+        "n": 26,
+        "url": "https://help.bandlab.com/hc/en-us/articles/56960895744281-Using-Timestretch-Mode",
+        "title": "Using Timestretch Mode — BandLab Help Center (영어)"
+      },
+      {
+        "n": 27,
+        "url": "https://help.bandlab.com/hc/en-us/articles/57253754933529-Duplicating-and-Extending-Regions",
+        "title": "Duplicating and Extending Regions — BandLab Help Center (영어)"
+      },
+      {
+        "n": 28,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs39284d66/ipados",
+        "title": "iPad용 GarageBand에서 노래 공유하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 29,
+        "url": "https://help.bandlab.com/hc/en-us/articles/360036010533-Supported-Import-and-Export-File-Formats",
+        "title": "Supported Import and Export File Formats — BandLab Help Center (영어)"
+      },
+      {
+        "n": 30,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsab9d208e/ipados",
+        "title": "오디오 및 MIDI 파일을 iPad용 GarageBand로 가져오기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 31,
+        "url": "https://help.bandlab.com/hc/en-us/articles/115002960274-Using-the-Metronome",
+        "title": "Using the Metronome — BandLab Help Center (영어)"
+      },
+      {
+        "n": 32,
+        "url": "https://help.bandlab.com/hc/en-us/articles/115002960254-Changing-your-Project-s-Key",
+        "title": "Changing your Project's Key — BandLab Help Center (영어)"
+      },
+      {
+        "n": 33,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs2a762fad/ipados",
+        "title": "iPad용 GarageBand에서 노래 설정 변경하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 34,
+        "url": "https://support.apple.com/ko-kr/guide/icloud/mmad632d1df2/icloud",
+        "title": "iCloud.com에서 iCloud Drive에 파일 업로드 및 다운로드 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 35,
+        "url": "https://help.bandlab.com/hc/en-us/articles/115002959774-Downloading-Mixdowns-and-Tracks",
+        "title": "Downloading Mixdowns and Tracks — BandLab Help Center (영어)"
+      },
+      {
+        "n": 36,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chsab9d208e/ios",
+        "title": "오디오 및 MIDI 파일을 iPhone용 GarageBand로 가져오기 — Apple 지원 (한국어)"
+      }
+    ],
+    "written": "2026-12-15",
+    "checked": "2026-12-15"
   }
 ]
