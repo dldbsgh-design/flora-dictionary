@@ -15187,5 +15187,832 @@
     ],
     "written": "2026-12-14",
     "checked": "2026-12-14"
+  },
+  {
+    "id": "geo-perimetro-area",
+    "no": 6,
+    "subject": "기하와 표현",
+    "stage": "기초",
+    "title": "둘레와 넓이의 이탈리아어 — perimetro, area, base, altezza",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "geo-triangoli",
+      "geo-quadrilateri",
+      "geo-cerchio-circonferenza"
+    ],
+    "sections": [
+      {
+        "heading": "Il perimetro — 둘레",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**둘레**(perimetro)는 평면 도형의 테두리(contorno) 길이예요. 다각형이라면 변의 길이를 모두 더하면 돼요.",
+            "cites": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il perimetro di un poligono è la somma delle lunghezze dei suoi lati.",
+            "ko": "다각형의 둘레는 변의 길이를 모두 더한 값이에요.",
+            "cites": [
+              1,
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "예를 들어 세 변이 3 cm, 4 cm, 6 cm인 삼각형의 둘레는 3 + 4 + 6 = **13 cm**예요. 변의 길이가 모두 같은 다각형은 한 변의 길이에 변의 수를 곱해요. 그래서 한 변이 l인 정사각형과 마름모의 둘레는 **4l**이에요.",
+            "cites": [
+              1,
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이름도 뜻 그대로예요. 트레카니 사전에 따르면 perimetro는 그리스어 perí(둘레에)와 métron(재기)에서 온 말이에요.",
+            "cites": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아 자료의 기호에 주의하세요. 둘레를 **2p**라고 적는 일이 있어요. 이때 p는 둘레의 절반, 곧 **semiperimetro**예요. 2p는 '어떤 수 p의 두 배'라는 뜻이지, 둘레를 두 번 더하라는 말이 아니에요.",
+            "cites": [
+              1,
+              2,
+              17
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "L'area — 넓이",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**넓이**(area)는 면(superficie)이 얼마나 넓게 퍼져 있는지를 잰 값이에요.",
+            "cites": [
+              5,
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'area è la misura dell'estensione di una superficie.",
+            "ko": "넓이는 면이 퍼져 있는 크기를 잰 값이에요.",
+            "cites": [
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "엄밀히 말하면 superficie는 면 자체이고 area는 그 크기를 나타내는 수예요. 하지만 이탈리아어 위키백과에 따르면 일상 말은 물론 과학 글에서도 두 낱말을 구별 없이 쓰는 일이 많아요.",
+            "cites": [
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "넓이의 기본 단위는 **제곱미터**(metro quadrato, m²)예요. 한 변이 1 m인 정사각형의 넓이예요. 1 m = 100 cm이지만, **1 m² = 10 000 cm²**예요. 100배가 아니라 100 × 100배예요.",
+            "cites": [
+              5,
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "표기는 자료마다 달라요. 트레카니 수학 백과사전은 m²와 **mq**를 나란히 적고, 이탈리아어 위키백과는 mq가 잘못된 표기라고 적었어요. 글에서 mq를 보면 m²로 읽으면 돼요.",
+            "cites": [
+              6,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Rettangolo, quadrato, parallelogramma — 직사각형, 정사각형, 평행사변형",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "먼저 두 낱말이 필요해요. **밑변**(base)으로 한 변을 고르면, 평행사변형의 **높이**(altezza)는 그 변과 마주 보는 평행한 변 사이의 거리예요. 높이는 밑변과 수직으로 재요. 기울어진 변의 길이가 아니에요.",
+            "cites": [
+              14,
+              16,
+              19,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'area del rettangolo è il prodotto della base per l'altezza.",
+            "ko": "직사각형의 넓이는 밑변과 높이를 곱한 값이에요.",
+            "cites": [
+              11,
+              5,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "직사각형의 밑변을 b, 높이를 h라고 하면 넓이는 **b × h**, 둘레는 **2 × (b + h)**예요. 밑변 7 cm, 높이 3 cm이면 넓이는 7 × 3 = 21 cm², 둘레는 2 × (7 + 3) = 20 cm예요.",
+            "cites": [
+              11,
+              5,
+              8,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "정사각형은 밑변과 높이가 모두 한 변 l이에요. 그래서 넓이는 l × l = **l²**, 둘레는 **4l**이에요. 한 변이 6 cm이면 넓이는 36 cm², 둘레는 24 cm예요.",
+            "cites": [
+              12,
+              13,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "평행사변형의 넓이도 **b × h**예요. 한쪽 끝에서 직각 삼각형을 잘라 반대쪽에 옮겨 붙이면, 밑변과 높이가 같은 직사각형이 되기 때문이에요.",
+            "cites": [
+              15,
+              14,
+              7,
+              8
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Triangolo, trapezio, rombo — 삼각형, 사다리꼴, 마름모",
+        "blocks": [
+          {
+            "type": "it",
+            "it": "L'area del triangolo è la metà del prodotto della base per l'altezza.",
+            "ko": "삼각형의 넓이는 밑변과 높이를 곱한 값의 절반이에요.",
+            "cites": [
+              5,
+              17,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "삼각형의 넓이는 **b × h ÷ 2**예요. 영어 위키백과의 설명처럼, 평행사변형을 대각선으로 자르면 똑같은 삼각형 두 개가 되니까 절반이에요. 밑변 8 cm, 높이 5 cm이면 8 × 5 ÷ 2 = **20 cm²**예요.",
+            "cites": [
+              5,
+              17,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "밑변은 세 변 가운데 아무 변이나 골라도 돼요. 대신 높이는 **고른 밑변에 맞는 높이**(altezza relativa)를 써야 해요. 트레카니 사전에 따르면 삼각형의 높이는 꼭짓점에서 밑변이나 그 변을 늘린 선에 수직으로 내린 선분이에요.",
+            "cites": [
+              17,
+              16
+            ]
+          },
+          {
+            "type": "it",
+            "it": "L'area del trapezio è la somma delle basi per l'altezza, diviso due.",
+            "ko": "사다리꼴의 넓이는 두 밑변의 합에 높이를 곱하고 2로 나눈 값이에요.",
+            "cites": [
+              19,
+              5,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "사다리꼴의 긴 밑변(base maggiore)을 B, 짧은 밑변(base minore)을 b라고 하면 넓이는 **(B + b) × h ÷ 2**예요. 이탈리아어 위키백과의 설명처럼, 똑같은 사다리꼴을 180° 돌려 옆에 붙이면 밑변이 B + b인 평행사변형이 되고, 그 절반이 사다리꼴이에요. B = 10 cm, b = 6 cm, h = 3 cm이면 16 × 3 ÷ 2 = **24 cm²**예요.",
+            "cites": [
+              19,
+              5,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 수학 백과사전은 같은 공식을 이렇게도 설명해요. 사다리꼴은 높이가 같고 밑변이 두 밑변의 합인 삼각형과 넓이가 같아요.",
+            "cites": [
+              18
+            ]
+          },
+          {
+            "type": "it",
+            "it": "L'area del rombo è la metà del prodotto delle diagonali.",
+            "ko": "마름모의 넓이는 두 대각선을 곱한 값의 절반이에요.",
+            "cites": [
+              21,
+              20,
+              5,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "마름모의 두 대각선이 8 cm와 6 cm이면 넓이는 8 × 6 ÷ 2 = **24 cm²**예요. 마름모도 평행사변형이니까, 한 변과 높이를 알면 밑변 × 높이로 구해도 돼요.",
+            "cites": [
+              21,
+              20,
+              5,
+              8
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Circonferenza e cerchio — 원의 둘레와 넓이",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "4강에서 본 것처럼 circonferenza는 둥근 선, cerchio는 그 안의 면이에요. 그래서 길이는 circonferenza에, 넓이는 cerchio에 붙여 말해요. **π**(pi greco)는 원둘레의 길이를 지름으로 나눈 값으로, 약 3,14예요. 이탈리아어에서는 소수점을 쉼표로 적어요.",
+            "cites": [
+              22,
+              25,
+              1,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La lunghezza della circonferenza è uguale al diametro per pi greco.",
+            "ko": "원둘레의 길이는 지름에 π를 곱한 값과 같아요.",
+            "cites": [
+              1,
+              25,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "반지름이 r이면 지름은 2r이니까 원둘레의 길이는 **2πr**이고, 원의 넓이는 **πr²**예요. 반지름이 5 cm이면 원둘레는 2 × π × 5 = **10π cm**(약 31,4 cm), 넓이는 π × 5 × 5 = **25π cm²**(약 78,5 cm²)예요.",
+            "cites": [
+              22,
+              1,
+              23,
+              5,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'area del cerchio è uguale a pi greco per il raggio al quadrato.",
+            "ko": "원의 넓이는 π에 반지름의 제곱을 곱한 값과 같아요.",
+            "cites": [
+              6,
+              5,
+              24,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 부채꼴(settore circolare)의 넓이는 원의 넓이에 **중심각 ÷ 360**을 곱해요. 반지름이 6 cm, 중심각이 90°이면 36π × 90 ÷ 360 = **9π cm²**, 곧 원의 4분의 1이에요.",
+            "cites": [
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Perimetro e area sono indipendenti — 둘레와 넓이는 따로 움직여요",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "둘레가 길다고 넓이도 큰 것은 아니에요. 영어 위키백과는 이렇게 믿는 것이 흔한 실수라고 적었어요. 둘레가 같아도 넓이가 다를 수 있고, 넓이가 같아도 둘레가 다를 수 있어요.",
+            "cites": [
+              2,
+              4,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Due figure possono avere lo stesso perimetro e aree diverse.",
+            "ko": "두 도형은 둘레가 같으면서 넓이가 다를 수 있어요.",
+            "cites": [
+              2,
+              4,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "둘레가 20 cm인 직사각형 셋을 비교해 봐요. 8 × 2 cm의 넓이는 16 cm², 6 × 4 cm는 24 cm², 5 × 5 cm는 25 cm²예요. 거꾸로 넓이가 똑같이 12 cm²여도 6 × 2 cm의 둘레는 16 cm, 4 × 3 cm의 둘레는 14 cm예요.",
+            "cites": [
+              2,
+              11
+            ]
+          },
+          {
+            "type": "p",
+            "text": "둘레가 같은 직사각형 가운데 넓이가 가장 큰 것은 **정사각형**이에요.",
+            "cites": [
+              10,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "모든 도형으로 넓히면, 둘레가 같을 때 넓이가 가장 큰 것은 **원**이에요.",
+            "cites": [
+              22,
+              4,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "크기를 키울 때도 조심하세요. 정사각형의 한 변을 3 cm에서 6 cm로 두 배 늘리면 둘레는 12 cm에서 24 cm로 **두 배**, 넓이는 9 cm²에서 36 cm²로 **네 배**가 돼요.",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Figure composte — 나누어서 구하기",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "공식이 없는 도형은 아는 도형으로 **나누어**(scomporre) 넓이를 더해요. 트레카니 수학 백과사전에 따르면 어떤 다각형이든 삼각형으로 나누고 그 넓이를 더하면 전체 넓이를 구할 수 있어요.",
+            "cites": [
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "집 모양을 떠올려 봐요. 밑변 6 cm, 높이 4 cm인 직사각형 위에, 밑변 6 cm, 높이 3 cm인 삼각형 지붕이 얹혀 있어요. 넓이는 6 × 4 + 6 × 3 ÷ 2 = 24 + 9 = **33 cm²**예요.",
+            "cites": [
+              6,
+              7,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "전체에서 빼는 방법도 있어요. 한 변이 4 cm인 정사각형 안에 네 변에 꼭 닿는 원이 있으면, 원의 반지름은 2 cm예요. 원 바깥에 남은 네 귀퉁이의 넓이는 4 × 4 − π × 2 × 2 = **(16 − 4π) cm²**(약 3,4 cm²)예요.",
+            "cites": [
+              7,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "영어 위키백과에 따르면 도형에서 한 조각을 떼어 내면 넓이는 줄지만 둘레는 줄지 않을 수도 있어요. 5 × 4 cm 직사각형의 한 귀퉁이에서 1 × 1 cm 정사각형을 떼어 내면 넓이는 20 cm²에서 19 cm²가 되지만, 둘레는 그대로 18 cm예요.",
+            "cites": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말 정리",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "perimetro (남성, 복수 perimetri)",
+                "ko": "둘레"
+              },
+              {
+                "it": "area (여성, 복수 aree)",
+                "ko": "넓이"
+              },
+              {
+                "it": "superficie (여성, 복수 superfici)",
+                "ko": "면, 표면; 넓이"
+              },
+              {
+                "it": "contorno (남성, 복수 contorni)",
+                "ko": "테두리, 윤곽"
+              },
+              {
+                "it": "base (여성, 복수 basi)",
+                "ko": "밑변"
+              },
+              {
+                "it": "altezza (여성, 복수 altezze)",
+                "ko": "높이"
+              },
+              {
+                "it": "lunghezza (여성, 복수 lunghezze)",
+                "ko": "길이"
+              },
+              {
+                "it": "misura (여성, 복수 misure)",
+                "ko": "측정, 잰 값"
+              },
+              {
+                "it": "metro quadrato (남성, 복수 metri quadrati)",
+                "ko": "제곱미터 (m²)"
+              },
+              {
+                "it": "semiperimetro (남성, 복수 semiperimetri)",
+                "ko": "둘레의 절반"
+              },
+              {
+                "it": "somma (여성, 복수 somme)",
+                "ko": "합"
+              },
+              {
+                "it": "moltiplicare",
+                "ko": "곱하다"
+              },
+              {
+                "it": "dividere",
+                "ko": "나누다"
+              },
+              {
+                "it": "scomporre",
+                "ko": "나누다, 분해하다"
+              },
+              {
+                "it": "pi greco (남성, 복수도 같음)",
+                "ko": "원주율 (π)"
+              }
+            ],
+            "cites": [
+              16,
+              8,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "문제와 보기를 이탈리아어로 냈어요. 먼저 perimetro를 묻는지 area를 묻는지 보고, 단위가 cm인지 cm²인지 확인하세요.",
+            "cites": [
+              1,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un rettangolo ha la base di 8 cm e l'altezza di 5 cm. Quanto misura il perimetro?",
+            "choices": [
+              "13 cm",
+              "40 cm",
+              "26 cm",
+              "21 cm",
+              "80 cm"
+            ],
+            "answer": 3,
+            "explain": "둘레(perimetro)는 2 × (8 + 5) = **26 cm**예요. 13은 두 변만 더한 값(semiperimetro)이고, 40은 넓이(area)의 수예요.",
+            "cites": [
+              11,
+              1,
+              4
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un triangolo ha la base di 10 cm e l'altezza relativa di 6 cm. Quanto misura l'area?",
+            "choices": [
+              "60 cm²",
+              "16 cm²",
+              "32 cm²",
+              "30 cm²",
+              "15 cm²"
+            ],
+            "answer": 4,
+            "explain": "삼각형(triangolo)의 넓이는 밑변 × 높이 ÷ 2예요. 10 × 6 ÷ 2 = **30 cm²**예요. 60은 2로 나누는 것을 잊은 값이에요.",
+            "cites": [
+              5,
+              17,
+              7
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un trapezio ha le basi di 9 cm e 5 cm e l'altezza di 4 cm. Quanto misura l'area?",
+            "choices": [
+              "56 cm²",
+              "28 cm²",
+              "18 cm²",
+              "45 cm²",
+              "180 cm²"
+            ],
+            "answer": 2,
+            "explain": "사다리꼴(trapezio)의 넓이는 (9 + 5) × 4 ÷ 2 = 14 × 2 = **28 cm²**예요.",
+            "cites": [
+              19,
+              5,
+              9
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un cerchio ha il raggio di 3 cm. Quanto misura l'area?",
+            "choices": [
+              "6π cm²",
+              "3π cm²",
+              "12π cm²",
+              "18π cm²",
+              "9π cm²"
+            ],
+            "answer": 5,
+            "explain": "원(cerchio)의 넓이는 πr²이니까 π × 3 × 3 = **9π cm²**예요. 6π는 원둘레(circonferenza)의 길이 2πr에 나오는 수예요.",
+            "cites": [
+              6,
+              5,
+              7
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Il perimetro di un quadrato è 24 cm. Quanto misura l'area?",
+            "choices": [
+              "36 cm²",
+              "24 cm²",
+              "144 cm²",
+              "96 cm²",
+              "576 cm²"
+            ],
+            "answer": 1,
+            "explain": "정사각형(quadrato)의 한 변은 24 ÷ 4 = 6 cm이고, 넓이는 6 × 6 = **36 cm²**예요.",
+            "cites": [
+              12,
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://it.wikipedia.org/wiki/Perimetro",
+        "title": "Wikipedia (italiano) — Perimetro"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/perimetro_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — perimetro"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/vocabolario/perimetro/",
+        "title": "Treccani Vocabolario — perimetro"
+      },
+      {
+        "n": 4,
+        "url": "https://en.wikipedia.org/wiki/Perimeter",
+        "title": "Wikipedia (English) — Perimeter"
+      },
+      {
+        "n": 5,
+        "url": "https://it.wikipedia.org/wiki/Area",
+        "title": "Wikipedia (italiano) — Area"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/enciclopedia/area_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — area"
+      },
+      {
+        "n": 7,
+        "url": "https://en.wikipedia.org/wiki/Area",
+        "title": "Wikipedia (English) — Area"
+      },
+      {
+        "n": 8,
+        "url": "https://sapere.virgilio.it/scuola/medie/matematica-geometria/i-poligoni/formule-parallelogramma-rettangolo-quadrato",
+        "title": "Sapere Virgilio — Area del rettangolo, del quadrato e dei parallelogrammi"
+      },
+      {
+        "n": 9,
+        "url": "https://sapere.virgilio.it/scuola/medie/matematica-geometria/i-poligoni/aree-poligoni",
+        "title": "Sapere Virgilio — Aree poligoni: tutte le formule"
+      },
+      {
+        "n": 10,
+        "url": "https://www.treccani.it/enciclopedia/rettangolo_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — rettangolo"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/Rettangolo",
+        "title": "Wikipedia (italiano) — Rettangolo"
+      },
+      {
+        "n": 12,
+        "url": "https://www.treccani.it/enciclopedia/quadrato_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — quadrato"
+      },
+      {
+        "n": 13,
+        "url": "https://it.wikipedia.org/wiki/Quadrato",
+        "title": "Wikipedia (italiano) — Quadrato"
+      },
+      {
+        "n": 14,
+        "url": "https://www.treccani.it/enciclopedia/parallelogramma_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — parallelogramma"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/Parallelogramma",
+        "title": "Wikipedia (italiano) — Parallelogramma"
+      },
+      {
+        "n": 16,
+        "url": "https://www.treccani.it/vocabolario/altezza/",
+        "title": "Treccani Vocabolario — altezza"
+      },
+      {
+        "n": 17,
+        "url": "https://www.treccani.it/enciclopedia/triangolo_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — triangolo"
+      },
+      {
+        "n": 18,
+        "url": "https://www.treccani.it/enciclopedia/trapezio_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — trapezio"
+      },
+      {
+        "n": 19,
+        "url": "https://it.wikipedia.org/wiki/Trapezio_(geometria)",
+        "title": "Wikipedia (italiano) — Trapezio (geometria)"
+      },
+      {
+        "n": 20,
+        "url": "https://www.treccani.it/enciclopedia/rombo/",
+        "title": "Treccani Enciclopedia — rombo"
+      },
+      {
+        "n": 21,
+        "url": "https://it.wikipedia.org/wiki/Rombo_(geometria)",
+        "title": "Wikipedia (italiano) — Rombo (geometria)"
+      },
+      {
+        "n": 22,
+        "url": "https://www.treccani.it/enciclopedia/circonferenza_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — circonferenza"
+      },
+      {
+        "n": 23,
+        "url": "https://www.treccani.it/enciclopedia/cerchio/",
+        "title": "Treccani Enciclopedia — cerchio"
+      },
+      {
+        "n": 24,
+        "url": "https://it.wikipedia.org/wiki/Cerchio",
+        "title": "Wikipedia (italiano) — Cerchio"
+      },
+      {
+        "n": 25,
+        "url": "https://www.treccani.it/enciclopedia/pi-greco/",
+        "title": "Treccani Enciclopedia — pi greco"
+      },
+      {
+        "n": 26,
+        "url": "https://it.wikipedia.org/wiki/Settore_circolare",
+        "title": "Wikipedia (italiano) — Settore circolare"
+      },
+      {
+        "n": 27,
+        "url": "https://en.wiktionary.org/wiki/perimetro",
+        "title": "Wiktionary — perimetro"
+      },
+      {
+        "n": 28,
+        "url": "https://en.wiktionary.org/wiki/area",
+        "title": "Wiktionary — area"
+      },
+      {
+        "n": 29,
+        "url": "https://en.wiktionary.org/wiki/superficie",
+        "title": "Wiktionary — superficie"
+      },
+      {
+        "n": 30,
+        "url": "https://en.wiktionary.org/wiki/contorno",
+        "title": "Wiktionary — contorno"
+      },
+      {
+        "n": 31,
+        "url": "https://en.wiktionary.org/wiki/base",
+        "title": "Wiktionary — base"
+      },
+      {
+        "n": 32,
+        "url": "https://en.wiktionary.org/wiki/altezza",
+        "title": "Wiktionary — altezza"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wiktionary.org/wiki/lunghezza",
+        "title": "Wiktionary — lunghezza"
+      },
+      {
+        "n": 34,
+        "url": "https://en.wiktionary.org/wiki/misura",
+        "title": "Wiktionary — misura"
+      },
+      {
+        "n": 35,
+        "url": "https://en.wiktionary.org/wiki/metro_quadrato",
+        "title": "Wiktionary — metro quadrato"
+      },
+      {
+        "n": 36,
+        "url": "https://en.wiktionary.org/wiki/semiperimetro",
+        "title": "Wiktionary — semiperimetro"
+      },
+      {
+        "n": 37,
+        "url": "https://en.wiktionary.org/wiki/somma",
+        "title": "Wiktionary — somma"
+      },
+      {
+        "n": 38,
+        "url": "https://en.wiktionary.org/wiki/moltiplicare",
+        "title": "Wiktionary — moltiplicare"
+      },
+      {
+        "n": 39,
+        "url": "https://en.wiktionary.org/wiki/dividere",
+        "title": "Wiktionary — dividere"
+      },
+      {
+        "n": 40,
+        "url": "https://en.wiktionary.org/wiki/scomporre",
+        "title": "Wiktionary — scomporre"
+      },
+      {
+        "n": 41,
+        "url": "https://en.wiktionary.org/wiki/pi_greco",
+        "title": "Wiktionary — pi greco"
+      }
+    ],
+    "written": "2026-12-15",
+    "checked": "2026-12-15"
   }
 ]
