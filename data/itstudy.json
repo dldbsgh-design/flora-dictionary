@@ -2459,5 +2459,217 @@
     ],
     "written": "2026-12-11",
     "checked": "2026-12-11"
+  },
+  {
+    "id": "it-presente-regolari",
+    "no": 5,
+    "subject": "이탈리아어 문법",
+    "stage": "입문",
+    "title": "규칙 동사 현재형 — -are, -ere, -ire와 finisco",
+    "version": "TOLD 디자인 2026/27",
+    "needs": ["it-alfabeto-pronuncia", "it-pronomi-essere-avere"],
+    "sections": [
+      {
+        "heading": "Le tre coniugazioni — 동사의 세 무리",
+        "blocks": [
+          { "type": "p", "text": "이탈리아어 동사는 사전에 **부정사**(infinito, 동사의 기본형)로 실려 있어요. 부정사의 끝 모양에 따라 세 무리로 나누고, 이 무리를 **coniugazione**(동사 변화)라고 해요. **-are**로 끝나면 1군, **-ere**로 끝나면 2군, **-ire**로 끝나면 3군이에요.", "cites": [1, 2, 3, 4], "key": true },
+          { "type": "it", "it": "I verbi italiani hanno tre coniugazioni: -are, -ere, -ire.", "ko": "이탈리아어 동사에는 -are, -ere, -ire 세 가지 변화 무리가 있어요.", "cites": [1, 2] },
+          { "type": "terms", "items": [
+            { "it": "parlare", "ko": "말하다 — 1군 (-are)" },
+            { "it": "scrivere", "ko": "쓰다 — 2군 (-ere)" },
+            { "it": "dormire", "ko": "자다 — 3군 (-ire)" }
+          ], "cites": [5, 6, 7] },
+          { "type": "p", "text": "트레카니에 따르면 2군(-ere)은 부정사의 강세 자리가 두 가지예요. **vedére**(보다)처럼 -ere의 첫 e에 강세가 오는 동사와, **prèndere**(잡다, 타다)처럼 앞의 어근에 강세가 오는 동사가 있어요. 여기의 강세 표시는 설명하려고 붙인 거예요. 트레카니에 따르면 오늘날 글에서는 주로 città처럼 끝에 강세가 오는 낱말과 일부 한 음절 낱말에만 강세 표시를 써요.", "cites": [2, 8, 9, 10] },
+          { "type": "terms", "items": [
+            { "it": "verbo", "ko": "동사" },
+            { "it": "infinito", "ko": "(문법) 부정사" },
+            { "it": "coniugazione", "ko": "(문법) 동사 변화, 활용" },
+            { "it": "presente", "ko": "현재 시제" },
+            { "it": "radice", "ko": "뿌리; (언어학) 어근" },
+            { "it": "desinenza", "ko": "(낱말의) 어미, 끝 모양" }
+          ], "cites": [11, 12, 13, 14, 15, 16] }
+        ]
+      },
+      {
+        "heading": "Come si forma il presente — 현재형 만드는 법",
+        "blocks": [
+          { "type": "p", "text": "만드는 법은 두 단계예요. 먼저 부정사에서 **-are, -ere, -ire를 떼고** 어근을 남겨요. 그다음 주어에 맞는 **어미**(desinenza)를 붙여요. 예: parlare → parl- → parl**o**.", "cites": [3, 5, 17], "key": true },
+          { "type": "terms", "items": [
+            { "it": "io", "ko": "-o / -o / -o" },
+            { "it": "tu", "ko": "-i / -i / -i" },
+            { "it": "lui, lei", "ko": "-a / -e / -e" },
+            { "it": "noi", "ko": "-iamo / -iamo / -iamo" },
+            { "it": "voi", "ko": "-ate / -ete / -ite" },
+            { "it": "loro", "ko": "-ano / -ono / -ono" }
+          ], "cites": [1, 3], "key": true },
+          { "type": "p", "text": "위 표는 **-are / -ere / -ire** 순서예요. **io는 -o, tu는 -i, noi는 -iamo**로 세 무리가 모두 같아요. 다른 곳은 lui·lei, voi, loro 세 칸이에요. voi는 -**a**te, -**e**te, -**i**te처럼 부정사의 모음이 그대로 보여요.", "cites": [1, 3], "key": true },
+          { "type": "terms", "items": [
+            { "it": "io parlo", "ko": "나는 말한다" },
+            { "it": "tu parli", "ko": "너는 말한다" },
+            { "it": "lui / lei parla", "ko": "그/그녀는 말한다" },
+            { "it": "noi parliamo", "ko": "우리는 말한다" },
+            { "it": "voi parlate", "ko": "너희는 말한다" },
+            { "it": "loro parlano", "ko": "그들은 말한다" }
+          ], "cites": [5, 18] },
+          { "type": "terms", "items": [
+            { "it": "io scrivo", "ko": "나는 쓴다" },
+            { "it": "tu scrivi", "ko": "너는 쓴다" },
+            { "it": "lui / lei scrive", "ko": "그/그녀는 쓴다" },
+            { "it": "noi scriviamo", "ko": "우리는 쓴다" },
+            { "it": "voi scrivete", "ko": "너희는 쓴다" },
+            { "it": "loro scrivono", "ko": "그들은 쓴다" }
+          ], "cites": [6] },
+          { "type": "terms", "items": [
+            { "it": "io dormo", "ko": "나는 잔다" },
+            { "it": "tu dormi", "ko": "너는 잔다" },
+            { "it": "lui / lei dorme", "ko": "그/그녀는 잔다" },
+            { "it": "noi dormiamo", "ko": "우리는 잔다" },
+            { "it": "voi dormite", "ko": "너희는 잔다" },
+            { "it": "loro dormono", "ko": "그들은 잔다" }
+          ], "cites": [3, 7] },
+          { "type": "it", "it": "Lorenzo legge il giornale.", "ko": "로렌초는 신문을 읽어요. (leggere → legge)", "cites": [19, 20] },
+          { "type": "it", "it": "Voi aprite i libri a pagina 33.", "ko": "너희는 책 33쪽을 펴요. (aprire → aprite)", "cites": [3, 21, 22, 23] },
+          { "type": "p", "text": "높임말 **Lei**(당신)에는 lui·lei와 같은 **3인칭 단수** 모양을 써요.", "cites": [1, 3], "key": true },
+          { "type": "p", "text": "loro 모양은 강세에 주의하세요. 이탈리아어 위키백과의 예는 **àmano**, 위크셔너리의 예는 **pàrlano**로, 어미가 아니라 앞의 어근에 강세가 와요. noi와 voi는 **parliàmo, parlàte**처럼 어미 쪽에 와요. 다음에 배울 -isc- 동사는 **finìscono**처럼 -isc-에 강세가 와요.", "cites": [5, 17, 24, 25], "key": true }
+        ]
+      },
+      {
+        "heading": "I verbi in -isc- — finire와 capire",
+        "blocks": [
+          { "type": "p", "text": "-ire 동사 가운데에는 어근과 어미 사이에 **-isc-**가 들어가는 동사가 있어요. **io, tu, lui·lei, loro** 네 칸에만 들어가고, **noi와 voi에는 들어가지 않아요**.", "cites": [2, 3, 17], "key": true },
+          { "type": "terms", "items": [
+            { "it": "io finisco", "ko": "나는 끝낸다" },
+            { "it": "tu finisci", "ko": "너는 끝낸다" },
+            { "it": "lui / lei finisce", "ko": "그/그녀는 끝낸다" },
+            { "it": "noi finiamo", "ko": "우리는 끝낸다" },
+            { "it": "voi finite", "ko": "너희는 끝낸다" },
+            { "it": "loro finiscono", "ko": "그들은 끝낸다" }
+          ], "cites": [2, 3, 24], "key": true },
+          { "type": "p", "text": "이탈리아어 위키백과에 따르면 -ire 동사의 대부분이 -isc-를 넣고, 어떤 동사가 그런지 정해 주는 규칙은 없어요. LibreTexts 교재도 외우는 것이 가장 쉬운 방법이라고 해요. 자주 쓰는 동사부터 외워 봐요.", "cites": [3, 17], "key": true },
+          { "type": "terms", "items": [
+            { "it": "capire → capisco", "ko": "이해하다" },
+            { "it": "preferire → preferisco", "ko": "더 좋아하다" },
+            { "it": "pulire → pulisco", "ko": "청소하다, 깨끗이 하다" },
+            { "it": "spedire → spedisco", "ko": "보내다, 부치다" }
+          ], "cites": [3, 26, 27, 28, 29], "key": true },
+          { "type": "p", "text": "소리도 바뀌어요. **-isco, -iscono**의 sc는 딱딱한 /sk/로, **-isci, -isce**의 sc는 부드러운 /ʃ/로 읽어요.", "cites": [3, 25], "key": true },
+          { "type": "it", "it": "Preferisci arance o mele?", "ko": "오렌지가 더 좋아, 사과가 더 좋아?", "cites": [27, 30, 31] },
+          { "type": "it", "it": "Capisci?", "ko": "이해하니?", "cites": [26] }
+        ]
+      },
+      {
+        "heading": "L'ortografia: -care, -gare, -ciare, -giare — 철자가 바뀌는 동사",
+        "blocks": [
+          { "type": "p", "text": "**-care, -gare**로 끝나는 동사는 모든 칸에서 딱딱한 소리 /k/, /ɡ/를 지켜요. 그래서 i로 시작하는 어미가 붙는 **tu와 noi**에는 **h**를 넣어요.", "cites": [3, 17], "key": true },
+          { "type": "terms", "items": [
+            { "it": "cercare → cerchi, cerchiamo", "ko": "찾다 → 너는 찾는다, 우리는 찾는다" },
+            { "it": "pagare → paghi, paghiamo", "ko": "(돈을) 내다 → 너는 낸다, 우리는 낸다" },
+            { "it": "giocare → giochi, giochiamo", "ko": "놀다, (경기를) 하다 → 너는 논다, 우리는 논다" }
+          ], "cites": [3, 32, 33, 34], "key": true },
+          { "type": "p", "text": "**mangiare, cominciare** 같은 -giare, -ciare 동사는 어근에 이미 i가 있어요. 그래서 tu와 noi에서 i를 **한 번만** 써요: mang**i**(mangii가 아님), mang**iamo**.", "cites": [3, 17], "key": true },
+          { "type": "p", "text": "위크셔너리의 표를 보면 다른 경우도 있어요. **sciare**(스키 타다)의 tu 모양은 i가 두 번 들어간 **scii**예요.", "cites": [35] },
+          { "type": "terms", "items": [
+            { "it": "mangiare → mangi, mangiamo", "ko": "먹다 → 너는 먹는다, 우리는 먹는다" },
+            { "it": "cominciare → cominci, cominciamo", "ko": "시작하다 → 너는 시작한다, 우리는 시작한다" }
+          ], "cites": [3, 36, 37], "key": true },
+          { "type": "p", "text": "**-cere, -gere**는 반대예요. 이탈리아어 위키백과에 따르면 철자는 그대로 두고 **소리가 바뀌어요**. vinco의 c는 딱딱하고, vinci와 vince의 c는 부드러워요. 위크셔너리의 발음 표시를 보면 leggere도 같아요: leggo는 /ɡɡ/, leggi는 /ddʒ/ 소리예요.", "cites": [17, 38, 39] },
+          { "type": "p", "text": "디자인 공부에 쓸 동사 **disegnare**(그리다)도 봐요. 이탈리아어 위키백과에 따르면 -gnare 동사는 noi에서 i를 그대로 써요. 그래서 \"우리는 그려요\"는 **disegniamo**예요.", "cites": [17, 40] },
+          { "type": "it", "it": "I bambini giocano in giardino.", "ko": "아이들이 정원에서 놀아요.", "cites": [34, 41, 42] },
+          { "type": "it", "it": "Mangiamo bene.", "ko": "우리는 잘 먹어요.", "cites": [3, 36, 43] }
+        ]
+      },
+      {
+        "heading": "L'uso del presente — 현재형은 언제 쓰나",
+        "blocks": [
+          { "type": "p", "text": "현재형은 **지금** 일어나는 일과 **습관처럼 되풀이하는** 일에 써요. 곧 일어날 **앞으로의 일**에도 쓸 수 있어요. 트레카니의 예 \"Paolo arriva domani\"는 현재형이지만 내일 일이에요.", "cites": [1, 3, 44], "key": true },
+          { "type": "it", "it": "Paolo arriva domani.", "ko": "파올로는 내일 도착해요.", "cites": [44, 45, 46] },
+          { "type": "it", "it": "Abito a Roma.", "ko": "나는 로마에 살아요.", "cites": [3, 47] },
+          { "type": "it", "it": "Gli studenti prendono appunti.", "ko": "학생들이 필기를 해요.", "cites": [10, 48, 49] },
+          { "type": "p", "text": "LibreTexts 교재에 따르면 \"~하지 않아요\"라고 말할 때는 동사 앞에 **non**을 넣으면 돼요.", "cites": [3] },
+          { "type": "it", "it": "Non dormo molto la notte.", "ko": "나는 밤에 많이 자지 않아요.", "cites": [3, 7, 50, 51] },
+          { "type": "terms", "items": [
+            { "it": "lavorare", "ko": "일하다" },
+            { "it": "studiare", "ko": "공부하다" },
+            { "it": "abitare", "ko": "살다, 거주하다" },
+            { "it": "leggere", "ko": "읽다" },
+            { "it": "aprire", "ko": "열다" },
+            { "it": "arrivare", "ko": "도착하다" },
+            { "it": "disegnare", "ko": "그리다; 디자인하다" }
+          ], "cites": [19, 21, 40, 45, 47, 52, 53] }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          { "type": "p", "text": "문제와 보기를 이탈리아어로 냈어요. 답을 고른 뒤 **정답과 풀이**를 눌러 확인하세요.", "cites": [3] },
+          { "type": "quiz", "lang": "it", "q": "Completa al presente indicativo: «Noi ___ italiano.» (parlare)", "choices": ["parlo", "parlate", "parliamo", "parlano", "parla"], "answer": 3, "explain": "noi(우리)의 어미는 **-iamo**예요: Noi **parliamo** italiano (우리는 이탈리아어를 말해요).", "cites": [1, 5, 54] },
+          { "type": "quiz", "lang": "it", "q": "Completa al presente indicativo: «Loro ___ una lettera.» (scrivere)", "choices": ["scrive", "scriviamo", "scrivete", "scrivono", "scrivo"], "answer": 4, "explain": "-ere 동사의 loro 어미는 **-ono**예요: Loro **scrivono** una lettera (그들은 편지를 써요).", "cites": [1, 6, 55] },
+          { "type": "quiz", "lang": "it", "q": "Qual è la forma di «finire» per «io» al presente indicativo?", "choices": ["finiamo", "finisco", "finisci", "finite", "finiscono"], "answer": 2, "explain": "finire는 io에 -isc-가 들어가서 **finisco**예요. noi(finiamo)와 voi(finite)에는 -isc-가 없어요.", "cites": [2, 3, 24] },
+          { "type": "quiz", "lang": "it", "q": "Completa al presente indicativo: «Tu ___ il conto.» (pagare)", "choices": ["paghi", "pagi", "paga", "pagate", "pago"], "answer": 1, "explain": "tu의 어미는 -i인데, 딱딱한 /ɡ/ 소리를 지키려고 h를 넣어 **paghi**라고 써요: Tu paghi il conto (너는 계산서의 돈을 내요). pagi는 틀린 철자예요.", "cites": [3, 17, 33, 56] },
+          { "type": "quiz", "lang": "it", "q": "Quale di questi verbi prende -isc- al presente indicativo?", "choices": ["dormire", "aprire", "sentire", "leggere", "capire"], "answer": 5, "explain": "**capire**(이해하다)는 capisco, capisci, capisce로 -isc-가 들어가요. dormire(dormo), aprire(apro), sentire(sento)는 -ire 동사지만 -isc-가 없고, leggere(leggo)는 -ere 동사예요.", "cites": [7, 17, 19, 21, 26, 57] }
+        ]
+      }
+    ],
+    "sources": [
+      { "n": 1, "url": "https://it.wikipedia.org/wiki/Grammatica_italiana", "title": "Wikipedia (it) — Grammatica italiana" },
+      { "n": 2, "url": "https://www.treccani.it/enciclopedia/coniugazione-verbale_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — coniugazione verbale (Riccardo Cimaglia, 2010)" },
+      { "n": 3, "url": "https://human.libretexts.org/Courses/De_Anza_College/Passo_Dopo_Passo%3A_Italiano_1/03%3A_Capitolo_3-_Che_fai_di_bello_oggi/3.02%3A_Un_passo_avanti/3.2.01%3A_Verbi_regolari_al_presente", "title": "LibreTexts, Passo Dopo Passo: Italiano 1 — 3.2.1 Verbi regolari al presente indicativo (Diana Ferrara, De Anza College)" },
+      { "n": 4, "url": "https://www.treccani.it/enciclopedia/infinito_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — infinito (Verner Egerland, 2010)" },
+      { "n": 5, "url": "https://en.wiktionary.org/wiki/parlare", "title": "Wiktionary — parlare" },
+      { "n": 6, "url": "https://en.wiktionary.org/wiki/scrivere", "title": "Wiktionary — scrivere" },
+      { "n": 7, "url": "https://en.wiktionary.org/wiki/dormire", "title": "Wiktionary — dormire" },
+      { "n": 8, "url": "https://www.treccani.it/enciclopedia/accento-grafico_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — accento grafico (Silvia Demartini, 2010)" },
+      { "n": 9, "url": "https://en.wiktionary.org/wiki/vedere", "title": "Wiktionary — vedere" },
+      { "n": 10, "url": "https://en.wiktionary.org/wiki/prendere", "title": "Wiktionary — prendere" },
+      { "n": 11, "url": "https://en.wiktionary.org/wiki/verbo", "title": "Wiktionary — verbo" },
+      { "n": 12, "url": "https://en.wiktionary.org/wiki/infinito", "title": "Wiktionary — infinito" },
+      { "n": 13, "url": "https://en.wiktionary.org/wiki/coniugazione", "title": "Wiktionary — coniugazione" },
+      { "n": 14, "url": "https://en.wiktionary.org/wiki/presente", "title": "Wiktionary — presente" },
+      { "n": 15, "url": "https://en.wiktionary.org/wiki/radice", "title": "Wiktionary — radice" },
+      { "n": 16, "url": "https://en.wiktionary.org/wiki/desinenza", "title": "Wiktionary — desinenza" },
+      { "n": 17, "url": "https://it.wikipedia.org/wiki/Presente_indicativo", "title": "Wikipedia (it) — Presente indicativo" },
+      { "n": 18, "url": "https://en.wikipedia.org/wiki/Italian_grammar", "title": "Wikipedia (en) — Italian grammar" },
+      { "n": 19, "url": "https://en.wiktionary.org/wiki/leggere", "title": "Wiktionary — leggere" },
+      { "n": 20, "url": "https://en.wiktionary.org/wiki/giornale", "title": "Wiktionary — giornale" },
+      { "n": 21, "url": "https://en.wiktionary.org/wiki/aprire", "title": "Wiktionary — aprire" },
+      { "n": 22, "url": "https://en.wiktionary.org/wiki/libro", "title": "Wiktionary — libro" },
+      { "n": 23, "url": "https://en.wiktionary.org/wiki/pagina", "title": "Wiktionary — pagina" },
+      { "n": 24, "url": "https://en.wiktionary.org/wiki/finire", "title": "Wiktionary — finire" },
+      { "n": 25, "url": "https://it.wikipedia.org/wiki/Verbi_incoativi", "title": "Wikipedia (it) — Verbi incoativi" },
+      { "n": 26, "url": "https://en.wiktionary.org/wiki/capire", "title": "Wiktionary — capire" },
+      { "n": 27, "url": "https://en.wiktionary.org/wiki/preferire", "title": "Wiktionary — preferire" },
+      { "n": 28, "url": "https://en.wiktionary.org/wiki/pulire", "title": "Wiktionary — pulire" },
+      { "n": 29, "url": "https://en.wiktionary.org/wiki/spedire", "title": "Wiktionary — spedire" },
+      { "n": 30, "url": "https://en.wiktionary.org/wiki/arancia", "title": "Wiktionary — arancia" },
+      { "n": 31, "url": "https://en.wiktionary.org/wiki/mela", "title": "Wiktionary — mela" },
+      { "n": 32, "url": "https://en.wiktionary.org/wiki/cercare", "title": "Wiktionary — cercare" },
+      { "n": 33, "url": "https://en.wiktionary.org/wiki/pagare", "title": "Wiktionary — pagare" },
+      { "n": 34, "url": "https://en.wiktionary.org/wiki/giocare", "title": "Wiktionary — giocare" },
+      { "n": 35, "url": "https://en.wiktionary.org/wiki/sciare", "title": "Wiktionary — sciare" },
+      { "n": 36, "url": "https://en.wiktionary.org/wiki/mangiare", "title": "Wiktionary — mangiare" },
+      { "n": 37, "url": "https://en.wiktionary.org/wiki/cominciare", "title": "Wiktionary — cominciare" },
+      { "n": 38, "url": "https://en.wiktionary.org/wiki/leggo", "title": "Wiktionary — leggo" },
+      { "n": 39, "url": "https://en.wiktionary.org/wiki/leggi", "title": "Wiktionary — leggi" },
+      { "n": 40, "url": "https://en.wiktionary.org/wiki/disegnare", "title": "Wiktionary — disegnare" },
+      { "n": 41, "url": "https://en.wiktionary.org/wiki/bambino", "title": "Wiktionary — bambino" },
+      { "n": 42, "url": "https://en.wiktionary.org/wiki/giardino", "title": "Wiktionary — giardino" },
+      { "n": 43, "url": "https://en.wiktionary.org/wiki/bene", "title": "Wiktionary — bene" },
+      { "n": 44, "url": "https://www.treccani.it/enciclopedia/presente_(Enciclopedia-dell'Italiano)/", "title": "Treccani, Enciclopedia dell'Italiano — presente (Mario Squartini, 2011)" },
+      { "n": 45, "url": "https://en.wiktionary.org/wiki/arrivare", "title": "Wiktionary — arrivare" },
+      { "n": 46, "url": "https://en.wiktionary.org/wiki/domani", "title": "Wiktionary — domani" },
+      { "n": 47, "url": "https://en.wiktionary.org/wiki/abitare", "title": "Wiktionary — abitare" },
+      { "n": 48, "url": "https://en.wiktionary.org/wiki/appunto", "title": "Wiktionary — appunto" },
+      { "n": 49, "url": "https://en.wiktionary.org/wiki/studente", "title": "Wiktionary — studente" },
+      { "n": 50, "url": "https://en.wiktionary.org/wiki/molto", "title": "Wiktionary — molto" },
+      { "n": 51, "url": "https://en.wiktionary.org/wiki/notte", "title": "Wiktionary — notte" },
+      { "n": 52, "url": "https://en.wiktionary.org/wiki/lavorare", "title": "Wiktionary — lavorare" },
+      { "n": 53, "url": "https://en.wiktionary.org/wiki/studiare", "title": "Wiktionary — studiare" },
+      { "n": 54, "url": "https://en.wiktionary.org/wiki/italiano", "title": "Wiktionary — italiano" },
+      { "n": 55, "url": "https://en.wiktionary.org/wiki/lettera", "title": "Wiktionary — lettera" },
+      { "n": 56, "url": "https://en.wiktionary.org/wiki/conto", "title": "Wiktionary — conto" },
+      { "n": 57, "url": "https://en.wiktionary.org/wiki/sentire", "title": "Wiktionary — sentire" }
+    ],
+    "written": "2026-12-16",
+    "checked": "2026-12-16"
   }
 ]
