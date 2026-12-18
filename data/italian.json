@@ -5736,5 +5736,751 @@
       "https://ssharoff.github.io/kelly/it_m3.xls"
     ],
     "checked": "2026-12-11"
+  },
+  {
+    "id": "documento",
+    "name": "documento",
+    "ipa": "do.kuˈmen.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "documenti",
+    "meanings": [
+      "문서, 서류"
+    ],
+    "note": "Treccani는 사실이나 주장을 증명하는 수단(증서, 서류)이라고 설명한다. 관청에 서류를 낼 때 \"presentare i documenti\"처럼 쓴다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "related": [
+      "certificato",
+      "presentare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/documento/",
+      "https://en.wiktionary.org/wiki/documento",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "modulo",
+    "name": "modulo",
+    "ipa": "ˈmɔ.du.lo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "moduli",
+    "meanings": [
+      "서식, 신청서 양식",
+      "단위, 모듈"
+    ],
+    "examples": [
+      {
+        "it": "Per favore, compili questo modulo.",
+        "ko": "이 서식을 작성해 주세요."
+      }
+    ],
+    "note": "Wiktionary는 \"서식\" 뜻의 비슷한 말로 formulario를 든다. Treccani는 빈칸을 채우도록 인쇄된 종이라고 설명한다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "compilare",
+      "firma"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/modulo/",
+      "https://en.wiktionary.org/wiki/modulo",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "firma",
+    "name": "firma",
+    "ipa": "ˈfir.ma",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "firme",
+    "meanings": [
+      "서명"
+    ],
+    "note": "Treccani는 문서에 이름과 성을 적어 내용을 확인·수락한다는 표시로 하는 서명이라고 설명하고, 작품에 하는 서명도 든다. 동사는 firmare.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "firmare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/firma/",
+      "https://en.wiktionary.org/wiki/firma",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "firmare",
+    "name": "firmare",
+    "ipa": "firˈma.re",
+    "pos": "동사",
+    "meanings": [
+      "서명하다"
+    ],
+    "note": "Wiktionary는 타동사로 표시하고 현재형 io firmo를 적는다. Treccani도 '글이나 문서에 서명을 해 넣다'로 설명하며, 그림·조각에 서명하는 뜻도 든다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "firma"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/firmare/",
+      "https://en.wiktionary.org/wiki/firmare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "iscrizione",
+    "name": "iscrizione",
+    "ipa": "is.kritˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "iscrizioni",
+    "meanings": [
+      "등록, 가입(명단에 올리는 일)",
+      "(돌·금속 등에 새긴) 글, 명문"
+    ],
+    "note": "학교·대학 등록은 \"iscrizione all'università\"처럼 쓴다(Treccani). Treccani는 inscrizione을 덜 쓰는 형태로 적는다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "universita"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/iscrizione/",
+      "https://en.wiktionary.org/wiki/iscrizione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "indirizzo",
+    "name": "indirizzo",
+    "ipa": "in.diˈrit.t͡so",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "indirizzi",
+    "meanings": [
+      "주소",
+      "(비유) 방향, 지향"
+    ],
+    "note": "Treccani는 이름·성·거주지 등 사람을 찾아 편지를 보내는 데 필요한 정보 전체를 주소로 설명하고, 학교의 \"전공 방향\"(scuola a indirizzo scientifico) 용법도 싣는다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "sources": [
+      "https://www.treccani.it/vocabolario/indirizzo/",
+      "https://en.wiktionary.org/wiki/indirizzo",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "nome",
+    "name": "nome",
+    "ipa": "ˈno.me",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "nomi",
+    "meanings": [
+      "이름",
+      "(문법) 명사"
+    ],
+    "note": "Wiktionary는 ˈnɔ.me 발음도 적는다. 이름 중 \"세례명/이름(first name)\"은 Wiktionary가 nome di battesimo라고 적는다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "related": [
+      "parola"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/nome/",
+      "https://en.wiktionary.org/wiki/nome",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "ufficio",
+    "name": "ufficio",
+    "ipa": "ufˈfi.t͡ʃo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "uffici",
+    "meanings": [
+      "사무실, 관청(부서)",
+      "(옛 용법) 의무, 임무"
+    ],
+    "note": "Treccani는 일정한 업무를 맡는 인원·부서(공공·민간 uffici)와 그 업무를 보는 장소를 모두 ufficio라고 한다. \"의무\"의 뜻은 Wiktionary에서 옛말(archaic/dated)로 표시한다. Treccani는 이 뜻을 옛말 표시 없이 첫 뜻으로 든다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "sources": [
+      "https://www.treccani.it/vocabolario/ufficio/",
+      "https://en.wiktionary.org/wiki/ufficio",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "richiesta",
+    "name": "richiesta",
+    "ipa": "riˈkjɛs.ta",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "richieste",
+    "meanings": [
+      "요청, 요구, 신청"
+    ],
+    "note": "\"a richiesta\"는 \"요청에 따라\"라는 표현이다(Treccani). Wiktionary는 richiesto의 여성형(형용사·과거분사)으로도 적는다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "related": [
+      "domanda"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/richiesta/",
+      "https://en.wiktionary.org/wiki/richiesta",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "data",
+    "name": "data",
+    "ipa": "ˈda.ta",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "date",
+    "meanings": [
+      "날짜"
+    ],
+    "examples": [
+      {
+        "it": "la data di oggi",
+        "ko": "오늘 날짜"
+      }
+    ],
+    "note": "Treccani는 편지나 문서가 쓰인 날의 일·월·연도를 적은 표시라고 설명한다. 복수는 date.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "sources": [
+      "https://www.treccani.it/vocabolario/data1/",
+      "https://en.wiktionary.org/wiki/data",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "nascita",
+    "name": "nascita",
+    "ipa": "ˈnaʃ.ʃi.ta",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "nascite",
+    "meanings": [
+      "출생, 탄생"
+    ],
+    "note": "Treccani는 관청 용어로 \"certificato di nascita(출생 증명서)\"를 예로 들고, 일상어에서 생일의 뜻으로도 쓴다고 적는다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "certificato"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/nascita/",
+      "https://en.wiktionary.org/wiki/nascita",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "straniero",
+    "name": "straniero",
+    "ipa": "straˈnjɛ.ro",
+    "pos": "형용사",
+    "meanings": [
+      "외국의",
+      "(명사) 외국인"
+    ],
+    "note": "여성형 straniera, 남성 복수 stranieri. 명사로도 쓴다(Wiktionary, Treccani).  Kelly 목록은 형용사 A2, 명사 B1로 나눈다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "sources": [
+      "https://www.treccani.it/vocabolario/straniero/",
+      "https://en.wiktionary.org/wiki/straniero",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "certificato",
+    "name": "certificato",
+    "ipa": "t͡ʃer.ti.fiˈka.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "certificati",
+    "meanings": [
+      "증명서"
+    ],
+    "note": "Treccani는 공공 기관이 발급하는 문서 형태의 증명(예: certificato di nascita)을 설명한다. Wiktionary는 certificare의 과거분사로도 적는다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B1",
+    "related": [
+      "documento",
+      "nascita"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/certificato/",
+      "https://en.wiktionary.org/wiki/certificato",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "presentare",
+    "name": "presentare",
+    "ipa": "pre.zenˈta.re",
+    "pos": "동사",
+    "meanings": [
+      "제출하다, 내보이다",
+      "소개하다"
+    ],
+    "note": "Treccani 예: presentare una domanda(신청서를 내다), presentare una persona(사람을 소개하다).",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "related": [
+      "richiesta"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/presentare/",
+      "https://en.wiktionary.org/wiki/presentare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "consegnare",
+    "name": "consegnare",
+    "ipa": "kon.seɲˈɲa.re",
+    "pos": "동사",
+    "meanings": [
+      "건네주다, 넘겨주다",
+      "맡기다, 위탁하다"
+    ],
+    "note": "Treccani 예: \"ti consegno questi documenti\"처럼 서류를 건넬 때도 쓴다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "documento"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/consegnare/",
+      "https://en.wiktionary.org/wiki/consegnare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "compilare",
+    "name": "compilare",
+    "ipa": "kom.piˈla.re",
+    "pos": "동사",
+    "meanings": [
+      "(자료를 모아) 편찬하다, 작성하다"
+    ],
+    "note": "Wiktionary는 \"양식을 작성하다(fill in)\" 뜻을 적고 공문서 말투(officialese)라고 한다. Treccani 항목에는 이 뜻이 없고 \"자료를 모아 쓰다(편찬하다)\"만 있다. 현재형 io compilo(Treccani는 còmpilo를 덜 바른 발음으로 본다).",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B1",
+    "related": [
+      "modulo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/compilare/",
+      "https://en.wiktionary.org/wiki/compilare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "scadenza",
+    "name": "scadenza",
+    "ipa": "skaˈdɛn.t͡sa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "scadenze",
+    "meanings": [
+      "기한, 만기",
+      "(식품·약 등의) 유통기한, 유효기간 끝"
+    ],
+    "note": "Treccani는 \"data di scadenza\"를 식품·약품의 보존 가능 최소 기한이라고 설명한다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "rinnovare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/scadenza/",
+      "https://en.wiktionary.org/wiki/scadenza",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "rinnovare",
+    "name": "rinnovare",
+    "ipa": "rin.noˈva.re",
+    "pos": "동사",
+    "meanings": [
+      "갱신하다(계약·구독 등을 연장하다)",
+      "새롭게 하다"
+    ],
+    "note": "Treccani 예: rinnovare un contratto(계약 갱신), rinnovare l'abbonamento(구독 갱신). Wiktionary는 문서(document)를 갱신하는 뜻도 따로 적는다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "scadenza"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/rinnovare/",
+      "https://en.wiktionary.org/wiki/rinnovare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "centro",
+    "name": "centro",
+    "ipa": "ˈt͡ʃɛn.tro",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "centri",
+    "meanings": [
+      "중심, 한가운데",
+      "(도시의) 중심가, 시내"
+    ],
+    "note": "기하에서는 원·구의 중심점을 가리킨다(Treccani). Wiktionary는 regional 발음 ˈt͡ʃen.tro도 적는다.",
+    "topics": [
+      "기하"
+    ],
+    "level": "A1",
+    "related": [
+      "cerchio",
+      "sfera"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/centro/",
+      "https://en.wiktionary.org/wiki/centro",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "base",
+    "name": "base",
+    "ipa": "ˈba.ze",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "basi",
+    "meanings": [
+      "밑부분, 받침",
+      "(기하) 밑변, 밑면",
+      "기초, 근거"
+    ],
+    "note": "Treccani는 기하에서 도형이 놓이는 변(삼각형의 밑변, 입체의 밑면)을 base라고 설명한다. Wiktionary는 화학의 \"염기(alkaline)\" 뜻도 적는다.",
+    "topics": [
+      "기하"
+    ],
+    "level": "A1",
+    "related": [
+      "altezza"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/base/",
+      "https://en.wiktionary.org/wiki/base",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "misura",
+    "name": "misura",
+    "ipa": "miˈzu.ra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "misure",
+    "meanings": [
+      "잰 값, 치수",
+      "(옷·신발의) 치수, 사이즈"
+    ],
+    "examples": [
+      {
+        "it": "Qual è la misura dei pantaloni?",
+        "ko": "바지 치수가 어떻게 되나요?"
+      }
+    ],
+    "note": "Treccani는 어떤 양을 단위와 비교해서 얻은 수치를 misura라고 설명한다.",
+    "topics": [
+      "기하"
+    ],
+    "level": "A1",
+    "related": [
+      "misurare",
+      "lunghezza"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/misura/",
+      "https://en.wiktionary.org/wiki/misura",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "misurare",
+    "name": "misurare",
+    "ipa": "mi.zuˈra.re",
+    "pos": "동사",
+    "meanings": [
+      "(길이·크기 등을) 재다, 측정하다"
+    ],
+    "note": "Wiktionary는 \"(옷을) 입어 보다\" 뜻도 적는다.",
+    "topics": [
+      "기하"
+    ],
+    "level": "B1",
+    "related": [
+      "misura"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/misurare/",
+      "https://en.wiktionary.org/wiki/misurare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "altezza",
+    "name": "altezza",
+    "ipa": "alˈtet.t͡sa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "altezze",
+    "meanings": [
+      "높이",
+      "키(사람의 신장)"
+    ],
+    "note": "기하에서 삼각형의 altezza는 꼭짓점에서 밑변에 내린 수선(또는 그 길이)이다(Treccani).",
+    "topics": [
+      "기하"
+    ],
+    "level": "B1",
+    "related": [
+      "base",
+      "lunghezza"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/altezza/",
+      "https://en.wiktionary.org/wiki/altezza",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "sfera",
+    "name": "sfera",
+    "ipa": "ˈsfɛ.ra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "sfere",
+    "meanings": [
+      "구(球)",
+      "범위, 영역"
+    ],
+    "note": "Treccani 설명: 한 점(중심)에서 같거나 더 가까운 점들로 이루어진 입체 도형. \"sfera di attività\"는 활동 영역.",
+    "topics": [
+      "기하"
+    ],
+    "level": "B1",
+    "related": [
+      "cerchio",
+      "raggio",
+      "centro"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/sfera/",
+      "https://en.wiktionary.org/wiki/sfera",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "cerchio",
+    "name": "cerchio",
+    "ipa": "ˈt͡ʃer.kjo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "cerchi",
+    "meanings": [
+      "원(둥근 면), 동그라미",
+      "(통 등을 죄는) 테, 고리"
+    ],
+    "note": "Treccani는 엄밀히 원주로 둘러싸인 평면이지만, 흔히 원주(circonferenza) 자체를 가리켜 쓴다고 적는다.",
+    "topics": [
+      "기하"
+    ],
+    "level": "B2",
+    "related": [
+      "raggio",
+      "centro",
+      "sfera"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/cerchio/",
+      "https://en.wiktionary.org/wiki/cerchio",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "quadrato",
+    "name": "quadrato",
+    "ipa": "kwaˈdra.to",
+    "pos": "형용사",
+    "meanings": [
+      "정사각형 모양의, 네모난"
+    ],
+    "note": "여성형 quadrata, 남성 복수 quadrati, 여성 복수 quadrate(Wiktionary). \"metro quadrato\"는 제곱미터.",
+    "topics": [
+      "기하"
+    ],
+    "level": "B2",
+    "related": [
+      "lato",
+      "figura"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/quadrato1/",
+      "https://en.wiktionary.org/wiki/quadrato",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "parallelo",
+    "name": "parallelo",
+    "ipa": "pa.ralˈlɛ.lo",
+    "pos": "형용사",
+    "meanings": [
+      "평행한",
+      "(명사) 위도선, 위선"
+    ],
+    "note": "기하에서 공통점이 없는 두 직선(또는 평면)에 쓴다(Treccani). 명사로는 지구 위 위도를 나타내는 원(paralleli geografici)을 뜻한다. 여성형 parallela.",
+    "topics": [
+      "기하"
+    ],
+    "level": "B2",
+    "related": [
+      "linea"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/parallelo/",
+      "https://en.wiktionary.org/wiki/parallelo",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "segmento",
+    "name": "segmento",
+    "ipa": "seɡˈmen.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "segmenti",
+    "meanings": [
+      "(기하) 선분"
+    ],
+    "note": "Treccani 설명: 직선 중 두 점(끝점) 사이의 부분.",
+    "topics": [
+      "기하"
+    ],
+    "level": "C1",
+    "related": [
+      "lunghezza",
+      "linea"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/segmento/",
+      "https://en.wiktionary.org/wiki/segmento",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-18"
   }
 ]
