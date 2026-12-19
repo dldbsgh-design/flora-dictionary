@@ -16702,5 +16702,745 @@
     ],
     "written": "2026-12-17",
     "checked": "2026-12-17"
+  },
+  {
+    "id": "art-gotico",
+    "no": 11,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "고딕 미술 — arco a sesto acuto, vetrate, Assisi, Duomo di Milano, Giotto",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "art-romanico"
+    ],
+    "sections": [
+      {
+        "heading": "L'arte gotica — 고딕 미술이란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "앞 글의 로마네스크 다음 차례는 **고딕**(gotico)이에요. 트레카니 백과사전은 고딕을 대략 **12세기 중반부터 15세기**까지(곳에 따라 16세기까지)의 유럽 미술과 건축으로 풀어요. 이탈리아어 위키백과는 고딕이 **파리 둘레 지역**에서 생겨 유럽 전체로 퍼졌고, **13~15세기**를 대표하는 양식이 되었다고 적었어요. 두 자료가 시작을 보는 방식이 조금 달라요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il gotico nasce in Francia, nella regione intorno a Parigi.",
+            "ko": "고딕은 프랑스의 파리 둘레 지역에서 생겨나요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 건축은 고딕에서 **가장 앞선 자리**를 차지했고, 조각과 그림은 크게 발전했어도 아직 건축에 많이 기대고 있었어요. 같은 사전은 고딕 건축이 **일드프랑스**(Île-de-France)에서 생겼다고 적었어요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "\"고딕\"이라는 이름은 처음에 **낮춰 부르는 말**이었어요. 트레카니 백과사전은 이 말이 15~16세기부터 알프스 너머의 건축을 가리키며 **부정적인 뜻**으로 쓰였다고 설명하고, 이탈리아어 위키백과는 16세기의 **조르조 바사리**(Giorgio Vasari)가 이 말을 \"북쪽의, 야만적인\"이라는 뜻으로 처음 썼다고 적었어요. 위키백과는 이 이름이 옛 민족 **고트족**(Goti)과는 실제로 아무 관계가 없다고 덧붙여요. 두 자료는 이 말이 쓰이기 시작한 때를 조금 다르게 적었어요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "All'inizio la parola «gotico» aveva un senso negativo.",
+            "ko": "처음에 \"고딕\"이라는 말은 부정적인 뜻이었어요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 고딕 건축은 중세에 프랑스에서 왔다는 뜻으로 **Opus Francigenum**(프랑스식 작품)이라고 불렸어요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Arco acuto, costoloni, contrafforti — 뾰족 아치, 갈빗대, 버팀벽",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 고딕 건축은 이미 알려진 두 요소, **뾰족 아치**(arco acuto)와 **갈빗대 천장**(volta a costoloni)을 처음으로 함께 써서 건물을 **더 높고 위로 솟게** 만든 새 기술이에요. 이탈리아어 위키백과도 고딕의 대표 요소로 **뾰족 아치**, **갈빗대 교차 천장**, **날아가는 버팀벽**(arco rampante)을 들어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'arco acuto e la volta a costoloni rendono l'edificio più alto e slanciato.",
+            "ko": "뾰족 아치와 갈빗대 천장은 건물을 더 높고 날렵하게 만들어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "로마네스크의 **반원 아치**(arco a tutto sesto)와 달리, **뾰족 아치**(arco a sesto acuto)는 꼭대기가 **뾰족해요**. 이탈리아어 위키백과는 이것을 두 개의 원호가 꼭대기에서 만나 생기는 아치로 설명하고, 고딕 건축의 특징이라고 적었어요. 트레카니 사전도 arco a sesto acuto를 **고딕 건축의 특징**으로 들어요(흔히 arco a ogiva라고도 부르지만, 사전은 이 말이 정확한 쓰임은 아니라고 적었어요).",
+            "cites": [
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'arco a sesto acuto ha la sommità appuntita, non tonda.",
+            "ko": "뾰족 아치는 꼭대기가 둥글지 않고 뾰족해요.",
+            "cites": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 뾰족 아치 자체는 고딕이 처음 만든 것이 아니에요. 중동에서 시작되어 로마네스크 시기에도 이미 부르고뉴와 **남부 이탈리아**(예: 1131년 체팔루 대성당)에서 썼다고 해요. 같은 글은 뾰족 아치가 반원 아치보다 **옆으로 미는 힘이 작다**고 설명해요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "가장 큰 변화는 **벽**이에요. 트레카니 백과사전에 따르면 고딕에서는 건물의 무게가 벽 전체에 고르게 실리지 않고, 버팀벽·날아가는 버팀벽 등으로 튼튼하게 보강한 **몇몇 구조**에 모여요. 그래서 벽은 **얇아지고** 아주 큰 창을 낼 수 있었어요. 이탈리아어 위키백과도 로마네스크의 **두꺼운 벽이 사라진 것**을 고딕 건축의 가장 새로운 점으로 꼽아요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel gotico il peso dell'edificio non è più sui muri, ma su alcune strutture di sostegno.",
+            "ko": "고딕에서는 건물의 무게가 더 이상 벽이 아니라 몇몇 받침 구조에 실려요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**갈빗대**(costolone)는 천장의 뼈대가 되는 돌 띠예요. 이탈리아어 위키백과는 갈빗대가 천장을 여러 칸으로 나누고 미는 힘을 **기둥으로 보낸다**고 설명하고, 트레카니 사전은 ogiva의 첫 뜻을 로마네스크·고딕 교차 천장의 **대각선으로 튀어나온 갈빗대**로 풀어요.",
+            "cites": [
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 사전에 따르면 **버팀벽**(contrafforte)은 옆으로 미는 힘에 맞서 구조를 받치려고 벽 밖으로 튀어나오게 쌓은 세로 부분이고, 로마네스크·고딕의 둥근 천장 교회에서 중요한 역할을 해요. 이탈리아어 위키백과에 따르면 **날아가는 버팀벽**(arco rampante)은 높은 네이브의 무게를 바깥의 버팀벽으로 이어 주는 아치예요.",
+            "cites": [
+              2,
+              21,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Saint-Denis e la luce — 생드니 수도원과 빛",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "고딕의 출발점으로 꼽히는 건물은 파리 가까이의 **생드니 수도원 교회**(abbazia di Saint-Denis)예요. 트레카니 백과사전은 이곳을 새 양식이 처음으로 온전히 드러난 건물(약 **1132~44년**)이라고 하고, 수도원장 **쉬제르**(Suger)가 짓게 했다고 적었어요. 이탈리아어 위키백과는 **1144년**에 봉헌된 이 교회의 성가대석(coro)을 고딕의 공식 탄생으로 봐요. 위치는 트레카니가 \"파리 가까이\"(presso Parigi), 위키백과가 \"파리\"라고 적었어요.",
+            "cites": [
+              1,
+              3,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La nascita del gotico è legata all'abbazia di Saint-Denis in Francia.",
+            "ko": "고딕의 탄생은 프랑스의 생드니 수도원과 이어져 있어요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전의 「Saint-Denis」 항목은 쉬제르(1122~1151년 수도원장)가 지은 이 교회가 복잡한 천장 구조, 가는 기둥, 버팀벽, **스테인드글라스**(vetrate)를 갖춘 **고딕 형성의 기본 건물**이라고 적었어요.",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 쉬제르는 빛을 **하느님에게서 흘러나오는 것**으로 본 옛 글(위 디오니시우스)에 기대어, 교회 안에 빛이 많이 들어오게 하려 했어요. 같은 글은 색유리 창 덕분에 교회 안이 **거의 초자연적인 분위기**가 되었다고 설명해요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**스테인드글라스**(vetrata)는 트레카니 사전에 따르면 색유리 조각을 정해진 그림대로 잘라 맞춘 것으로, 주로 **교회의 창**을 막는 데 써요. 이탈리아어 위키백과는 고딕 교회의 얇아진 벽이 멋진 스테인드글라스로 덮인 **빛의 벽**(pareti di luce)이 되었다고 표현해요.",
+            "cites": [
+              1,
+              19
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nelle chiese gotiche ci sono grandi finestre con vetrate colorate.",
+            "ko": "고딕 교회에는 색유리를 끼운 큰 창이 있어요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 프랑스 고딕 성당의 정면은 보통 **두 탑**과 **세 문**으로 되어 있고, 둥근 **장미창**(rosone)이 중요해졌어요. 같은 사전은 고딕의 절정으로 **샤르트르**(1194~1260년), **랭스**, **아미앵** 같은 대성당을 들어요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il gotico in Italia: Assisi — 이탈리아의 고딕과 아시시",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 프랑스 고딕은 12~13세기에 **시토회 수도사**(cistercensi)를 통해 이탈리아에 들어왔고, 그 뒤 **프란치스코회**(francescani)가 이어받았어요(예: 아시시의 성 프란치스코 성당). 이탈리아어 위키백과도 시토회와 **탁발 수도회**(프란치스코회·도미니코회)가 고딕을 퍼뜨리는 데 큰 역할을 했다고 적었어요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 이탈리아의 고딕 교회는 **높이**보다 **안정감**을 중요하게 여겼고, 로마네스크 건물에 뾰족 아치와 장식 같은 알프스 너머의 요소를 더한 모습에 가까워요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Secondo la Treccani, nelle chiese gotiche italiane la stabilità conta più dell'altezza.",
+            "ko": "트레카니에 따르면 이탈리아 고딕 교회에서는 높이보다 안정감이 더 중요해요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "움브리아 주 **아시시**의 **성 프란치스코 대성당**(Basilica di San Francesco)은 **1228년**에 짓기 시작했어요. 이탈리아어 위키백과에 따르면 그해 7월 프란치스코가 성인으로 선포된 다음 날 교황 그레고리오 9세가 첫 돌을 놓았고, **1253년**에 봉헌되었어요. 트레카니 백과사전도 1228년에 세우기 시작해 1253년에 제단을 봉헌했다고 적었어요.",
+            "cites": [
+              8,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La costruzione della Basilica di San Francesco ad Assisi è iniziata nel 1228.",
+            "ko": "아시시의 성 프란치스코 대성당은 1228년에 짓기 시작했어요.",
+            "cites": [
+              8,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전은 이 성당을 장식한 **프레스코화**(affreschi) 덕분에 이곳이 **이탈리아 고딕 회화의 가장 큰 기념물**이 되었다고 적었어요. 유네스코 누리집도 성당과 함께 **치마부에, 피에트로 로렌체티, 시모네 마르티니, 조토**의 그림을 아시시의 걸작으로 들어요. 아시시는 **2000년**에 유네스코 세계 유산이 되었어요(유네스코 누리집, 이탈리아어 위키백과).",
+            "cites": [
+              8,
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과와 트레카니 백과사전 모두 **1997년 가을 지진**으로 성당의 프레스코화가 크게 다쳤다고 적었어요. 이탈리아어 위키백과에 따르면 위쪽 성당에는 **이탈리아에서 가장 완전한 중세 스테인드글라스 모음**이 있어요.",
+            "cites": [
+              8,
+              9
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Il Duomo di Milano — 밀라노 대성당",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**밀라노 대성당**(Duomo di Milano)은 **1386년**에 짓기 시작했어요. 대성당 공식 누리집은 첫 공사가 **1386년 무렵 잔 갈레아초 비스콘티**(Gian Galeazzo Visconti)의 뜻으로 시작되었다고 적었고, 이탈리아어 위키백과는 **1386년** 대주교 안토니오 다 살루초가 시민들의 지지를 받아 새 대성당을 추진했다고 설명해요. 누구의 뜻을 더 강조하는지는 두 자료가 달라요.",
+            "cites": [
+              11,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La costruzione del Duomo di Milano è iniziata nel 1386.",
+            "ko": "밀라노 대성당은 1386년에 짓기 시작했어요.",
+            "cites": [
+              11,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "대성당의 겉면은 **칸도리아 대리석**(marmo di Candoglia)이에요. 공식 누리집은 이 돌을 **흰색과 회색빛 분홍색**의 알아보기 쉬운 재료라고 설명하고, 이탈리아어 위키백과도 겉으로 보이는 면이 칸도리아 대리석이라고 적었어요.",
+            "cites": [
+              11,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아 관광청 누리집(italia.it)은 밀라노 대성당을 **마돈니나**(Madonnina)와 높은 **첨탑**(guglie)을 가진 **고딕 양식** 대성당이자 도시의 상징으로 소개해요. 이탈리아어 위키백과도 가장 큰 첨탑 위의 금빛 구리 마돈니나 상이 도시의 상징이 되었다고 적었어요.",
+            "cites": [
+              11,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Duomo di Milano è una cattedrale in stile gotico, con molte guglie.",
+            "ko": "밀라노 대성당은 첨탑이 많은 고딕 양식 대성당이에요.",
+            "cites": [
+              11,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 공사는 아주 오래 걸렸어요. 처음에는 프랑스와 독일 건축가들을 불렀지만 롬바르디아 일꾼들과 잘 맞지 않았고, **정면**(facciata)은 나폴레옹의 요청으로 **1805년**에 마무리 공사를 시작해 **1813년**에 끝났으며, 첨탑과 장식은 **1892년**까지 이어졌어요. 같은 글은 이 대성당이 이탈리아 공화국 땅에서 **가장 큰 교회**라고 적었어요(바티칸의 성 베드로 대성당은 제외).",
+            "cites": [
+              11
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 밀라노 대성당이 버팀벽으로 보강한 바깥 벽으로 무게를 함께 받치기 때문에, 알프스 너머의 대성당보다 창이 **좁고 길다**고 설명해요. 앞에서 본 트레카니의 설명처럼, 이탈리아 고딕이 프랑스 고딕과 똑같지 않다는 예예요.",
+            "cites": [
+              3,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Giotto e la Cappella degli Scrovegni — 조토와 스크로베니 예배당",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**조토**(Giotto di Bondone)는 무젤로 골짜기의 콜레 디 베스피냐노에서 **1267년쯤** 태어나 **1337년** 피렌체에서 죽은 미술가예요. 이탈리아어 위키백과는 그를 화가·건축가로, 트레카니는 화가·건축가·조각가로 소개해요. 이탈리아어 위키백과와 트레카니 백과사전 모두 1267년을 \"아마도\"라고 적었어요. 트레카니는 바사리가 적은 1276년이라는 해는 받아들여지지 않는다고 설명해요.",
+            "cites": [
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Giotto nasce probabilmente nel 1267 e muore a Firenze nel 1337.",
+            "ko": "조토는 아마 1267년에 태어나 1337년 피렌체에서 죽어요.",
+            "cites": [
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전은 조토를 **이탈리아 고딕 미술의 가장 큰 주인공**으로 부르고, 그림의 언어를 **뿌리부터 새롭게** 했다고 적었어요. 이탈리아어 위키백과도 조토가 비잔틴 미술의 평면적이고 추상적인 모습을 넘어서, 서로 이야기하는 듯한 인물들을 **공간 안에** 자연스럽게 놓았다고 설명해요.",
+            "cites": [
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "조토의 대표작은 **파도바**의 **스크로베니 예배당**(Cappella degli Scrovegni)이에요. **엔리코 델리 스크로베니**(Enrico degli Scrovegni)가 맡긴 이 예배당 안을 조토는 **1303~1305년**에 프레스코화로 채웠어요. 예배당 공식 누리집과 트레카니 백과사전 모두 1303년과 1305년 사이로 적었고, 공식 누리집은 \"단 2년 만에\"라고 표현해요.",
+            "cites": [
+              15,
+              16,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Giotto ha affrescato la Cappella degli Scrovegni tra il 1303 e il 1305.",
+            "ko": "조토는 1303년과 1305년 사이에 스크로베니 예배당에 프레스코화를 그렸어요.",
+            "cites": [
+              15,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전과 공식 누리집에 따르면 벽에는 **성모 이야기**와 **그리스도 이야기**, 아래쪽에는 **악덕과 미덕**(Vizi e Virtù)이 있고, 입구 쪽 벽에는 커다란 **최후의 심판**(Giudizio Universale)이 있어요. 이탈리아어 위키백과에 따르면 천장은 **파란 하늘**에 별을 그려 넣었어요.",
+            "cites": [
+              15,
+              16,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "공식 누리집은 조토가 파도바에서 일으킨 변화를 두 가지로 설명해요. 하나는 **공간 표현**으로, 르네상스 이론보다 **100년 앞선** \"원근법\"과 입체감이 보인다는 것이고, 다른 하나는 **사람의 몸과 감정**을 그린 것이에요. 유네스코 누리집도 이 그림들이 벽화 역사에서 **혁명적인 발전의 시작**이 되었다고 적었어요.",
+            "cites": [
+              17,
+              18
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "스크로베니 예배당은 다른 일곱 곳과 함께 **「파도바의 14세기 프레스코 연작」**(I cicli affrescati del XIV secolo di Padova)이라는 이름으로 **2021년**에 유네스코 세계 유산이 되었어요. 유네스코 누리집과 이탈리아어 위키백과 모두 2021년으로 적었어요.",
+            "cites": [
+              16,
+              17,
+              18
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 사전에 따르면 **프레스코**(affresco)는 **젖은 회반죽** 위에 물에 갠 물감을 칠하는 벽화 기법이에요. 회반죽이 마르면서 공기 속 이산화탄소와 만나 단단한 면이 되고, 물감이 그 안에 붙잡혀요. 이름도 \"신선한(fresco) 상태에서 그린다\"는 말에서 왔다고 해요.",
+            "cites": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "gotico (형용사, 여성 gotica)",
+                "ko": "고딕의"
+              },
+              {
+                "it": "arco a sesto acuto (남성)",
+                "ko": "뾰족 아치"
+              },
+              {
+                "it": "costolone (남성)",
+                "ko": "(천장의) 갈빗대, 리브"
+              },
+              {
+                "it": "contrafforte (남성)",
+                "ko": "버팀벽"
+              },
+              {
+                "it": "arco rampante (남성)",
+                "ko": "날아가는 버팀벽, 플라잉 버트레스"
+              }
+            ],
+            "cites": [
+              4,
+              6,
+              21,
+              22,
+              25
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "vetrata (여성)",
+                "ko": "(교회의) 스테인드글라스 창"
+              },
+              {
+                "it": "guglia (여성)",
+                "ko": "(건축) 첨탑"
+              },
+              {
+                "it": "pinnacolo (남성)",
+                "ko": "(건축) 작은 뾰족탑, 피너클"
+              },
+              {
+                "it": "affresco (남성, 복수 affreschi)",
+                "ko": "프레스코, 프레스코화"
+              }
+            ],
+            "cites": [
+              19,
+              20,
+              23,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale regione nasce l'architettura gotica?",
+            "choices": [
+              "Toscana",
+              "Île-de-France",
+              "Lombardia",
+              "Umbria",
+              "Veneto"
+            ],
+            "answer": 2,
+            "explain": "고딕 건축은 파리 둘레의 **일드프랑스**(Île-de-France)에서 생겼어요. 토스카나·롬바르디아·움브리아·베네토는 이탈리아의 주예요.",
+            "cites": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale tipo di arco è tipico dell'architettura gotica?",
+            "choices": [
+              "Arco a tutto sesto",
+              "Arco a sesto acuto",
+              "Arco a ferro di cavallo",
+              "Arco trionfale",
+              "Piattabanda (arco piano)"
+            ],
+            "answer": 2,
+            "explain": "고딕의 대표는 꼭대기가 뾰족한 **뾰족 아치**(arco a sesto acuto)예요. 반원 아치(arco a tutto sesto)는 앞 글의 로마네스크에서 가장 많이 쓴 아치예요.",
+            "cites": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale abate ha fatto costruire la chiesa dell'abbazia di Saint-Denis?",
+            "choices": [
+              "Gregorio IX",
+              "Francesco",
+              "Suger",
+              "Giorgio Vasari",
+              "Antonio da Saluzzo"
+            ],
+            "answer": 3,
+            "explain": "생드니 수도원 교회는 수도원장(abate) **쉬제르**(Suger)가 짓게 했어요. 그레고리오 9세는 아시시 성당의 첫 돌을 놓은 교황, 안토니오 다 살루초는 밀라노 대성당을 추진한 대주교, 바사리는 \"고딕\"이라는 이름을 쓴 사람이에요.",
+            "cites": [
+              1,
+              3,
+              7,
+              8,
+              11
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale anno è iniziata la costruzione del Duomo di Milano?",
+            "choices": [
+              "1144",
+              "1228",
+              "1305",
+              "1386",
+              "1813"
+            ],
+            "answer": 4,
+            "explain": "밀라노 대성당은 **1386년**에 짓기 시작했어요. 1144년은 생드니 성가대석 봉헌, 1228년은 아시시 성당 시작, 1305년은 스크로베니 예배당 그림이 끝난 해, 1813년은 밀라노 대성당 정면이 끝난 해예요.",
+            "cites": [
+              1,
+              8,
+              11,
+              12,
+              17
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha dipinto gli affreschi della Cappella degli Scrovegni a Padova?",
+            "choices": [
+              "Cimabue",
+              "Giotto",
+              "Wiligelmo",
+              "Simone Martini",
+              "Lanfranco"
+            ],
+            "answer": 2,
+            "explain": "스크로베니 예배당의 프레스코화(affreschi)는 **조토**(Giotto)가 1303~1305년에 그렸어요. 빌리겔모와 란프랑코는 앞 글에 나온 모데나 대성당의 조각가와 건축가예요.",
+            "cites": [
+              15,
+              16,
+              17
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://it.wikipedia.org/wiki/Arte_gotica",
+        "title": "Wikipedia (italiano) — Gotico (Arte gotica)"
+      },
+      {
+        "n": 2,
+        "url": "https://it.wikipedia.org/wiki/Architettura_gotica",
+        "title": "Wikipedia (italiano) — Architettura gotica"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/gotico/",
+        "title": "Treccani Enciclopedia — Gotico"
+      },
+      {
+        "n": 4,
+        "url": "https://it.wikipedia.org/wiki/Arco_acuto",
+        "title": "Wikipedia (italiano) — Arco a sesto acuto"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/vocabolario/ogiva/",
+        "title": "Treccani Vocabolario — ogiva"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Costolone",
+        "title": "Wikipedia (italiano) — Costolone"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/enciclopedia/saint-denis/",
+        "title": "Treccani Enciclopedia — Saint-Denis"
+      },
+      {
+        "n": 8,
+        "url": "https://it.wikipedia.org/wiki/Basilica_di_San_Francesco_(Assisi)",
+        "title": "Wikipedia (italiano) — Basilica di San Francesco (Assisi)"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/assisi/",
+        "title": "Treccani Enciclopedia — Assisi"
+      },
+      {
+        "n": 10,
+        "url": "https://whc.unesco.org/en/list/990/",
+        "title": "UNESCO World Heritage Centre — Assisi, the Basilica of San Francesco and Other Franciscan Sites"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/Duomo_di_Milano",
+        "title": "Wikipedia (italiano) — Duomo di Milano"
+      },
+      {
+        "n": 12,
+        "url": "https://www.duomomilano.it/cultura-e-arte/catalogo-opere/scopri-le-dieci-opere-imperdibili-del-museo-del-duomo/",
+        "title": "Duomo di Milano (sito ufficiale) — Le dieci opere imperdibili del Museo del Duomo"
+      },
+      {
+        "n": 13,
+        "url": "https://www.italia.it/it/lombardia/milano/duomo-di-milano",
+        "title": "italia.it (Ministero del Turismo) — Duomo di Milano"
+      },
+      {
+        "n": 14,
+        "url": "https://it.wikipedia.org/wiki/Giotto",
+        "title": "Wikipedia (italiano) — Giotto"
+      },
+      {
+        "n": 15,
+        "url": "https://www.treccani.it/enciclopedia/giotto-di-bondone/",
+        "title": "Treccani Enciclopedia — Giotto di Bondone"
+      },
+      {
+        "n": 16,
+        "url": "https://it.wikipedia.org/wiki/Cappella_degli_Scrovegni",
+        "title": "Wikipedia (italiano) — Cappella degli Scrovegni"
+      },
+      {
+        "n": 17,
+        "url": "https://www.cappelladegliscrovegni.it/",
+        "title": "Cappella degli Scrovegni (sito ufficiale, Comune di Padova)"
+      },
+      {
+        "n": 18,
+        "url": "https://whc.unesco.org/en/list/1623/",
+        "title": "UNESCO World Heritage Centre — Padua's fourteenth-century fresco cycles"
+      },
+      {
+        "n": 19,
+        "url": "https://www.treccani.it/vocabolario/vetrata/",
+        "title": "Treccani Vocabolario — vetrata"
+      },
+      {
+        "n": 20,
+        "url": "https://www.treccani.it/vocabolario/affresco/",
+        "title": "Treccani Vocabolario — affresco"
+      },
+      {
+        "n": 21,
+        "url": "https://www.treccani.it/vocabolario/contrafforte/",
+        "title": "Treccani Vocabolario — contrafforte"
+      },
+      {
+        "n": 22,
+        "url": "https://en.wiktionary.org/wiki/gotico",
+        "title": "Wiktionary — gotico"
+      },
+      {
+        "n": 23,
+        "url": "https://en.wiktionary.org/wiki/guglia",
+        "title": "Wiktionary — guglia"
+      },
+      {
+        "n": 24,
+        "url": "https://en.wiktionary.org/wiki/pinnacolo",
+        "title": "Wiktionary — pinnacolo"
+      },
+      {
+        "n": 25,
+        "url": "https://en.wiktionary.org/wiki/arco_rampante",
+        "title": "Wiktionary — arco rampante"
+      }
+    ],
+    "written": "2026-12-19",
+    "checked": "2026-12-19"
   }
 ]
