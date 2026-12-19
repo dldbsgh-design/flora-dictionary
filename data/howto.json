@@ -2030,5 +2030,266 @@
     ],
     "written": "2026-12-12",
     "checked": "2026-12-12"
+  },
+  {
+    "id": "figma-frames-shapes",
+    "no": 2,
+    "subject": "UI/UX 툴",
+    "stage": "입문",
+    "title": "프레임과 도형: 화면의 기본 재료 만들기",
+    "version": "Figma Design (브라우저·데스크톱 앱, 2026년 12월에 확인한 Figma 영어 도움말 기준)",
+    "needs": [
+      "figma-interface"
+    ],
+    "sections": [
+      {
+        "heading": "프레임이란",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              4
+            ],
+            "text": "**프레임**(frame)은 다른 레이어를 담아 정리하는 그릇 역할의 레이어예요. Figma 도움말에 따르면 도형, 이미지, 글자 같은 레이어를 담을 수 있고, 프레임 안에 또 프레임을 넣을 수도 있어요. 아이콘이나 단추 하나부터 웹사이트 화면, 휴대폰 앱 화면까지 프레임으로 만들어요. Uxcel도 프레임을 기기 화면 모양이 될 수도 있고 단추 같은 요소를 담을 수도 있는 그릇이라고 설명해요. 프레임을 만들려면 파일을 고칠 수 있는 권한(edit access)이 필요하다고 Figma 도움말은 적고 있어요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              1,
+              4
+            ],
+            "text": "프레임은 물건을 담는 상자 같아요. 상자 안에 작은 상자를 또 넣을 수 있는 것처럼, 프레임 안에도 프레임이 들어가요."
+          }
+        ]
+      },
+      {
+        "heading": "프레임 만들기",
+        "blocks": [
+          {
+            "type": "shortcut",
+            "key": true,
+            "cites": [
+              1,
+              4
+            ],
+            "keys": "F",
+            "mac": "F",
+            "text": "`Frame` 도구를 고르는 단축키예요. `A`를 눌러도 같아요. 툴바에서 직접 골라도 돼요."
+          },
+          {
+            "type": "steps",
+            "key": true,
+            "cites": [
+              1,
+              4
+            ],
+            "items": [
+              "`F`를 눌러 `Frame` 도구를 고릅니다.",
+              "캔버스를 누른 채 끌면 원하는 크기의 프레임이 만들어집니다. 끌지 않고 한 번만 누르면 정해진 크기의 프레임이 생깁니다."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "한 번만 눌렀을 때의 크기는 Figma 도움말이 조금 더 자세히 설명해요. 이번에 파일을 열고 처음 만드는 최상위 프레임은 100 × 100이고, 그다음부터는 캔버스를 누르면 마지막에 만든 최상위 프레임과 같은 크기가 돼요. 이미 있는 프레임 안을 누르면 100 × 100짜리 프레임이 그 안에 생겨요."
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              4
+            ],
+            "text": "**프리셋**(preset)은 자주 쓰는 기기나 결과물에 맞춰 미리 정해 둔 프레임 크기예요. `Frame` 도구를 고르면 오른쪽 사이드바에서 `Phone`, `Tablet`, `Desktop` 같은 프리셋을 고를 수 있다고 Figma 도움말은 안내해요. Uxcel도 휴대폰·태블릿 같은 기기와 소셜 미디어, 데스크톱 화면용 프리셋이 있다고 해요."
+          },
+          {
+            "type": "shortcut",
+            "cites": [
+              1
+            ],
+            "keys": "Ctrl+Alt+G",
+            "mac": "Option+Command+G",
+            "text": "Figma 도움말에 따르면, 이미 만든 레이어를 고르고 누르면 그 레이어를 감싸는 프레임이 만들어져요(Frame selection)."
+          },
+          {
+            "type": "shortcut",
+            "cites": [
+              1
+            ],
+            "keys": "Ctrl+D",
+            "mac": "Cmd+D",
+            "text": "Figma 도움말에 따르면 고른 프레임을 복제해요."
+          }
+        ]
+      },
+      {
+        "heading": "최상위 프레임과 안쪽 프레임",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              4
+            ],
+            "text": "캔버스에 바로 놓인 프레임을 **최상위 프레임**(top-level frame), 다른 프레임 안에 넣은 프레임을 **중첩 프레임**(nested frame)이라고 해요. Figma는 최상위 프레임의 이름을 레이어 패널에서 굵게 보여 주고, 캔버스에도 이름을 표시해요. Figma 도움말과 Uxcel이 똑같이 설명해요."
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              4
+            ],
+            "text": "다른 레이어를 담은 쪽을 **부모**(parent), 안에 담긴 쪽을 **자식**(child)이라고 불러요. 그래서 중첩 프레임은 바깥에서 보면 자식이고, 안에 무언가를 담으면 부모이기도 해요. 부모인 프레임은 안에 든 자식에 영향을 줄 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "도형 만들기",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              2,
+              5
+            ],
+            "text": "Figma 도움말은 디자인의 레이어 대부분이 도형이라고 말해요. 도형 도구에는 `Rectangle`(사각형), `Line`(선), `Arrow`(화살표), `Ellipse`(타원), `Polygon`(다각형), `Star`(별)가 있어요. 툴바에서 사각형 옆의 화살표를 누르면 도형 도구 메뉴가 열려요. Uxcel도 툴바의 드롭다운 메뉴에서 도형을 고른 뒤 캔버스에서 눌러 끌어 그린다고 설명해요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              2,
+              5
+            ],
+            "items": [
+              "`R`을 눌러 `Rectangle` 도구를 고릅니다.",
+              "캔버스를 누른 채 끌어 사각형을 만듭니다.",
+              "모서리의 손잡이를 끌어 크기를 조절합니다."
+            ]
+          },
+          {
+            "type": "shortcut",
+            "key": true,
+            "cites": [
+              2,
+              5
+            ],
+            "keys": "R",
+            "mac": "R",
+            "text": "`Rectangle` 도구"
+          },
+          {
+            "type": "shortcut",
+            "key": true,
+            "cites": [
+              2,
+              5
+            ],
+            "keys": "O",
+            "mac": "O",
+            "text": "`Ellipse` 도구. 타원과 원을 그려요."
+          },
+          {
+            "type": "shortcut",
+            "key": true,
+            "cites": [
+              2,
+              5
+            ],
+            "keys": "L",
+            "mac": "L",
+            "text": "`Line` 도구"
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              2,
+              5
+            ],
+            "text": "끌어서 그릴 때 `Shift`를 누르고 있으면 가로세로가 똑같은 정사각형이나 동그란 원이 돼요. Figma 도움말과 Uxcel 모두 이렇게 안내해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "Figma 도움말에 따르면 `Option`(Windows에서는 `Alt`)을 누른 채 그리면 가운데를 기준으로 도형이 커지고, `Shift`와 함께 누르면 두 가지가 한꺼번에 돼요. 또 사각형은 안쪽 모서리의 동그란 손잡이를 끌어 모서리를 둥글게 만들 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "안에 있는 레이어 고르기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "프레임 안의 물체는 그냥 한 번 누르면 바깥의 부모가 먼저 골라져요. Figma 도움말에 따르면 그 물체를 두 번 누르거나 `Enter`를 누르면 한 단계 안쪽이 골라지고, 원하는 자식이 골라질 때까지 되풀이하면 돼요."
+          },
+          {
+            "type": "shortcut",
+            "cites": [
+              3
+            ],
+            "keys": "Ctrl+클릭",
+            "mac": "Command+클릭",
+            "text": "Figma 도움말에 따르면 깊이 들어 있는 레이어를 캔버스에서 바로 고르는 방법(**deep select**, 깊은 선택)이에요."
+          },
+          {
+            "type": "shortcut",
+            "cites": [
+              3
+            ],
+            "keys": "Shift+Enter",
+            "mac": "Shift+Enter",
+            "text": "Figma 도움말에 따르면 지금 고른 레이어의 부모를 골라요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "Figma 도움말에 따르면 `Shift`를 누른 채 다른 물체를 누르면 여러 개를 함께 고를 수 있고, 이미 고른 것을 `Shift`를 누른 채 다시 누르면 선택에서 빠져요."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design",
+        "title": "Figma 도움말 — Frames in Figma Design"
+      },
+      {
+        "n": 2,
+        "url": "https://help.figma.com/hc/en-us/articles/360040450133-Shape-tools",
+        "title": "Figma 도움말 — Shape tools"
+      },
+      {
+        "n": 3,
+        "url": "https://help.figma.com/hc/en-us/articles/360040449873-Select-layers-and-objects",
+        "title": "Figma 도움말 — Select layers and objects"
+      },
+      {
+        "n": 4,
+        "url": "https://uxcel.com/lessons/frames-in-figma-489",
+        "title": "Uxcel — Frames in Figma"
+      },
+      {
+        "n": 5,
+        "url": "https://uxcel.com/lessons/figma-toolbar-419",
+        "title": "Uxcel — Figma Toolbar"
+      }
+    ],
+    "written": "2026-12-19",
+    "checked": "2026-12-19"
   }
 ]
