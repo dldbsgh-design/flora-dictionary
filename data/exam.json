@@ -17442,5 +17442,694 @@
     ],
     "written": "2026-12-19",
     "checked": "2026-12-19"
+  },
+  {
+    "id": "logic-fallacie",
+    "no": 6,
+    "subject": "논리",
+    "stage": "기초",
+    "title": "추론의 오류 — fallacia, affermazione del conseguente, negazione dell'antecedente, ad hominem",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "logic-condizioni-necessarie-sufficienti",
+      "logic-ipotesi-tesi",
+      "logic-sillogismo"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "폴리테크니코 학교 페이지에 따르면 TOLD의 **논리**(Logica) 영역은 6문제를 10분 안에 풀어요. 이 영역은 집합, 가정과 결론, 필요·충분 조건과 함께 **어떤 주장이 올바른지 따져 보고, 추론의 오류(errori di ragionamento)가 있으면 찾아내는 능력**을 본다고 적혀 있어요. 오늘은 이 마지막 부분, **추론의 오류**를 공부해요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Il test chiede di analizzare un'affermazione e di individuare eventuali errori di ragionamento.",
+            "ko": "시험은 어떤 주장을 따져 보고, 추론의 오류가 있으면 찾아내라고 해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Che cos'è una fallacia — 오류란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "추론의 오류를 이탈리아어로 **fallacia**(팔라차)라고 해요. 트레카니 사전은 철학에서 이 말을 '믿을 만해 보이지만 논리적으로 흠이 있는 논증'이라고 풀어요. 이탈리아어 위키백과도 오류는 '엄격하고 논리적으로 **보이지만** 실제로는 **타당하지 않은**(non validi) 추론'이라고 설명하고, 페라라 대학교의 강의 자료는 오류를 아주 넓게 '추론의 잘못'(errori di ragionamento)이라고 해요. 트레카니 백과도 철학에서 이 말을 '추론의 잘못'이라는 뜻으로 써요.",
+            "cites": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Una fallacia è un ragionamento che sembra valido, ma non lo è.",
+            "ko": "오류는 타당해 보이지만 실제로는 타당하지 않은 추론이에요.",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 말은 라틴어 동사 **fallere**(속이다)에서 왔어요. 이탈리아어 위키백과와 트레카니 사전(형용사 fallace '속이는')이 같은 어원을 적었어요. 트레카니 사전에 따르면 fallacia는 넓은 뜻으로 **sofisma**(궤변)와 같은 말이에요.",
+            "cites": [
+              4,
+              16,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "지난 시간에 배운 것처럼 '타당하다'(valido)와 '참이다'(vero)는 달라요. 이탈리아어 위키백과의 'Fallacia' 글도 오류가 타당하지 않다는 것을 '참이 아니다'와 헷갈리지 말라고 하면서, 타당함은 전제가 결론을 이끄는 **논리의 올바름**이고, 참은 문장 내용이 사실인지라고 구별해요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "오류는 전통적으로 두 무리로 나눠요. 이탈리아어 위키백과와 페라라 대학교 자료가 모두 **형식적 오류**(fallacie formali)와 **비형식적 오류**(fallacie informali, 또는 non formali)로 나눠요. 다만 위키백과는 오류를 어떻게 나눌지 **합의가 없다**고 하고, 페라라 자료도 비형식적 오류의 분류는 아직 **확정되지 않았다**고 적었어요.",
+            "cites": [
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Le fallacie si dividono in due gruppi: formali e informali.",
+            "ko": "오류는 두 무리, 곧 형식적 오류와 비형식적 오류로 나뉘어요.",
+            "cites": [
+              4,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "fallacia (plurale: fallacie)",
+                "ko": "오류, 그릇된 추론"
+              },
+              {
+                "it": "fallace",
+                "ko": "속이는, 그릇된"
+              },
+              {
+                "it": "sofisma",
+                "ko": "궤변"
+              },
+              {
+                "it": "errore di ragionamento",
+                "ko": "추론의 오류"
+              },
+              {
+                "it": "fallacia formale",
+                "ko": "형식적 오류"
+              },
+              {
+                "it": "fallacia informale / non formale",
+                "ko": "비형식적 오류"
+              },
+              {
+                "it": "valido",
+                "ko": "타당한"
+              },
+              {
+                "it": "vero",
+                "ko": "참인"
+              }
+            ],
+            "cites": [
+              2,
+              4,
+              5,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Modus ponens e modus tollens — 올바른 두 추론",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "형식적 오류를 알려면 먼저 '만약 p이면 q이다'로 하는 **올바른 추론 두 가지**를 알아야 해요. 이 문장에서 앞부분 p를 **전건**(antecedente), 뒷부분 q를 **후건**(conseguente)이라고 해요. 이탈리아어 위키백과의 'Modus tollens' 글이 이 이름을 쓰고, 트레카니 사전도 논리에서 conseguente를 antecedente와 짝을 이루는 말이라고 풀어요.",
+            "cites": [
+              11,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**긍정 논법**(modus ponens)은 'p이면 q이다'와 'p이다'에서 'q이다'를 끌어내는 규칙이에요. 트레카니 수학 백과와 이탈리아어 위키백과가 같은 뜻으로 설명하고, 위키백과는 이 규칙이 **타당하다**(valida)고 적었어요.",
+            "cites": [
+              9,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se Socrate è un uomo, allora è mortale. Socrate è un uomo. Quindi Socrate è mortale.",
+            "ko": "소크라테스가 사람이면 그는 죽는다. 소크라테스는 사람이다. 그러므로 소크라테스는 죽는다.",
+            "cites": [
+              9
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**부정 논법**(modus tollens)은 'p이면 q이다'와 'q가 아니다'에서 'p가 아니다'를 끌어내는 규칙이에요. 트레카니 수학 백과, 트레카니 철학 사전, 이탈리아어 위키백과가 모두 같은 꼴로 적었어요. 트레카니 수학 백과에 따르면 이 규칙이 맞는 까닭은 'p이면 q이다'가 4강에서 배운 **대우**(contronominale) 'q가 아니면 p가 아니다'와 같은 뜻이기 때문이에요.",
+            "cites": [
+              10,
+              12,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se è giorno, c'è luce. Ma non c'è luce. Dunque non è giorno.",
+            "ko": "낮이면 빛이 있다. 그런데 빛이 없다. 그러므로 낮이 아니다.",
+            "cites": [
+              11
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과의 'Modus tollens' 글은 3강과도 이어 줘요. 'p이면 q이다'에서 **p는 q의 충분 조건**, **q는 p의 필요 조건**이에요. 그래서 필요 조건 q가 없으면 p도 있을 수 없어요.",
+            "cites": [
+              11
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "antecedente",
+                "ko": "전건 ('만약 p이면 q'의 p)"
+              },
+              {
+                "it": "conseguente",
+                "ko": "후건 ('만약 p이면 q'의 q)"
+              },
+              {
+                "it": "modus ponens",
+                "ko": "긍정 논법"
+              },
+              {
+                "it": "modus tollens",
+                "ko": "부정 논법"
+              },
+              {
+                "it": "regola di inferenza",
+                "ko": "추론 규칙"
+              },
+              {
+                "it": "dunque / quindi",
+                "ko": "그러므로"
+              }
+            ],
+            "cites": [
+              8,
+              9,
+              10,
+              11,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le fallacie formali — 형식적 오류 두 가지",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "페라라 대학교 자료에 따르면 형식적 오류는 **후건 긍정**(affermazione del conseguente)과 **전건 부정**(negazione dell'antecedente)이에요. 이탈리아어 위키백과도 두 오류를 모두 '형식적 오류'(fallacia formale)라고 해요.",
+            "cites": [
+              5,
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "두 오류가 어느 올바른 추론을 잘못 쓴 것인지는 **자료마다 달라요**. 페라라 대학교 자료는 후건 긍정은 긍정 논법, 전건 부정은 부정 논법의 틀을 어긴 것이라고 해요. 반대로 이탈리아어 위키백과의 'Fallacia' 글은 전건 부정을 긍정 논법을, 후건 긍정을 부정 논법을 잘못 쓴 것이라고 해요. 짝은 외우지 말고, 아래 정리표의 네 가지 꼴을 직접 비교해서 구별하면 돼요.",
+            "cites": [
+              5,
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**후건 긍정**은 'p이면 q이다'와 'q이다'에서 'p이다'를 끌어내는 잘못이에요. 이탈리아어 위키백과('Affermazione del conseguente'와 'Fallacia'), 페라라 대학교 자료가 같은 틀로 설명하고, 트레카니 사전도 '후건의 궤변'(sofisma del conseguente)을 후건에서 전건을 끌어내려는 궤변이라고 풀어요.",
+            "cites": [
+              6,
+              4,
+              5,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se piove, la strada è bagnata. La strada è bagnata. Dunque piove.",
+            "ko": "비가 오면 길이 젖는다. 길이 젖었다. 그러므로 비가 온다. (틀린 추론)",
+            "cites": [
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 이 추론이 왜 틀렸는지 이렇게 설명해요. 누가 물 한 양동이를 길에 부어서 길이 젖었을 수도 있어요. 또 위키백과에 따르면, 조건문은 대우와는 뜻이 같지만 **역**(inversa)과는 뜻이 같지 않아요. 후건 긍정은 역을 맞는 것처럼 쓰는 잘못이에요.",
+            "cites": [
+              6
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La strada potrebbe essere bagnata per un altro motivo.",
+            "ko": "길은 다른 까닭으로 젖었을 수도 있어요.",
+            "cites": [
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**전건 부정**은 'p이면 q이다'와 'p가 아니다'에서 'q가 아니다'를 끌어내는 잘못이에요. 이탈리아어 위키백과와 페라라 대학교 자료가 같은 틀로 설명해요.",
+            "cites": [
+              7,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se il gatto dorme, i topi ballano. Il gatto non dorme, quindi i topi non ballano.",
+            "ko": "고양이가 자면 쥐들이 춤춘다. 고양이가 자지 않는다, 그러므로 쥐들은 춤추지 않는다. (틀린 추론)",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 고양이가 깨어 있어도 쥐들이 춤출 수 있다고 설명해요. 그리고 같은 문장으로 올바른 부정 논법을 보여 줘요. '쥐들이 춤추지 않는다, 그러므로 고양이는 자지 않는다.'",
+            "cites": [
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "네 가지를 한눈에 정리해요. 모두 첫 전제는 'p이면 q이다'(Se p, allora q)예요.\n- 둘째 전제 'p이다' → 결론 'q이다': **긍정 논법**, 타당해요.\n- 둘째 전제 'q가 아니다' → 결론 'p가 아니다': **부정 논법**, 타당해요.\n- 둘째 전제 'q이다' → 결론 'p이다': **후건 긍정**, 오류예요.\n- 둘째 전제 'p가 아니다' → 결론 'q가 아니다': **전건 부정**, 오류예요.",
+            "cites": [
+              5,
+              6,
+              7,
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "affermazione del conseguente",
+                "ko": "후건 긍정 (오류)"
+              },
+              {
+                "it": "negazione dell'antecedente",
+                "ko": "전건 부정 (오류)"
+              },
+              {
+                "it": "affermazione",
+                "ko": "긍정, 단언"
+              },
+              {
+                "it": "negazione",
+                "ko": "부정"
+              },
+              {
+                "it": "inversa",
+                "ko": "역 (조건문의 앞뒤를 바꾼 것)"
+              },
+              {
+                "it": "contronominale",
+                "ko": "대우"
+              }
+            ],
+            "cites": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le fallacie informali — 비형식적 오류",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "페라라 대학교 자료에 따르면 비형식적 오류는 형식만 봐서는 찾을 수 없고, 전제가 참인지, 전제가 결론과 **관련이 있는지** 같은 여러 기준에 달려 있어요. 여기서는 자주 나오는 두 가지만 봐요.",
+            "cites": [
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**인신공격의 오류**(argomento ad hominem, '사람을 향한 논증')는 주장 자체가 아니라 **주장하는 사람**을 공격하는 잘못이에요. 트레카니 철학 사전, 이탈리아어 위키백과, 페라라 대학교 자료가 모두 이렇게 설명해요. 위키백과는 '논증은 누가 주장하든 참이거나 거짓'이라서 이것이 오류라고 적었어요.",
+            "cites": [
+              13,
+              14,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'argomento ad hominem attacca la persona, non la sua tesi.",
+            "ko": "인신공격의 오류는 그 사람의 주장이 아니라 사람을 공격해요.",
+            "cites": [
+              13,
+              14,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 말의 뜻은 자료마다 조금 달라요. 트레카니 사전(Vocabolario)은 논리에서 ad hominem 논증을 '상대가 참이라고 믿는 것을 바탕으로 하는 논증'이라고 풀어요. 트레카니 철학 사전은 위에서 본 것처럼 '주장이 아니라 사람을 공격하는 논증'이라고 풀어요. 이 수업에서는 철학 사전의 뜻으로 공부해요.",
+            "cites": [
+              15,
+              13
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과와 페라라 대학교 자료는 그 한 갈래로 **tu quoque**('너도 마찬가지')를 들어요. 상대가 자기 말대로 하지 않는다는 점을 들어 주장을 물리치는 것이에요. 페라라 자료의 예에서는 담배 피우는 아버지가 '담배는 건강에 해롭다'고 하자, 아들이 '아빠도 피우니까 아니에요'라고 답해요. 아버지가 담배를 피운다는 사실은 그 주장이 맞는지와 관련이 없어요.",
+            "cites": [
+              14,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**선결 문제 요구의 오류**(petizione di principio, 라틴어 petitio principii)는 증명해야 할 주장을 전제 속에서 **이미 참이라고 놓고** 시작하는 잘못이에요. 트레카니 사전, 이탈리아어 위키백과, 페라라 대학교 자료가 같은 뜻으로 설명해요.",
+            "cites": [
+              18,
+              19,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nella petizione di principio, la tesi da dimostrare è già data per vera nelle premesse.",
+            "ko": "선결 문제 요구의 오류에서는 증명할 주장이 전제 속에서 이미 참으로 놓여 있어요.",
+            "cites": [
+              18,
+              19,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 사전에 따르면 **순환 논증**(circolo vizioso)이 그 가장 대표적인 경우예요. 이탈리아어 위키백과도 순환 추론(ragionamento circolare)을 그 특별한 경우라고 하고, 페라라 대학교 자료는 둘을 같은 이름으로 불러요. 위키백과가 드는 선결 문제 요구의 예: '아편은 잠을 부르는 성질이 있어서 잠이 오게 한다.' 결론과 전제가 같은 말이에요.",
+            "cites": [
+              18,
+              19,
+              5
+            ]
+          },
+          {
+            "type": "it",
+            "it": "L'oppio causa sonno poiché ha qualità soporifere.",
+            "ko": "아편은 잠을 부르는 성질이 있기 때문에 잠이 오게 해요. (선결 문제 요구의 예)",
+            "cites": [
+              19
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "argomento ad hominem",
+                "ko": "인신공격의 오류 (사람을 공격하는 논증)"
+              },
+              {
+                "it": "tu quoque",
+                "ko": "\"너도 마찬가지\"의 오류"
+              },
+              {
+                "it": "petizione di principio (petitio principii)",
+                "ko": "선결 문제 요구의 오류"
+              },
+              {
+                "it": "circolo vizioso",
+                "ko": "순환 논증, 악순환"
+              },
+              {
+                "it": "tesi",
+                "ko": "(증명할) 주장, 결론"
+              },
+              {
+                "it": "premessa",
+                "ko": "전제"
+              }
+            ],
+            "cites": [
+              5,
+              13,
+              14,
+              18,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학교 페이지에 따르면 TOLD는 객관식(risposta multipla) 문제로 되어 있어요. 아래는 그 꼴을 본떠 이탈리아어로 만든 연습 문제예요. 문제마다 정답은 하나예요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "«Se Marco studia, supera l'esame. Marco ha superato l'esame. Quindi Marco ha studiato.» Che tipo di ragionamento è?",
+            "choices": [
+              "Modus ponens",
+              "Modus tollens",
+              "Affermazione del conseguente",
+              "Negazione dell'antecedente",
+              "Petizione di principio"
+            ],
+            "answer": 3,
+            "explain": "첫 전제는 '마르코가 공부하면(p) 시험에 붙는다(q)'예요. 둘째 전제는 후건 q '시험에 붙었다'를 긍정하고, 결론은 전건 p '공부했다'를 끌어내요. 이것이 **후건 긍정**(affermazione del conseguente)이라서 C가 정답이고, 타당하지 않아요. 마르코는 다른 까닭(예를 들어 시험이 쉬웠다)으로 붙었을 수도 있어요. 긍정 논법(A)이라면 '공부한다'에서 '붙는다'를 끌어내야 하고, 부정 논법(B)이라면 '붙지 않았다'에서 '공부하지 않았다'를 끌어내야 해요.",
+            "cites": [
+              6,
+              5,
+              9,
+              10
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "«Se è domenica, il museo è chiuso. Il museo non è chiuso.» Che cosa segue necessariamente da queste due premesse?",
+            "choices": [
+              "Oggi è domenica.",
+              "Oggi non è domenica.",
+              "Il museo è chiuso solo la domenica.",
+              "Domani è domenica.",
+              "Non segue nessuna conclusione."
+            ],
+            "answer": 2,
+            "explain": "'일요일이면(p) 박물관이 닫혀 있다(q)'와 '박물관이 닫혀 있지 않다(q가 아니다)'에서 '오늘은 일요일이 아니다(p가 아니다)'가 반드시 나와요. 이것이 **부정 논법**(modus tollens)이라서 B가 정답이에요. A는 전제와 맞지 않아요. 일요일이라면 박물관이 닫혀 있어야 하니까요. C는 전제에 없는 말이에요. 전제는 일요일에 닫는다고만 하고, 다른 날에 닫는지는 말하지 않아요. D는 전제와 관계가 없어요. 결론이 반드시 나오므로 E도 틀려요.",
+            "cites": [
+              10,
+              12,
+              11
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "«Se Anna è a Milano, è in Italia. Anna non è a Milano. Quindi Anna non è in Italia.» Quale affermazione è corretta?",
+            "choices": [
+              "È un modus ponens, quindi il ragionamento è valido.",
+              "È un modus tollens, quindi il ragionamento è valido.",
+              "È un'affermazione del conseguente.",
+              "È una petizione di principio.",
+              "È una negazione dell'antecedente: Anna potrebbe essere in Italia ma non a Milano."
+            ],
+            "answer": 5,
+            "explain": "둘째 전제가 전건 p '안나가 밀라노에 있다'를 부정하고, 결론이 후건 q '이탈리아에 있다'를 부정해요. 이것이 **전건 부정**(negazione dell'antecedente)이라서 E가 정답이에요. 전제들이 모두 참이어도, 안나는 밀라노가 아닌 이탈리아의 다른 곳에 있을 수 있어요. 그래서 결론은 반드시 나오지 않고, 이 추론은 타당하지 않아요(A, B가 틀림). 후건을 긍정한 것이 아니므로 C도 아니고, 결론이 전제 속에 미리 들어 있지 않으므로 D도 아니에요.",
+            "cites": [
+              7,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "«Il professore dice che fumare fa male alla salute. Ma il professore è antipatico. Quindi fumare non fa male alla salute.» Quale errore contiene questo ragionamento?",
+            "choices": [
+              "Argomento ad hominem",
+              "Modus ponens",
+              "Negazione dell'antecedente",
+              "Modus tollens",
+              "Nessun errore: il ragionamento è valido."
+            ],
+            "answer": 1,
+            "explain": "이 추론은 '담배는 건강에 해롭다'는 주장 자체가 아니라 그 말을 한 **사람**(선생님이 밉상이라는 점)을 공격해서 주장을 물리쳐요. 이것이 **인신공격의 오류**(argomento ad hominem)라서 A가 정답이에요. 주장은 누가 하든 그 자체로 참이거나 거짓이라서, 선생님의 성격은 결론과 관련이 없어요. 'p이면 q이다' 꼴의 전제가 없으므로 B, C, D는 맞지 않고, 오류가 있으므로 E도 틀려요.",
+            "cites": [
+              13,
+              14,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "«Questo libro dice sempre la verità, perché nel libro è scritto che dice sempre la verità.» Che cosa c'è di sbagliato?",
+            "choices": [
+              "È un modus ponens.",
+              "È un argomento ad hominem.",
+              "È una negazione dell'antecedente.",
+              "È una petizione di principio: la tesi è già nella premessa.",
+              "È un modus tollens."
+            ],
+            "answer": 4,
+            "explain": "증명하려는 주장은 '이 책은 늘 참말을 한다'예요. 그런데 그 근거가 '그 책에 그렇게 쓰여 있다'라서, 책이 참말을 한다는 것을 **미리 믿어야** 근거가 성립해요. 증명할 주장을 전제에서 이미 참으로 놓았으니 **선결 문제 요구의 오류**(petizione di principio), 그 가운데 순환 논증(circolo vizioso)이에요. 그래서 D가 정답이에요. 사람을 공격하지 않으므로 B가 아니고, 'p이면 q이다' 꼴의 추론 규칙이 아니므로 A, C, E도 아니에요.",
+            "cites": [
+              18,
+              19,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/told/materie-del-told",
+        "title": "Politecnico di Milano — Le materie del TOLD (Test di Design)"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/vocabolario/fallacia/",
+        "title": "Treccani Vocabolario — fallacia"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/fallacia/",
+        "title": "Treccani Enciclopedia — fallacia"
+      },
+      {
+        "n": 4,
+        "url": "https://it.wikipedia.org/wiki/Fallacia",
+        "title": "Wikipedia (italiano) — Fallacia"
+      },
+      {
+        "n": 5,
+        "url": "https://www.unife.it/letterefilosofia/comunicazione/insegnamenti/teoria_dei_linguaggi/materiale_didattico/Modulo%202.%20Dispensa%20fallacie.pdf",
+        "title": "Università di Ferrara, Teoria dei linguaggi — Dispensa «Le fallacie» (PDF)"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Affermazione_del_conseguente",
+        "title": "Wikipedia (italiano) — Affermazione del conseguente"
+      },
+      {
+        "n": 7,
+        "url": "https://it.wikipedia.org/wiki/Negazione_dell%27antecedente",
+        "title": "Wikipedia (italiano) — Negazione dell'antecedente"
+      },
+      {
+        "n": 8,
+        "url": "https://www.treccani.it/vocabolario/conseguente/",
+        "title": "Treccani Vocabolario — conseguente"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/modus-ponens_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — modus ponens"
+      },
+      {
+        "n": 10,
+        "url": "https://www.treccani.it/enciclopedia/modus-tollens_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — modus tollens"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/Modus_tollens",
+        "title": "Wikipedia (italiano) — Modus tollens"
+      },
+      {
+        "n": 12,
+        "url": "https://www.treccani.it/enciclopedia/modus-tollens_(Dizionario-di-filosofia)/",
+        "title": "Treccani, Dizionario di filosofia (2009) — modus tollens"
+      },
+      {
+        "n": 13,
+        "url": "https://www.treccani.it/enciclopedia/ad-hominem_(Dizionario-di-filosofia)/",
+        "title": "Treccani, Dizionario di filosofia (2009) — ad hominem"
+      },
+      {
+        "n": 14,
+        "url": "https://it.wikipedia.org/wiki/Argumentum_ad_hominem",
+        "title": "Wikipedia (italiano) — Argumentum ad hominem"
+      },
+      {
+        "n": 15,
+        "url": "https://www.treccani.it/vocabolario/ad-hominem/",
+        "title": "Treccani Vocabolario — ad hominem"
+      },
+      {
+        "n": 16,
+        "url": "https://www.treccani.it/vocabolario/fallace/",
+        "title": "Treccani Vocabolario — fallace"
+      },
+      {
+        "n": 17,
+        "url": "https://it.wikipedia.org/wiki/Modus_ponens",
+        "title": "Wikipedia (italiano) — Modus ponens"
+      },
+      {
+        "n": 18,
+        "url": "https://www.treccani.it/vocabolario/petizione/",
+        "title": "Treccani Vocabolario — petizione"
+      },
+      {
+        "n": 19,
+        "url": "https://it.wikipedia.org/wiki/Petitio_principii",
+        "title": "Wikipedia (italiano) — Petitio principii"
+      }
+    ],
+    "written": "2026-12-20",
+    "checked": "2026-12-20"
   }
 ]
