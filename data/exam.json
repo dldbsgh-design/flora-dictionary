@@ -18131,5 +18131,739 @@
     ],
     "written": "2026-12-20",
     "checked": "2026-12-20"
+  },
+  {
+    "id": "design-bauhaus",
+    "no": 12,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "바우하우스 — Bauhaus, Gropius, Weimar, Dessau, Breuer",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "design-deutscher-werkbund",
+      "design-futurismo"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa studiamo — 무엇을 배우나",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "지난 디자인사 글에서 강의 2주 차(1910~40년)의 첫 주제로 미래주의를 배웠어요. 강의 페이지는 2주 차에 **미술의 아방가르드**(avanguardie artistiche)와 **바우하우스의 혁신적인 힘**(la carica innovativa del Bauhaus)이 어떻게 **근대 운동**(movimento moderno)의 전주곡이 되었는지 배운다고 적었어요. 그래서 이번에는 **바우하우스**(Bauhaus)를 공부해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Che cos'è il Bauhaus — 바우하우스란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "바우하우스는 **1919년** 건축가 **발터 그로피우스**(Walter Gropius)가 독일 **바이마르**(Weimar)에 세운 미술·디자인 **학교**(scuola)예요. 트레카니와 이탈리아어 위키백과, 영어 위키백과가 모두 이렇게 적었어요. 학교는 **1933년**까지 있었어요.",
+            "cites": [
+              2,
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Bauhaus è una scuola fondata da Walter Gropius a Weimar nel 1919.",
+            "ko": "바우하우스는 1919년 발터 그로피우스가 바이마르에 세운(fondata) 학교(scuola)예요.",
+            "cites": [
+              2,
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "새 학교는 바이마르에 있던 **미술 아카데미**(Accademia di belle arti)와 **응용 미술 학교**(Scuola di arti applicate)를 합쳐서 태어났어요. 트레카니와 잡지 도무스(Domus)가 함께 적은 내용이에요.",
+            "cites": [
+              3,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 어린이 백과는 Bauhaus라는 이름을 «짓기의 집»(casa del costruire)이라고 풀었어요. 이탈리아어 위키백과에 따르면 이 이름은 중세의 낱말 **Bauhütte**(석공들의 작업장)를 떠올리게 해요.",
+            "cites": [
+              4,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "도무스는 바우하우스가 세월이 지나며 하나의 **양식**(stile)처럼 여겨졌지만, 실제로는 **학교**였다고 짚어요.",
+            "cites": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Arte, artigianato, industria — 미술, 수공예, 산업",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "바우하우스는 갑자기 나온 것이 아니에요. 트레카니에 따르면 앞서 배운 **미술 공예 운동**(Arts and Crafts)과 **독일 공작 연맹**(Deutscher Werkbund)을 낳은 고민에 답하려고 세워졌어요. 목표는 미술과 수공예의 대립을 넘어서고, **미술과 산업을 잇는 것**(integrazione tra arte e industria)이었어요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "도무스도 바우하우스의 처음 임무가 미술과 응용 미술·**수공예**(artigianato) 사이의 틈을 다시 꿰매는 일이었다고 적었어요. 그로피우스는 1919년 4월에 장인과 예술가 사이의 «거만한 벽»을 만드는 계급 구별이 없는 새 공동체를 말했어요. 이 말은 이탈리아어 위키백과에도 실려 있어요.",
+            "cites": [
+              5,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Bauhaus vuole unire l'arte, l'artigianato e l'industria.",
+            "ko": "바우하우스는 미술(arte), 수공예(artigianato), 산업(industria)을 하나로 잇고(unire) 싶어 해요.",
+            "cites": [
+              2,
+              4,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니에 따르면 수공예를 되살리는 것만으로는 많고 값싼 공업 제품을 이길 수 없었어요. 그래서 공장에서 만들면서도 품질이 좋은 물건이 문제가 되었고, 만들기 전에 완성된 본을 그리는 **설계**(progettazione)가 중요해졌어요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le tre sedi — 세 도시",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "바우하우스는 두 번 이사했어요. **바이마르**(1919~25년) → **데사우**(Dessau, 1925~32년) → **베를린**(Berlino, 1932~33년)이에요. 이탈리아어 위키백과와 영어 위키백과의 연도가 같고, 도무스도 1919년 바이마르, 1925년 데사우, 1932~33년 베를린의 흐름을 똑같이 적었어요.",
+            "cites": [
+              5,
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Bauhaus ha avuto tre sedi: Weimar, Dessau e Berlino.",
+            "ko": "바우하우스는 세 곳에 자리(sedi)를 두었어요. 바이마르, 데사우, 베를린이에요.",
+            "cites": [
+              5,
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "바이마르를 떠난 까닭으로 트레카니는 보수적인 사람들의 반대를, 도무스는 **정치적 압력**(pressioni politiche)을 들어요. 이사한 해는 대부분 1925년으로 적지만, 트레카니 어린이 백과는 새 건물로 옮긴 **1926년**으로 적었어요.",
+            "cites": [
+              2,
+              4,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "I tre direttori — 세 교장",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "교장도 세 명이었고, 모두 건축가였어요. **발터 그로피우스**(1919~28년), **한네스 마이어**(Hannes Meyer, 1928~30년), **루트비히 미스 반데어로에**(Ludwig Mies van der Rohe, 1930~33년)예요.",
+            "cites": [
+              2,
+              4,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "I direttori del Bauhaus sono Gropius, Meyer e Mies van der Rohe.",
+            "ko": "바우하우스의 교장들(direttori)은 그로피우스, 마이어, 미스 반데어로에예요.",
+            "cites": [
+              2,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니에 따르면 마이어는 건축의 **사회적인 면**(aspetti sociali)에 더 큰 자리를 주었어요. 도무스도 이 시기에 아름다움보다 사회적 가치를 더 중요하게 보았다고 적었어요.",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Il corso preliminare — 예비 과정",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학생은 먼저 **여섯 달**(sei mesi) 동안 **예비 과정**(corso preliminare, 독일어 Vorkurs)을 들었어요. 재료와 형태를 직접 만지며 배우는 기초 수업이에요. 트레카니와 이탈리아어 위키백과가 모두 6개월이라고 적었어요.",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il corso preliminare dura sei mesi.",
+            "ko": "예비 과정(corso preliminare)은 여섯 달(sei mesi) 동안 이어져요(dura).",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 과정을 처음 만든 사람은 스위스 화가 **요하네스 이텐**(Johannes Itten)이에요. 바우하우스 협력 기구(Bauhaus Kooperation)에 따르면 이텐은 옛 작품을 베끼게 하는 대신, 학생이 자기 느낌을 살펴 창의적으로 만들게 했어요.",
+            "cites": [
+              10
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이텐이 떠난 뒤에는 **라슬로 모호이너지**(László Moholy-Nagy)와 **요제프 알베르스**(Josef Albers)가 이어받았어요. 이텐이 떠난 해를 바우하우스 협력 기구는 1923년으로 적었고, 트레카니는 모호이너지가 «1922년 뒤»에 맡았다고 적었어요.",
+            "cites": [
+              2,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "I laboratori e i maestri — 공방과 선생님들",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "예비 과정 다음에는 **공방**(laboratorio)에서 배웠어요. 트레카니에 따르면 바이마르에서는 두 선생님이 나란히 가르쳤어요. 재료와 만드는 법은 **«장인 마이스터»**(maestro artigiano)가, 그리기와 형태 이론은 **«형태 마이스터»**(maestro della forma)가 맡았어요. 이탈리아어 위키백과도 공방마다 예술가와 장인이 함께 이끌게 했다고 적었어요.",
+            "cites": [
+              2,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "선생님 가운데는 유명한 **예술가**가 많았어요. **파울 클레**(Paul Klee)와 **바실리 칸딘스키**(Vasilij Kandinskij), 무대 공방을 맡은 **오스카 슐레머**(Oskar Schlemmer)가 대표적이에요.",
+            "cites": [
+              2,
+              4,
+              5,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Paul Klee e Vasilij Kandinskij insegnano al Bauhaus.",
+            "ko": "파울 클레와 바실리 칸딘스키는 바우하우스에서 가르쳐요(insegnano).",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**직조 공방**(laboratorio di tessitura)은 바우하우스 협력 기구가 «가장 성공하고 생산적인» 공방 가운데 하나로 꼽아요. 학생이던 **군타 슈퇼츨**(Gunta Stölzl)이 뒤에 이 공방을 이끌었어요. 트레카니도 데사우에서 직조를 맡은 «젊은 마이스터»로 슈퇼츨을 적었어요.",
+            "cites": [
+              2,
+              15
+            ]
+          },
+          {
+            "type": "p",
+            "text": "하지만 여학생에게 문이 똑같이 열려 있지는 않았어요. 이탈리아어 위키백과에 따르면 처음에는 여자 지원자가 남자보다 많았지만, 많은 여학생이 다른 과정에 들어가지 못하고 직조 같은 공방으로 보내졌어요.",
+            "cites": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "L'edificio di Dessau — 데사우 건물",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "데사우의 새 학교 건물은 **그로피우스**가 설계했고, 데사우 바우하우스 재단에 따르면 **1926년 12월 4일**에 문을 열었어요. 트레카니도 그로피우스가 설계했다고 적었어요.",
+            "cites": [
+              2,
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "건물은 쓰임(funzione)에 따라 여러 덩어리로 나뉘어요. 트레카니 어린이 백과는 숙소, 교실, 공방의 세 덩어리가 **비대칭**으로 놓였다고 적었고, 재단은 부분마다 크기와 높이가 다르고 «중심이 되는 시점이 없다»고 설명해요.",
+            "cites": [
+              4,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "공방 건물은 **유리**(vetro)와 강철로 된 큰 벽이 특징이에요. 재단은 이 벽이 데사우에서 근대 건축의 시작을 알렸다고 적고, **커튼처럼** 건물을 감싼다고 비유했어요. 그래서 밖에서도 공방 안이 보여요.",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Gropius progetta il nuovo edificio del Bauhaus a Dessau.",
+            "ko": "그로피우스는 데사우에 바우하우스의 새 건물(edificio)을 설계해요(progetta).",
+            "cites": [
+              2,
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "유네스코에 따르면 바이마르와 데사우의 바우하우스 건물들은 **1996년 세계 유산**에 올랐고, 2017년에 데사우의 발코니 주택과 베르나우의 학교가 더해졌어요. 데사우 재단도 1996년이라고 적었어요.",
+            "cites": [
+              8,
+              9
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Marcel Breuer e la poltrona Wassily — 마르셀 브로이어와 바실리 의자",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**마르셀 브로이어**(Marcel Breuer)는 바우하우스의 학생이었다가 가구 공방을 이끈 디자이너예요. 대표작은 구부린 **강철관**(tubolare d'acciaio)으로 만든 의자 **B3**, 곧 **«바실리»**(Wassily)예요. 퐁피두 센터는 1925년, 빅토리아 앤드 앨버트 박물관(V&A)은 1925~26년 디자인으로 적었어요.",
+            "cites": [
+              4,
+              12,
+              13,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La poltrona Wassily di Marcel Breuer è in tubolare d'acciaio.",
+            "ko": "마르셀 브로이어의 바실리 의자(poltrona)는 강철관(tubolare d'acciaio)으로 되어 있어요.",
+            "cites": [
+              12,
+              13,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "아이디어는 **자전거**에서 왔어요. 퐁피두 센터는 자전거 손잡이에서, V&A는 자전거 뼈대에서 영감을 받았다고 적었어요. V&A에 따르면 앉는 자리와 등받이, 팔걸이는 강철관 사이에 팽팽하게 당긴 천이에요.",
+            "cites": [
+              12,
+              13,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이름 이야기는 자료마다 달라요. 트레카니 어린이 백과는 **칸딘스키를 기려**(in onore di Kandinskij) 지은 이름이라고만 적었어요. 퐁피두 센터에 따르면 처음부터 칸딘스키를 위해 디자인한 의자는 아니었고, 수십 년 뒤 이탈리아 회사 **가비나**(Gavina)가 다시 만들면서 «바실리»라는 이름으로 팔았어요.",
+            "cites": [
+              4,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Marianne Brandt e Herbert Bayer — 금속과 글자",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**마리안네 브란트**(Marianne Brandt)는 금속 공방의 학생이었어요. **1924년**에 작은 찻주전자를 만들었는데, 바우하우스 협력 기구는 이것을 «MT 49»라는 차 우리개로 소개해요. 이탈리아어 위키백과에 따르면 브란트의 디자인은 공, 원, 원기둥 같은 **기본 형태**(forme primarie)가 특징이에요.",
+            "cites": [
+              5,
+              14
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "브란트의 **조명**(lampade)은 공장에서도 만들어졌어요. 데사우 재단에 따르면 100개가 넘는 조명 디자인이 산업 제품으로 나왔어요. 이탈리아어 위키백과도 1928년부터 회사와 계약해 조명을 생산했다고 적었어요.",
+            "cites": [
+              5,
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "글자 디자인에서는 **헤르베르트 바이어**(Herbert Bayer)가 있어요. 도무스에 따르면 그는 **대문자가 없는**(privo delle maiuscole) 알파벳을 만들었어요. 이탈리아어 위키백과는 바이어가 데사우의 인쇄·광고 공방을 이끌었고, 학교 잡지 «bauhaus»도 소문자로만 짰다고 적었어요.",
+            "cites": [
+              5,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La chiusura e dopo — 폐교와 그 뒤",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**1932년** 나치가 다수가 된 데사우 시 의회가 학교를 닫게 했어요. 미스 반데어로에가 학교를 베를린으로 옮겼지만, 나치가 권력을 잡은 뒤 **1933년**에 완전히 문을 닫았어요.",
+            "cites": [
+              2,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Bauhaus chiude nel 1933, dopo la presa del potere da parte dei nazisti.",
+            "ko": "바우하우스는 나치가 권력을 잡은 뒤(dopo la presa del potere) 1933년에 문을 닫아요(chiude).",
+            "cites": [
+              2,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "마지막 모습은 자료마다 조금 달라요. 트레카니 어린이 백과는 나치 정권이 닫았다고 적었고, 두 위키백과는 게슈타포가 학교를 막은 뒤 까다로운 조건과 압력 속에서 **선생님들이 스스로 폐교를 결정했다**고 적었어요.",
+            "cites": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "학교는 사라졌지만 생각은 퍼졌어요. 모호이너지는 **시카고**에 «New Bauhaus»를 열었고, 전쟁 뒤 독일에는 막스 빌(Max Bill)이 이끈 **울름 조형 대학**(Hochschule für Gestaltung)이 바우하우스의 생각을 이어받았어요. 트레카니와 도무스가 함께 적은 내용이에요.",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "scuola (여성)",
+                "ko": "학교"
+              },
+              {
+                "it": "allievo (남성) / allieva (여성)",
+                "ko": "학생, 제자"
+              },
+              {
+                "it": "laboratorio (남성)",
+                "ko": "작업실, 공방; 실험실"
+              },
+              {
+                "it": "artigiano (남성)",
+                "ko": "장인, 수공예가"
+              },
+              {
+                "it": "tessitura (여성)",
+                "ko": "직조, 천 짜기"
+              },
+              {
+                "it": "mobile (남성)",
+                "ko": "가구"
+              },
+              {
+                "it": "poltrona (여성)",
+                "ko": "안락의자, 팔걸이의자"
+              },
+              {
+                "it": "acciaio (남성)",
+                "ko": "강철"
+              },
+              {
+                "it": "tubolare (형용사)",
+                "ko": "관 모양의 (tubolare d'acciaio = 강철관)"
+              },
+              {
+                "it": "sede (여성)",
+                "ko": "본부, 건물이 있는 자리"
+              }
+            ],
+            "cites": [
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha fondato il Bauhaus nel 1919?",
+            "choices": [
+              "Marcel Breuer",
+              "Peter Behrens",
+              "Hannes Meyer",
+              "Walter Gropius",
+              "William Morris"
+            ],
+            "answer": 4,
+            "explain": "바우하우스를 세운(ha fondato) 사람은 **발터 그로피우스**(Walter Gropius)예요. 마이어는 두 번째 교장, 브로이어는 가구 공방을 이끈 디자이너예요.",
+            "cites": [
+              2,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale città è nato il Bauhaus?",
+            "choices": [
+              "Weimar",
+              "Dessau",
+              "Berlino",
+              "Monaco",
+              "Vienna"
+            ],
+            "answer": 1,
+            "explain": "바우하우스는 1919년 **바이마르**(Weimar)에서 태어났어요(è nato). 데사우는 1925년, 베를린은 1932년에 옮겨 간 도시(città)예요.",
+            "cites": [
+              2,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quanto dura il corso preliminare del Bauhaus?",
+            "choices": [
+              "Una settimana",
+              "Un mese",
+              "Sei mesi",
+              "Due anni",
+              "Cinque anni"
+            ],
+            "answer": 3,
+            "explain": "예비 과정(corso preliminare)은 **여섯 달**(sei mesi)이에요. 그다음에 공방(laboratorio)에서 배웠어요.",
+            "cites": [
+              3,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale materiale usa Marcel Breuer per la struttura della poltrona Wassily?",
+            "choices": [
+              "Il marmo",
+              "Il legno curvato",
+              "La plastica",
+              "La ceramica",
+              "Il tubolare d'acciaio"
+            ],
+            "answer": 5,
+            "explain": "바실리 의자(poltrona)의 뼈대(struttura)는 **강철관**(tubolare d'acciaio)이에요. 자전거에서 영감을 받았어요.",
+            "cites": [
+              12,
+              13,
+              16
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi è l'ultimo direttore del Bauhaus?",
+            "choices": [
+              "Paul Klee",
+              "Ludwig Mies van der Rohe",
+              "Walter Gropius",
+              "Johannes Itten",
+              "Hannes Meyer"
+            ],
+            "answer": 2,
+            "explain": "마지막(ultimo) 교장(direttore)은 **루트비히 미스 반데어로에**예요. 순서는 그로피우스 → 마이어 → 미스 반데어로에예요.",
+            "cites": [
+              2,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.pok.polimi.it/course/view.php?id=115",
+        "title": "Politecnico di Milano (POK) — Introduzione alla Storia del Design"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/bauhaus/",
+        "title": "Treccani Enciclopedia — Bauhaus"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/bauhaus_(Enciclopedia-Italiana)/",
+        "title": "Treccani, Enciclopedia Italiana — Bauhaus"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/enciclopedia/bauhaus_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani, Enciclopedia dei ragazzi — Bauhaus"
+      },
+      {
+        "n": 5,
+        "url": "https://it.wikipedia.org/wiki/Bauhaus",
+        "title": "Wikipedia (italiano) — Bauhaus"
+      },
+      {
+        "n": 6,
+        "url": "https://en.wikipedia.org/wiki/Bauhaus",
+        "title": "Wikipedia (English) — Bauhaus"
+      },
+      {
+        "n": 7,
+        "url": "https://www.domusweb.it/it/movimenti/bauhaus.html",
+        "title": "Domus — Bauhaus"
+      },
+      {
+        "n": 8,
+        "url": "https://bauhaus-dessau.de/en/venues/bauhaus-building/",
+        "title": "Stiftung Bauhaus Dessau — Bauhaus Building"
+      },
+      {
+        "n": 9,
+        "url": "https://whc.unesco.org/en/list/729",
+        "title": "UNESCO — Bauhaus and its Sites in Weimar, Dessau and Bernau"
+      },
+      {
+        "n": 10,
+        "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/training/preliminary-course/johannes-ittens-preliminary-course",
+        "title": "Bauhaus Kooperation — Johannes Itten's preliminary course"
+      },
+      {
+        "n": 11,
+        "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/training/preliminary-course/josef-alberss-preliminary-course",
+        "title": "Bauhaus Kooperation — Josef Albers's preliminary course"
+      },
+      {
+        "n": 12,
+        "url": "https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/focus-on-the-wassily-club-chair-of-marcel-breuer",
+        "title": "Centre Pompidou — Focus on the Wassily club chair of Marcel Breuer"
+      },
+      {
+        "n": 13,
+        "url": "https://collections.vam.ac.uk/item/O114197/club-chair-model-b3-armchair-breuer-marcel-lajos/",
+        "title": "V&A — Club chair, model B3"
+      },
+      {
+        "n": 14,
+        "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/works/metal/tea-infuser-mt-49",
+        "title": "Bauhaus Kooperation — Tea infuser (MT 49)"
+      },
+      {
+        "n": 15,
+        "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/training/workshops/weaving",
+        "title": "Bauhaus Kooperation — Weaving workshop"
+      },
+      {
+        "n": 16,
+        "url": "https://www.domusweb.it/it/progettisti/marcel-breuer.html",
+        "title": "Domus — Marcel Breuer"
+      },
+      {
+        "n": 17,
+        "url": "https://www.treccani.it/vocabolario/scuola/",
+        "title": "Treccani Vocabolario — scuola"
+      },
+      {
+        "n": 18,
+        "url": "https://www.treccani.it/vocabolario/allievo1/",
+        "title": "Treccani Vocabolario — allievo"
+      },
+      {
+        "n": 19,
+        "url": "https://www.treccani.it/vocabolario/laboratorio/",
+        "title": "Treccani Vocabolario — laboratorio"
+      },
+      {
+        "n": 20,
+        "url": "https://www.treccani.it/vocabolario/artigiano/",
+        "title": "Treccani Vocabolario — artigiano"
+      },
+      {
+        "n": 21,
+        "url": "https://www.treccani.it/vocabolario/tessitura/",
+        "title": "Treccani Vocabolario — tessitura"
+      },
+      {
+        "n": 22,
+        "url": "https://www.treccani.it/vocabolario/mobile2/",
+        "title": "Treccani Vocabolario — mobile"
+      },
+      {
+        "n": 23,
+        "url": "https://www.treccani.it/vocabolario/poltrona/",
+        "title": "Treccani Vocabolario — poltrona"
+      },
+      {
+        "n": 24,
+        "url": "https://www.treccani.it/vocabolario/acciaio/",
+        "title": "Treccani Vocabolario — acciaio"
+      },
+      {
+        "n": 25,
+        "url": "https://www.treccani.it/vocabolario/tubolare/",
+        "title": "Treccani Vocabolario — tubolare"
+      },
+      {
+        "n": 26,
+        "url": "https://www.treccani.it/vocabolario/sede/",
+        "title": "Treccani Vocabolario — sede"
+      }
+    ],
+    "written": "2026-12-21",
+    "checked": "2026-12-21"
   }
 ]
