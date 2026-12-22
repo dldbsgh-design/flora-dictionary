@@ -18865,5 +18865,753 @@
     ],
     "written": "2026-12-21",
     "checked": "2026-12-21"
+  },
+  {
+    "id": "geo-similitudine-pitagora",
+    "no": 7,
+    "subject": "기하와 표현",
+    "stage": "기초",
+    "title": "닮음과 피타고라스 정리 — similitudine, rapporto, teorema di Pitagora",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "geo-triangoli",
+      "geo-angoli",
+      "geo-perimetro-area"
+    ],
+    "sections": [
+      {
+        "heading": "La similitudine — 닮음",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "크기는 달라도 **모양이 같은** 두 도형을 **닮은 도형**(figure simili)이라고 해요. 닮음은 이탈리아어로 **similitudine**예요.",
+            "cites": [
+              2,
+              4,
+              1,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Due figure simili hanno la stessa forma.",
+            "ko": "닮은 두 도형은 모양이 같아요.",
+            "cites": [
+              2,
+              4,
+              1,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "원은 모두 서로 닮았고, 정사각형도 모두 서로 닮았어요. 변의 수가 같은 정다각형끼리는 언제나 닮은 도형이에요.",
+            "cites": [
+              1,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "다각형이 닮으려면 조건이 두 개예요. **대응하는 각**(angoli corrispondenti)이 서로 같고, **대응하는 변**(lati corrispondenti)의 비가 모두 같아야 해요.",
+            "cites": [
+              1,
+              2,
+              6,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Due poligoni sono simili se hanno gli angoli corrispondenti uguali e i lati corrispondenti in proporzione.",
+            "ko": "두 다각형은 대응하는 각이 같고 대응하는 변의 비가 같으면 닮았어요.",
+            "cites": [
+              1,
+              2,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "직사각형은 네 각이 모두 직각이지만, 아무 직사각형이나 닮은 것은 아니에요. 두 변의 비까지 같아야 해요. 2 × 3 cm와 4 × 6 cm는 닮았지만, 2 × 3 cm와 2 × 6 cm는 닮지 않았어요.",
+            "cites": [
+              1,
+              4
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Il rapporto di similitudine — 닮음비",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "대응하는 두 변의 비를 **닮음비**(rapporto di similitudine)라고 하고, 보통 **k**로 적어요. k가 1보다 크면 **확대**(ingrandimento), 1보다 작으면 **축소**(riduzione)예요. k = 1이면 크기까지 같은 합동이에요.",
+            "cites": [
+              2,
+              3,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "예를 들어 세 변이 4, 6, 8 cm인 삼각형을 k = 1,5(한국식으로는 1.5)로 확대하면 세 변은 6, 9, 12 cm가 돼요. 둘레는 18 cm에서 27 cm로, 역시 1,5배예요. 각의 크기는 그대로예요.",
+            "cites": [
+              6,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Il rapporto tra le aree è il quadrato del rapporto di similitudine.",
+            "ko": "넓이의 비는 닮음비의 제곱이에요.",
+            "cites": [
+              2,
+              3,
+              6,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "곧 길이가 k배이면 넓이는 **k²배**예요. 2 × 3 cm 직사각형을 k = 2로 확대하면 4 × 6 cm가 되고, 넓이는 6 cm²에서 24 cm²로 네 배가 돼요. 입체라면 부피는 **k³배**예요.",
+            "cites": [
+              2,
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "도면의 **축척**(scala)도 길이의 비예요. 트레카니 사전에 따르면 축척은 도면에서 잰 거리와 실제 거리의 비이고, 분자가 1인 분수로 적어요. 그래서 도면에서 잰 길이에 분모를 곱하면 실제 길이가 나와요. 축척 1:50 도면에서 4 cm이면 실제로는 4 × 50 = 200 cm, 곧 **2 m**예요.",
+            "cites": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "I criteri per i triangoli — 삼각형의 닮음 조건",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "삼각형은 모든 각과 변을 다 재지 않아도 돼요. 아래 셋 가운데 **하나만** 맞으면 닮았어요. 이것을 **criteri di similitudine**(닮음 조건)라고 해요.",
+            "cites": [
+              1,
+              6,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**첫째**, 세 각이 차례로 같아요. **둘째**, 두 변의 비가 같고 그 사이에 낀 각이 같아요. **셋째**, 세 변의 비가 모두 같아요.",
+            "cites": [
+              1,
+              6,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Due triangoli sono simili se hanno i tre angoli rispettivamente uguali.",
+            "ko": "두 삼각형은 세 각이 각각 같으면 닮았어요.",
+            "cites": [
+              1,
+              6,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "영어 위키백과의 설명처럼 실제로는 **두 각**만 확인하면 돼요. 두 각이 같으면 나머지 한 각도 같아지기 때문이에요. 한 삼각형의 두 각이 50°와 60°, 다른 삼각형의 두 각이 60°와 70°라면, 나머지 각은 각각 70°와 50°예요. 세 각이 같으니 닮았어요.",
+            "cites": [
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "모르는 변은 비례식으로 구해요. 닮은 두 삼각형에서 6 cm인 변이 9 cm인 변에 대응하면 k = 9 ÷ 6 = 1,5예요. 그러면 8 cm인 변에 대응하는 변은 8 × 1,5 = **12 cm**예요.",
+            "cites": [
+              1,
+              6,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il teorema di Pitagora — 피타고라스 정리",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "2강에서 배운 두 낱말이 다시 나와요. 직각 삼각형(triangolo rettangolo)에서 직각을 낀 두 변이 **cateti**, 직각과 마주 보는 가장 긴 변이 **ipotenusa**(빗변)예요.",
+            "cites": [
+              17,
+              18,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "In un triangolo rettangolo il quadrato dell'ipotenusa è uguale alla somma dei quadrati dei cateti.",
+            "ko": "직각 삼각형에서 빗변의 제곱은 직각을 낀 두 변의 제곱을 더한 값과 같아요.",
+            "cites": [
+              9,
+              10,
+              11,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "그림으로 말하면 이래요. 직각 삼각형의 세 변에 정사각형을 하나씩 붙여 그려요. 빗변에 붙은 큰 정사각형의 넓이는, 나머지 두 정사각형의 넓이를 더한 것과 똑같아요.",
+            "cites": [
+              9,
+              10,
+              11,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "직각을 낀 두 변을 a, b, 빗변을 c라고 하면 **a² + b² = c²**예요. 글자는 책마다 달라요. 트레카니 수학 백과사전은 빗변을 a로 적어서 a² = b² + c²라고 써요. 글자를 외우지 말고 **어느 변이 빗변인지**를 먼저 찾으세요.",
+            "cites": [
+              10,
+              9,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**빗변 구하기**: 제곱을 더하고 양의 **제곱근**(radice quadrata)을 구해요. 두 변이 6 cm와 8 cm이면 36 + 64 = 100이고, √100 = **10 cm**예요.",
+            "cites": [
+              10,
+              11,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**다른 한 변 구하기**: 이번에는 빼요. 빗변이 13 cm, 한 변이 5 cm이면 169 − 25 = 144이고, √144 = **12 cm**예요.",
+            "cites": [
+              10,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이름은 피타고라스에게서 왔지만, 이탈리아어 위키백과에 따르면 정리의 내용은 바빌로니아 사람들이 이미 알고 있었어요. 영어 위키백과도 피타고라스가 태어나기 천 년도 더 전에 이 규칙이 널리 쓰였다는 역사가들의 결론을 전해요.",
+            "cites": [
+              10,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le terne pitagoriche e il teorema inverso — 피타고라스 수와 정리의 역",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "a² + b² = c²에 꼭 맞는 자연수 세 개를 **terna pitagorica**(피타고라스 수)라고 해요. 예를 들면 **3, 4, 5**와 **5, 12, 13**이 있어요. 9 + 16 = 25, 25 + 144 = 169가 맞아요.",
+            "cites": [
+              14,
+              12,
+              10,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "세 수에 같은 자연수를 곱해도 피타고라스 수예요. 3, 4, 5에 2를 곱한 6, 8, 10도, 3을 곱한 9, 12, 15도 그래요. 이 세 수를 변의 길이로 하는 삼각형들은 서로 닮았어요.",
+            "cites": [
+              14,
+              15,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Se la somma dei quadrati di due lati è uguale al quadrato del terzo lato, il triangolo è rettangolo.",
+            "ko": "두 변의 제곱의 합이 나머지 한 변의 제곱과 같으면, 그 삼각형은 직각 삼각형이에요.",
+            "cites": [
+              9,
+              10,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이것이 피타고라스 정리의 **역**(거꾸로 된 정리, teorema inverso)이에요. 각도기 없이 세 변의 길이만으로 직각인지 알 수 있어요.",
+            "cites": [
+              9,
+              10,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "가장 긴 변의 제곱과 나머지 두 변의 제곱의 합을 비교하면 종류도 알 수 있어요. 합이 더 크면 **예각 삼각형**(acutangolo), 더 작으면 **둔각 삼각형**(ottusangolo)이에요. 6, 7, 9는 36 + 49 = 85가 81보다 크니까 예각 삼각형이고, 4, 5, 7은 16 + 25 = 41이 49보다 작으니까 둔각 삼각형이에요.",
+            "cites": [
+              12,
+              16
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le applicazioni — 도형 안에서 직각 삼각형 찾기",
+        "blocks": [
+          {
+            "type": "it",
+            "it": "La diagonale divide il rettangolo in due triangoli rettangoli.",
+            "ko": "대각선은 직사각형을 직각 삼각형 두 개로 나눠요.",
+            "cites": [
+              13
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**직사각형의 대각선**은 밑변과 높이를 두 변으로 하는 직각 삼각형의 빗변이에요. 밑변 12 cm, 높이 9 cm이면 144 + 81 = 225이고, 대각선은 √225 = **15 cm**예요.",
+            "cites": [
+              13,
+              21,
+              22
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**정사각형의 대각선**은 한 변에 √2를 곱한 값이에요. √2는 약 1,414예요(이탈리아식으로 소수점을 쉼표로 적었어요. 한국식으로는 1.414). 한 변이 10 cm이면 대각선은 10√2 cm, 약 14,1 cm예요.",
+            "cites": [
+              19,
+              20,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**이등변 삼각형의 높이**도 구할 수 있어요. 밑변에 내린 높이는 삼각형을 똑같은 직각 삼각형 두 개로 나눠요. 같은 두 변이 10 cm, 밑변이 12 cm이면 밑변의 절반은 6 cm예요. 100 − 36 = 64이니까 높이는 √64 = **8 cm**예요.",
+            "cites": [
+              13,
+              23
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말 정리",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "simile (복수 simili)",
+                "ko": "닮은, 비슷한"
+              },
+              {
+                "it": "similitudine (여성, 복수 similitudini)",
+                "ko": "닮음"
+              },
+              {
+                "it": "rapporto (남성, 복수 rapporti)",
+                "ko": "비, 비율; 관계"
+              },
+              {
+                "it": "proporzione (여성, 복수 proporzioni)",
+                "ko": "비례"
+              },
+              {
+                "it": "corrispondente (복수 corrispondenti)",
+                "ko": "대응하는"
+              },
+              {
+                "it": "ingrandimento (남성, 복수 ingrandimenti)",
+                "ko": "확대"
+              },
+              {
+                "it": "riduzione (여성, 복수 riduzioni)",
+                "ko": "축소"
+              },
+              {
+                "it": "scala (여성, 복수 scale)",
+                "ko": "축척; 계단, 사다리"
+              },
+              {
+                "it": "teorema (남성, 복수 teoremi)",
+                "ko": "정리"
+              },
+              {
+                "it": "ipotenusa (여성, 복수 ipotenuse)",
+                "ko": "빗변"
+              },
+              {
+                "it": "cateto (남성, 복수 cateti)",
+                "ko": "직각을 낀 변"
+              },
+              {
+                "it": "quadrato (남성, 복수 quadrati)",
+                "ko": "정사각형; 제곱"
+              },
+              {
+                "it": "radice quadrata (여성, 복수 radici quadrate)",
+                "ko": "제곱근"
+              },
+              {
+                "it": "terna pitagorica (여성, 복수 terne pitagoriche)",
+                "ko": "피타고라스 수 (세 수의 묶음)"
+              },
+              {
+                "it": "diagonale (여성, 복수 diagonali)",
+                "ko": "대각선"
+              }
+            ],
+            "cites": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              14,
+              7,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "문제와 보기를 이탈리아어로 냈어요. simile가 나오면 닮음비를, triangolo rettangolo가 나오면 어느 변이 빗변(ipotenusa)인지를 먼저 찾으세요.",
+            "cites": [
+              2,
+              9
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un triangolo rettangolo ha i cateti di 9 cm e 12 cm. Quanto misura l'ipotenusa?",
+            "choices": [
+              "21 cm",
+              "15 cm",
+              "225 cm",
+              "3 cm",
+              "108 cm"
+            ],
+            "answer": 2,
+            "explain": "빗변(ipotenusa)의 제곱은 81 + 144 = 225이고, √225 = **15 cm**예요. 225는 제곱근(radice quadrata)을 구하는 것을 잊은 값이에요.",
+            "cites": [
+              10,
+              11,
+              13
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un triangolo ha i lati di 5 cm, 7 cm e 10 cm. In un triangolo simile il lato più corto misura 15 cm. Quanto misura il lato più lungo?",
+            "choices": [
+              "20 cm",
+              "21 cm",
+              "25 cm",
+              "30 cm",
+              "50 cm"
+            ],
+            "answer": 4,
+            "explain": "닮은(simile) 삼각형이니까 닮음비(rapporto di similitudine)는 15 ÷ 5 = 3이에요. 가장 긴 변은 10 × 3 = **30 cm**예요. 20은 비를 곱하지 않고 10을 더한 값이에요.",
+            "cites": [
+              1,
+              6,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Due poligoni sono simili e il rapporto di similitudine è 3. Qual è il rapporto tra le loro aree?",
+            "choices": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "27"
+            ],
+            "answer": 3,
+            "explain": "넓이(area)의 비는 닮음비의 제곱(quadrato)이에요. 3 × 3 = **9**예요. 3은 둘레의 비예요.",
+            "cites": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale di queste è una terna pitagorica?",
+            "choices": [
+              "2, 3, 4",
+              "4, 5, 6",
+              "5, 6, 7",
+              "6, 7, 8",
+              "8, 15, 17"
+            ],
+            "answer": 5,
+            "explain": "terna pitagorica는 작은 두 수의 제곱을 더하면 가장 큰 수의 제곱이 되는 세 수예요. 64 + 225 = 289 = 17²이니까 **8, 15, 17**이에요.",
+            "cites": [
+              14,
+              12,
+              13
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un rettangolo ha la base di 24 cm e l'altezza di 7 cm. Quanto misura la diagonale?",
+            "choices": [
+              "25 cm",
+              "31 cm",
+              "17 cm",
+              "84 cm",
+              "168 cm"
+            ],
+            "answer": 1,
+            "explain": "대각선(diagonale)은 밑변과 높이가 만드는 직각 삼각형의 빗변이에요. 576 + 49 = 625이고, √625 = **25 cm**예요. 168은 넓이(area)의 수예요.",
+            "cites": [
+              13,
+              21,
+              22
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://it.wikipedia.org/wiki/Similitudine_(geometria)",
+        "title": "Wikipedia (italiano) — Similitudine (geometria)"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/similitudine_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — similitudine"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/vocabolario/similitudine/",
+        "title": "Treccani Vocabolario — similitudine"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/vocabolario/simile/",
+        "title": "Treccani Vocabolario — simile"
+      },
+      {
+        "n": 5,
+        "url": "https://en.wikipedia.org/wiki/Similarity_(geometry)",
+        "title": "Wikipedia (English) — Similarity (geometry)"
+      },
+      {
+        "n": 6,
+        "url": "https://www.latteseditori.it/images/Lezioni_mate/pdf%20geometria%20B%20unita%209.pdf",
+        "title": "Lattes Editori — Similitudine (PDF)"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/vocabolario/scala/",
+        "title": "Treccani Vocabolario — scala"
+      },
+      {
+        "n": 8,
+        "url": "https://en.wikipedia.org/wiki/Scale_(ratio)",
+        "title": "Wikipedia (English) — Scale (ratio)"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/teorema-di-pitagora_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — teorema di Pitagora"
+      },
+      {
+        "n": 10,
+        "url": "https://it.wikipedia.org/wiki/Teorema_di_Pitagora",
+        "title": "Wikipedia (italiano) — Teorema di Pitagora"
+      },
+      {
+        "n": 11,
+        "url": "https://sapere.virgilio.it/scuola/medie/matematica-geometria/i-triangoli/teorema-pitagora-enunciato-dimostrazione-formule",
+        "title": "Sapere Virgilio — Teorema di Pitagora: enunciato, dimostrazione, formule"
+      },
+      {
+        "n": 12,
+        "url": "https://sapere.virgilio.it/scuola/medie/matematica-geometria/i-triangoli/terne-pitagoriche-inverso",
+        "title": "Sapere Virgilio — Le terne pitagoriche e l'inverso del teorema di Pitagora"
+      },
+      {
+        "n": 13,
+        "url": "https://latteseditori.it/images/Lezioni_mate/pdf%20geometria%20B%20unita%207.pdf",
+        "title": "Lattes Editori — Il teorema di Pitagora e le sue applicazioni (PDF)"
+      },
+      {
+        "n": 14,
+        "url": "https://www.treccani.it/enciclopedia/terna-pitagorica_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — terna pitagorica"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/Terna_pitagorica",
+        "title": "Wikipedia (italiano) — Terna pitagorica"
+      },
+      {
+        "n": 16,
+        "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+        "title": "Wikipedia (English) — Pythagorean theorem"
+      },
+      {
+        "n": 17,
+        "url": "https://www.treccani.it/vocabolario/cateto/",
+        "title": "Treccani Vocabolario — cateto"
+      },
+      {
+        "n": 18,
+        "url": "https://www.treccani.it/vocabolario/ipotenusa/",
+        "title": "Treccani Vocabolario — ipotenusa"
+      },
+      {
+        "n": 19,
+        "url": "https://it.wikipedia.org/wiki/Quadrato",
+        "title": "Wikipedia (italiano) — Quadrato"
+      },
+      {
+        "n": 20,
+        "url": "https://en.wikipedia.org/wiki/Square",
+        "title": "Wikipedia (English) — Square"
+      },
+      {
+        "n": 21,
+        "url": "https://it.wikipedia.org/wiki/Rettangolo",
+        "title": "Wikipedia (italiano) — Rettangolo"
+      },
+      {
+        "n": 22,
+        "url": "https://en.wikipedia.org/wiki/Rectangle",
+        "title": "Wikipedia (English) — Rectangle"
+      },
+      {
+        "n": 23,
+        "url": "https://en.wikipedia.org/wiki/Equilateral_triangle",
+        "title": "Wikipedia (English) — Equilateral triangle"
+      },
+      {
+        "n": 24,
+        "url": "https://en.wiktionary.org/wiki/simile",
+        "title": "Wiktionary — simile"
+      },
+      {
+        "n": 25,
+        "url": "https://en.wiktionary.org/wiki/similitudine",
+        "title": "Wiktionary — similitudine"
+      },
+      {
+        "n": 26,
+        "url": "https://en.wiktionary.org/wiki/rapporto",
+        "title": "Wiktionary — rapporto"
+      },
+      {
+        "n": 27,
+        "url": "https://en.wiktionary.org/wiki/proporzione",
+        "title": "Wiktionary — proporzione"
+      },
+      {
+        "n": 28,
+        "url": "https://en.wiktionary.org/wiki/corrispondente",
+        "title": "Wiktionary — corrispondente"
+      },
+      {
+        "n": 29,
+        "url": "https://en.wiktionary.org/wiki/ingrandimento",
+        "title": "Wiktionary — ingrandimento"
+      },
+      {
+        "n": 30,
+        "url": "https://en.wiktionary.org/wiki/riduzione",
+        "title": "Wiktionary — riduzione"
+      },
+      {
+        "n": 31,
+        "url": "https://en.wiktionary.org/wiki/scala",
+        "title": "Wiktionary — scala"
+      },
+      {
+        "n": 32,
+        "url": "https://en.wiktionary.org/wiki/teorema",
+        "title": "Wiktionary — teorema"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wiktionary.org/wiki/ipotenusa",
+        "title": "Wiktionary — ipotenusa"
+      },
+      {
+        "n": 34,
+        "url": "https://en.wiktionary.org/wiki/cateto",
+        "title": "Wiktionary — cateto"
+      },
+      {
+        "n": 35,
+        "url": "https://en.wiktionary.org/wiki/quadrato",
+        "title": "Wiktionary — quadrato"
+      },
+      {
+        "n": 36,
+        "url": "https://en.wiktionary.org/wiki/radice_quadrata",
+        "title": "Wiktionary — radice quadrata"
+      },
+      {
+        "n": 37,
+        "url": "https://en.wiktionary.org/wiki/diagonale",
+        "title": "Wiktionary — diagonale"
+      }
+    ],
+    "written": "2026-12-22",
+    "checked": "2026-12-22"
   }
 ]
