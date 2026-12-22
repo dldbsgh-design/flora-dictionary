@@ -14425,5 +14425,747 @@
     ],
     "written": "2026-12-22",
     "checked": "2026-12-22"
+  },
+  {
+    "id": "instruments-and-timbre",
+    "no": 9,
+    "subject": "작곡",
+    "stage": "기초",
+    "title": "악기와 음색: 같은 음이 다르게 들리는 까닭과 소리 고르기",
+    "needs": [
+      "sound-pitch-beat-rhythm",
+      "chords-basics",
+      "garageband-first-steps",
+      "bandlab-first-steps",
+      "making-loops"
+    ],
+    "sections": [
+      {
+        "heading": "들어가며",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              4,
+              5,
+              27,
+              19
+            ],
+            "text": "지금까지는 어떤 음을, 언제, 얼마나 길게 낼지를 주로 배웠어요. 이번 글에서는 그 음을 **어떤 소리로** 낼지를 살펴봐요. 같은 '도'라도 피아노로 낼 때와 바이올린으로 낼 때는 다르게 들려요. 이 차이가 **음색**이에요. 먼저 음색이 무엇이고 무엇이 음색을 만드는지 알아보고, 악기를 나누는 방법을 정리한 다음, GarageBand와 BandLab에서 악기 소리를 고르는 방법까지 이어 갈게요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              24,
+              25,
+              21,
+              19
+            ],
+            "text": "앱 설명은 Apple 지원 사이트의 한국어 GarageBand 사용 설명서와 BandLab 공식 도움말(영어)을 바탕으로 했어요. 앱이 바뀌면 화면이나 단추가 이 글과 조금 다를 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "음색이란 무엇일까요",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              4,
+              2,
+              3
+            ],
+            "key": true,
+            "text": "**음색**(timbre)은 높이와 크기가 같은 두 소리를 서로 다르게 들리게 하는 성질이에요. 음악 이론 교재 『Understanding Basic Music Theory』는 음의 높이, 크기, 길이와 상관없는 소리의 모든 면을 음색이라고 설명해요. 플루트와 오보에가 같은 음을 같은 길이와 같은 크기로 내도 쉽게 구별되는데, 그 차이가 음색이라고 해요. 한국어판 위키백과도 같은 높이, 같은 크기라도 피아노와 오르간의 소리는 느낌이 다르다는 예를 들어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2
+            ],
+            "text": "영어로는 톤 컬러(tone color)나 톤 퀄리티(tone quality)라고도 해요. 한국어판 위키백과에 따르면 음색은 소리의 높이, 크기와 함께 소리의 3요소로 불려요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              4,
+              1
+            ],
+            "text": "음색의 차이는 악기 종류 사이에만 있는 것이 아니에요. 『Understanding Basic Music Theory』에 따르면 듣는 사람은 오보에와 플루트의 차이뿐 아니라 서로 다른 두 오보에의 차이도 들을 수 있고, 한 연주자가 곡에 따라 다른 소리를 내기도 해요. 영어판 위키백과도 연주자가 노래하거나 연주하는 방법을 바꿔서 음색을 바꿀 수 있다고 설명해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              6,
+              8,
+              1
+            ],
+            "text": "다만 음색은 딱 잘라 정의하기 어려운 말이에요. 아이오와 대학교의 음악 교재는 '높이와 크기를 뺀 나머지'라는 식의 정의가 구체적이지 않다며 받아들이지 않는 음악가들도 있다고 적어요. 컬럼비아 대학교의 교재 『Music and Computers』는 음색이 여러 가지를 한데 뭉뚱그린 말이라고 하면서도, 많이 쓰이는 말이라 그대로 쓴다고 설명해요."
+          }
+        ]
+      },
+      {
+        "heading": "음색을 만드는 것 1: 한 음 속에 섞인 여러 진동수",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              4,
+              5,
+              2
+            ],
+            "key": true,
+            "text": "1편에서 음높이는 진동수와 관련이 있다고 배웠어요. 그런데 악기가 내는 음 하나에는 보통 진동수가 하나만 들어 있지 않아요. 『Understanding Basic Music Theory』는 악기의 음 하나하나가 여러 진동수를 담은 복잡한 파동이고, 이 섞임을 우리가 따로따로 듣지 않고 소리의 색깔로 듣는다고 설명해요. OpenStax의 물리 교재도 바이올린의 가운데 도를 피아노의 같은 음과 헷갈리지 않는 까닭을, 악기마다 내는 진동수와 세기의 묶음이 다르기 때문이라고 설명해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              7,
+              6
+            ],
+            "key": true,
+            "text": "섞여 있는 성분 하나하나를 **부분음**(partial)이라고 해요. 그 가운데 가장 낮은 것이 **기본음**(fundamental)이에요. 음높이가 뚜렷한 악기에서는 부분음의 진동수가 대체로 기본음의 2배, 3배, 4배처럼 정수배로 늘어서요. 이렇게 정수배로 늘어선 줄을 **배음렬**(harmonic series)이라고 하고, 우리는 보통 기본음의 높이를 그 음의 높이로 들어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              7,
+              6
+            ],
+            "text": "예를 들어 기본음이 220Hz라면 그 위의 정수배 성분은 440Hz, 660Hz, 880Hz예요. 영어판 위키백과에 따르면 일정하게 이어지는 음의 음색은 이 성분들이 서로 얼마나 센지에 크게 좌우돼요. 높이가 같은 두 악기도 이 성분들의 세기가 다르게 섞이면 다른 음색으로 들리는 거예요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              4,
+              5
+            ],
+            "text": "같은 재료를 쓰더라도 비율이 다르면 다른 색의 물감이 되는 것과 비슷해요. 여기서 재료는 여러 진동수이고, 비율은 각 진동수의 세기예요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              4,
+              6
+            ],
+            "key": true,
+            "text": "모든 악기가 정수배로 가지런한 것은 아니에요. 『Understanding Basic Music Theory』는 드럼 같은 악기의 소리에는 더 다양한 진동수가 들어 있을 수 있다고 설명해요. 아이오와 대학교의 교재에 따르면 음높이가 없는 악기나 종처럼 부분음이 정수배가 아닌 소리는 음높이가 덜 뚜렷하거나 아예 없게 들려요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              2,
+              8
+            ],
+            "text": "거꾸로 성분이 하나뿐인 아주 단순한 소리도 있어요. 한국어판 위키백과에 따르면 가장 단순한 파형은 거의 사인파(정현파)에 가깝고, 이런 파형의 소리를 **순음**이라고 불러요. 『Music and Computers』는 소리굽쇠가 떨릴 때 나는 소리를 순음의 예로 들어요."
+          }
+        ]
+      },
+      {
+        "heading": "음색을 만드는 것 2: 소리가 시작되고 사라지는 모양",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              9,
+              3,
+              8
+            ],
+            "key": true,
+            "text": "음색은 어떤 진동수가 섞였는지로만 정해지지 않아요. 소리가 시간에 따라 어떻게 커지고 작아지는지도 중요해요. 이 변화의 모양을 **엔벨로프**(envelope)라고 해요. 영어판 위키백과는 피아노 건반을 누르고 있으면 소리가 거의 바로 났다가 서서히 작아져 사라진다는 예를 들어요. HyperPhysics(조지아 주립 대학교)는 악기의 음색을 만드는 주된 요인으로 배음의 구성, 소리의 시작과 사라짐, 그리고 비브라토를 꼽아요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true,
+            "text": "신시사이저 같은 전자 악기에는 이 모양을 네 단계로 나누어 조절하는 장치가 흔히 들어 있어요. 네 단계의 머리글자를 따서 **ADSR**이라고 해요. 영어판 위키백과에 따르면 **어택**(attack)은 소리가 가장 커질 때까지 걸리는 시간, **디케이**(decay)는 가장 큰 소리에서 유지되는 크기까지 줄어드는 시간, **서스테인**(sustain)은 건반을 뗄 때까지 유지되는 크기, **릴리스**(release)는 건반을 뗀 뒤 소리가 사라질 때까지 걸리는 시간이에요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              10,
+              8,
+              9
+            ],
+            "text": "나누는 방법은 자료마다 달라요. 음악 기술 잡지 Sound on Sound의 용어집과 『Music and Computers』는 소리의 엔벨로프를 시작, 유지, 사라짐의 세 부분으로 나누어 설명해요. 위의 네 단계는 전자 악기에서 소리를 조절하는 장치의 단계예요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              4,
+              10,
+              3
+            ],
+            "key": true,
+            "text": "그중에서도 소리가 시작되는 순간이 특히 중요해요. 『Understanding Basic Music Theory』는 음의 시작 부분인 어택이 음색에 특히 중요해서, 길고 매끄러운 음보다 짧고 또렷하게 시작하는 음에서 악기를 알아맞히기가 더 쉽다고 설명해요. Sound on Sound의 용어집도 시작 부분이 악기의 종류를 알아차리는 데 아마 가장 중요한 부분일 것이라고 적어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              8
+            ],
+            "text": "『Music and Computers』는 여러 악기 소리에서 시작 부분을 잘라 낸 예를 들려줘요. 이 교재에 따르면 시작 부분이 없는 클라리넷과 플루트의 소리는 크게 보면 그렇게 다르지 않다고 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "HyperPhysics는 기타 줄을 퉁긴 소리를 예로 들어요. 소리가 갑자기 커진 다음, 그에 비해 길고 느리게 작아져요. 심벌즈를 채로 친 소리는 거의 순식간에 커지고 아주 오래 이어지며 사라진다고 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "HyperPhysics에 따르면 **비브라토**(vibrato)는 음높이가 주기적으로 조금씩 흔들리는 것이고, **트레몰로**(tremolo)는 소리의 크기가 주기적으로 흔들리는 것이에요. 실제 목소리나 악기 소리에는 보통 두 가지가 어느 정도 함께 들어 있다고 해요."
+          }
+        ]
+      },
+      {
+        "heading": "음색을 말로 나타내기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              6,
+              5,
+              4
+            ],
+            "key": true,
+            "text": "음색을 나타내는 데 쓰이는 낱말은 아주 많아요. 『Understanding Basic Music Theory』는 밝은, 어두운, 따뜻한, 부드러운, 거친, 맑은, 숨소리가 섞인 같은 낱말을 자주 쓰이는 예로 들고, OpenStax 교재도 둔한, 화려한, 따뜻한, 차가운 같은 낱말이 쓰인다고 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              6
+            ],
+            "text": "아이오와 대학교의 교재는 이런 말을 소리의 성분과 이어서 설명해요. 이 교재에 따르면 '밝은' 음색은 높은 진동수가 센 소리와, '어두운' 음색은 높은 진동수가 약한 소리와 관련이 있어요. 밝은 예로는 트럼펫을, 어두운 예로는 호른을 들어요. '따뜻한' 또는 '꽉 찬' 음색은 낮은 진동수와 기본음이 센 소리와, '얇은' 음색은 그 둘이 약한 소리와 관련이 있고, 예로는 첼로의 낮은 소리와 플루트의 높은 소리를 들어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              4,
+              5
+            ],
+            "text": "다만 이런 낱말의 뜻이 사람마다 똑같지는 않아요. 『Understanding Basic Music Theory』는 음악가마다 낱말의 뜻을 조금씩 다르게 쓸 수 있어서 따로 정의하지 않는다고 적어요. OpenStax 교재도 음색은 크기나 음높이보다 더 주관적인 느낌이라고 설명해요."
+          }
+        ]
+      },
+      {
+        "heading": "악기를 나누는 익숙한 방법과 그 빈틈",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              11,
+              12,
+              13
+            ],
+            "key": true,
+            "text": "악기를 부를 때 흔히 쓰는 이름부터 볼게요. **현악기**는 줄을 통해, **관악기**는 불어서, **타악기**는 두드려서 소리를 내는 악기예요. 관악기는 다시 **목관악기**와 **금관악기**로 나눠요. 여기에 건반이 달린 **건반악기**를 더하기도 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              11,
+              13
+            ],
+            "text": "목관과 금관이라는 이름은 재료를 뜻하는 것처럼 보이지만, 재료로 나누면 맞지 않아요. 요즘 플루트와 색소폰은 금속으로 만들어도 목관악기로 불러요. 한국어판 위키백과에 따르면 오늘날에는 소리를 내는 원리로 구별해서, 연주자의 입술이 떨려 소리가 나는 것을 금관악기, 그 밖의 관악기를 목관악기라고 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              11,
+              12
+            ],
+            "text": "피아노도 이 분류에 잘 들어맞지 않아요. 안에 줄이 있으니 현악기 같지만, 그 줄을 망치로 두드리니 타악기 같기도 해요. 영어판 위키백과는 그래서 건반악기를 따로 묶는 일이 많다고 설명해요."
+          }
+        ]
+      },
+      {
+        "heading": "무엇이 떨리는지로 나누기: 호른보스텔-작스 분류",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              11,
+              14,
+              15
+            ],
+            "key": true,
+            "text": "학자들이 널리 쓰는 방법은 **호른보스텔-작스 분류**예요. 음악학자 에리히 폰 호른보스텔과 쿠르트 작스가 1914년에 발표했고, 악기에서 무엇이 떨려 소리가 나는지를 기준으로 나눠요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              11,
+              15,
+              16
+            ],
+            "key": true,
+            "text": "지금은 다섯 갈래로 나눠요. **체명악기**는 악기의 몸 자체가 떨리고(심벌즈, 트라이앵글, 실로폰), **막명악기**는 팽팽하게 씌운 막이 떨리고(여러 가지 북), **현명악기**는 줄이 떨리고(바이올린, 기타, 피아노), **기명악기**는 공기가 떨려요(플루트, 트럼펫, 오르간). **전명악기**는 전기나 전자 장치로 소리를 내는 악기예요(신시사이저)."
+          },
+          {
+            "type": "p",
+            "cites": [
+              11
+            ],
+            "text": "한국어판 위키백과에 따르면 다섯 번째인 전명악기는 처음 발표된 분류에 나중에 더해진 갈래예요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              11,
+              15
+            ],
+            "text": "이 기준으로 보면 피아노는 고민할 것 없이 줄이 떨리는 현명악기예요. 줄을 두드리는지, 건반이 있는지는 상관이 없어요. 하지만 전기 기타는 자료마다 다르게 다뤄요. 한국어판 위키백과의 설명은 줄의 떨림을 전기로 키우는 악기는 본래의 전명악기에 들지 않는다고 하면서도 전명악기의 예 목록에는 전기 기타를 넣어 두었고, 『Music Appreciation』(Mueller 외)은 전기로 소리를 내는 현명악기도 전명악기의 예에 넣어요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              11,
+              15
+            ],
+            "text": "도서관의 책을 표지 색이 아니라 내용으로 꽂는 것과 같아요. 건반이라는 겉모습보다 소리가 나는 원리를 먼저 보는 방법이에요."
+          }
+        ]
+      },
+      {
+        "heading": "전자 악기: 만들어 내는 소리와 녹음한 소리",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              17,
+              18
+            ],
+            "text": "앱 속 악기를 이해하려면 두 가지 이름을 알아 두면 좋아요. 영어판 위키백과에 따르면 **신시사이저**는 소리 신호를 만들어 내는 전자 악기예요. 만들어 낸 파형을 **필터**(특정 진동수를 깎거나 키우는 부품)와 엔벨로프로 다듬어 소리를 바꿔요. **샘플러**는 녹음한 소리의 조각인 샘플을 녹음하고 재생하는 전자 악기예요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              19
+            ],
+            "text": "BandLab 도움말에 따르면 BandLab의 가상 악기는 샘플과 신시사이저를 써서 실제 악기를 흉내 낸 것이에요. 그래서 진짜 악기가 없어도 여러 악기의 소리를 쓸 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "같은 악기, 다른 연주법",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              20,
+              13
+            ],
+            "key": true,
+            "text": "악기를 바꾸지 않아도 연주법을 바꾸면 소리가 달라져요. 바이올린 같은 현악기는 보통 말총으로 만든 활로 줄을 그어 소리를 내는데, 손가락으로 줄을 퉁기기도 해요. 손가락으로 퉁기는 연주법을 **피치카토**(pizzicato)라고 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              21,
+              22
+            ],
+            "text": "GarageBand의 스트링 악기에서도 이 차이를 직접 낼 수 있어요. Apple 사용 설명서에 따르면 스트링에서는 **레가토**, 보잉(활로 긋기), 피치카토로 연주할 수 있어요. 레가토는 영어판 위키백과에 따르면 음과 음 사이에 빈틈이 없도록 매끄럽게 잇는 연주예요. 아래 순서는 아이패드 기준이에요. 아이폰에서 다른 점은 뒤에서 따로 설명할게요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              21
+            ],
+            "items": [
+              "스트링을 열고 오른쪽의 화음/노트 스위치를 탭해 노트 보기로 바꿔요.",
+              "연주할 악기를 탭해요.",
+              "레가토로 연주하려면 줄을 길게 눌러요.",
+              "활로 긋듯이 연주하려면 왼쪽의 아티큘레이션 버튼을 누른 채 위아래로 쓸어요.",
+              "피치카토로 연주하려면 아티큘레이션 버튼을 누른 채 줄을 탭해요. 손가락을 떼는 순간 소리가 나요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              23
+            ],
+            "text": "드럼도 마찬가지예요. Apple 사용 설명서에 따르면 하이햇과 스네어 드럼 같은 일부 드럼은 어느 부분을 탭하는지에 따라 다른 소리가 나요. 정보 버튼을 탭하면 어디에서 어떤 소리가 나는지 알려 주는 도움말이 나타나요."
+          }
+        ]
+      },
+      {
+        "heading": "GarageBand에서 소리 고르기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              27,
+              24,
+              25,
+              26,
+              23
+            ],
+            "text": "GarageBand에서는 먼저 사운드 브라우저에서 악기의 종류를 고르고, 악기를 연 다음 그 안에서 소리를 골라요. Apple 사용 설명서에 따르면 키보드에는 그랜드 피아노, 전자 피아노, 오르간, 클라비넷, 신시사이저 같은 소리가 있어요. 기타와 베이스는 어쿠스틱과 전기 소리 가운데서, 드럼은 어쿠스틱과 일렉트로닉 키트 가운데서 고를 수 있어요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              27,
+              24
+            ],
+            "items": [
+              "제어 막대 왼쪽의 브라우저 버튼을 탭해 사운드 브라우저로 가요.",
+              "왼쪽이나 오른쪽으로 쓸어 넘기다가 키보드를 탭해요.",
+              "화면 위쪽에 있는 사운드 이름을 탭하고, 연주할 소리를 탭해요. 다른 카테고리의 소리를 들으려면 카테고리 이름을 탭해요.",
+              "사운드 이름을 왼쪽이나 오른쪽으로 쓸어 넘기면 이전 소리나 다음 소리로 바뀌어요. 같은 건반을 누르며 소리를 바꿔 보면 음색의 차이를 견줘 볼 수 있어요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              24
+            ],
+            "text": "전자 피아노, 신시사이저, 오르간을 포함한 일부 키보드 소리에는 소리를 바꾸는 노브가 함께 나와요. 노브에는 무엇을 조절하는지 이름이 적혀 있고, 녹음할 때는 노브의 움직임도 함께 기록돼요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              29,
+              30
+            ],
+            "text": "아이폰에서는 소리를 고르는 단추가 달라요. Apple 사용 설명서에 따르면 키보드와 스트링 모두 제어 막대의 탐색 버튼을 탭하고 사운드 버튼을 탭한 다음 소리를 골라요. 사운드 버튼을 왼쪽이나 오른쪽으로 쓸어 넘겨 바꿀 수도 있어요. 스트링에서 노트 보기로 바꿀 때는 화음 스트립 버튼을 탭하고, 연주할 악기를 고를 때는 제어기 버튼을 탭해 악기를 고른 다음 제어기 버튼을 다시 탭해요."
+          }
+        ]
+      },
+      {
+        "heading": "내 주변의 소리를 악기로: Sampler",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              28,
+              18
+            ],
+            "text": "GarageBand에는 샘플러도 들어 있어요. Apple 사용 설명서에 따르면 **Sampler**는 마이크로 녹음한 소리를 건반에서 멜로디처럼 연주하게 해 주는 악기예요. 높은 건반을 누르면 녹음한 소리가 높게, 낮은 건반을 누르면 낮게 나요. 아이패드에 달린 마이크로도 녹음할 수 있어요."
+          },
+          {
+            "type": "steps",
+            "cites": [
+              28
+            ],
+            "items": [
+              "브라우저 버튼을 탭하고 키보드로 쓸어 넘긴 다음 Sampler 버튼을 탭해요.",
+              "Sampler 오른쪽의 녹음 버튼을 탭하고 소리를 내요. 끝나면 중단 버튼을 탭해요.",
+              "건반을 탭해 녹음한 소리를 여러 높이로 연주해요.",
+              "소리의 앞뒤를 다듬으려면 파형 양쪽 끝의 파란색 핸들을 끌어요.",
+              "시간에 따라 소리의 크기가 바뀌는 모양을 고치려면 세부사항을 탭하고 곡선 위의 점을 끌어요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              28,
+              9
+            ],
+            "text": "마지막 단계가 앞에서 배운 엔벨로프와 이어져요. 엔벨로프는 소리가 시간에 따라 어떻게 바뀌는지를 나타내는 모양이고, 여기서는 그 가운데 소리의 크기를 곡선으로 직접 그리는 셈이에요."
+          }
+        ]
+      },
+      {
+        "heading": "BandLab에서 소리 고르기",
+        "blocks": [
+          {
+            "type": "steps",
+            "cites": [
+              19
+            ],
+            "items": [
+              "새 프로젝트라면 New Track 화면에서 Instruments를 골라요. 이미 만든 프로젝트라면 Add Track을 누르고 Virtual Instruments를 골라요.",
+              "악기 패널에서 가상 악기를 하나 골라요.",
+              "컴퓨터 키보드나 연결한 MIDI 기기로 연주해 봐요.",
+              "Octave −/+로 칠 수 있는 음의 범위를 통째로 낮추거나 높여요.",
+              "마음에 들면 녹음 버튼을 눌러 녹음해요."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              19
+            ],
+            "text": "BandLab 도움말에 따르면 드럼, 피아노, 신시사이저, 기타, 오케스트라 소리를 비롯해 370개가 넘는 가상 악기가 있어요. 다만 대부분은 소리의 설정이 고정되어 있고, 설정을 바꿀 수 있는 것은 멤버십용 악기예요. 이 설정을 바꾸려면 BandLab 멤버십이 필요해요. 이 글에서는 악기를 바꿔 가며 고르는 방법만 다룰게요."
+          }
+        ]
+      },
+      {
+        "heading": "곡에 맞는 소리를 고를 때 살펴볼 것",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              32
+            ],
+            "text": "영어판 위키백과에 따르면 **악기 편성**(instrumentation)은 한 곡에 쓰인 악기들의 조합을 뜻하고, 악기를 골라 조합하는 일을 가리키기도 해요. 악기를 위한 곡을 쓰려면 그 악기의 음색, 낼 수 있는 음의 범위, 소리 크기의 범위, 연주법의 한계 같은 성질을 알아야 한다고 해요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              31,
+              16
+            ],
+            "key": true,
+            "text": "악기가 낼 수 있는 가장 낮은 음부터 가장 높은 음까지의 거리를 그 악기의 **음역**이라고 해요. 3편에서 멜로디의 음역과 함께 잠깐 나왔던 말이에요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              16
+            ],
+            "text": "한 악기 안에서도 음역의 어디를 쓰는지에 따라 음색이 달라져요. 뉴욕 시립대 브루클린 칼리지의 교재(Cohen)는 클라리넷의 낮은 음역이 높은 음역과 전혀 다른 음색을 낸다는 예를 들어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              34,
+              33
+            ],
+            "text": "소리마다 맡을 역할도 나눠 볼 수 있어요. 음악 소프트웨어 회사 UJAM의 글은 **편곡**을 멜로디, 화성, 리듬을 연주할 알맞은 악기를 고르는 일이라고 설명하면서, 악기마다 잘 어울리는 음높이 범위에서 연주하고 있는지, 멜로디·화성·베이스·리듬이 모두 갖춰졌는지 스스로 물어보라고 해요. 여기서 **베이스 라인**은 영어판 위키백과에 따르면 낮은 음으로 연주하는 부분이에요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              35
+            ],
+            "text": "여러 소리를 함께 쓸 때는 서로 가리지 않게 자리를 비워 주는 것도 중요해요. Sound on Sound의 글은 노래가 있는 곡이라면 처음부터 목소리의 자리를 남겨 두는 소리를 고르라고 권해요. 음을 바꾸거나, 높이를 옮기거나, 다른 소리를 써 보거나, 다른 악기가 덜 바쁘게 연주하게 하는 방법을 들어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              32
+            ],
+            "text": "음색은 서로 견주는 데도, 어우러지게 하는 데도 쓰여요. 영어판 위키백과는 베토벤의 바이올린 소나타 작품 96의 첫 부분을 예로 들어요. 처음에는 바이올린과 피아노가 서로의 동기를 메아리처럼 주고받아 두 소리의 대비가 드러나고, 이어지는 부분에서는 두 악기가 나란히 움직이며 어우러진다고 설명해요."
+          }
+        ]
+      },
+      {
+        "heading": "정리",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              3,
+              4,
+              7,
+              9,
+              11,
+              15,
+              24,
+              19,
+              31
+            ],
+            "text": "정리해 볼게요. **음색**은 높이와 크기가 같아도 소리를 다르게 들리게 하는 성질이에요. 한 음에 섞인 여러 진동수의 세기와, 소리가 시작되고 사라지는 모양인 **엔벨로프**가 음색을 만들어요. 악기는 무엇이 떨리는지에 따라 **체명·막명·현명·기명·전명악기**로 나눌 수 있어요. GarageBand에서는 악기를 연 다음 사운드 이름을 탭해서, BandLab에서는 가상 악기를 골라서 소리를 바꿔요. 소리를 고를 때는 음색과 함께 악기의 **음역**도 살펴봐요. 다음 글에서는 재즈, 국악, 밴드 음악, 팝, 성가 계열 같은 장르의 특징을 살펴볼게요."
+          }
+        ]
+      }
+    ],
+    "listen": [
+      {
+        "title": "440 Hertz Sine Square Saw.wav — Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:440_Hertz_Sine_Square_Saw.wav",
+        "note": "같은 440Hz 음을 사인파, 사각파, 톱니파라는 세 가지 파형으로 들려주는 6초짜리 파일이에요. 높이는 같은데 음색이 어떻게 달라지는지 들어 보세요. (만든 사람: DASL51984, CC BY-SA 4.0)"
+      },
+      {
+        "title": "Violin-440Hz.ogg — Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Violin-440Hz.ogg",
+        "note": "바이올린으로 낸 440Hz 소리예요. 바로 위 파일과 같은 높이이니 음색만 견줘 볼 수 있어요. (만든 사람: SVGguru, CC BY-SA 4.0)"
+      },
+      {
+        "title": "Violin sounds and techniques.ogg — Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Violin_sounds_and_techniques.ogg",
+        "note": "바이올린의 여러 연주법을 차례로 들려주는 약 54초짜리 녹음이에요. 처음에 같은 네 줄을 활로 그은 소리와 손가락으로 퉁긴 소리(피치카토)가 이어서 나와요. (만든 사람: Alex Dee, CC BY 2.5)"
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://en.wikipedia.org/wiki/Timbre",
+        "title": "Timbre — Wikipedia (영어)"
+      },
+      {
+        "n": 2,
+        "url": "https://ko.wikipedia.org/wiki/음색",
+        "title": "음색 — 위키백과 (한국어)"
+      },
+      {
+        "n": 3,
+        "url": "http://hyperphysics.gsu.edu/hbase/Sound/timbre.html",
+        "title": "Sound Quality or Timbre — HyperPhysics, Georgia State University (영어)"
+      },
+      {
+        "n": 4,
+        "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Understanding_Basic_Music_Theory_(Schmidt-Jones)/04%3A_Defintions/4.02%3A_Timbre",
+        "title": "4.2 Timbre — Understanding Basic Music Theory (Schmidt-Jones), LibreTexts (영어)"
+      },
+      {
+        "n": 5,
+        "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing",
+        "title": "17.6 Hearing — College Physics 2e, OpenStax (영어)"
+      },
+      {
+        "n": 6,
+        "url": "https://pressbooks.uiowa.edu/twentieth-and-twenty-first-century-music/chapter/timbre/",
+        "title": "Timbre — Twentieth- and Twenty-First-Century Music (Matthew Arndt), University of Iowa Pressbooks (영어)"
+      },
+      {
+        "n": 7,
+        "url": "https://en.wikipedia.org/wiki/Harmonic_series_(music)",
+        "title": "Harmonic series (music) — Wikipedia (영어)"
+      },
+      {
+        "n": 8,
+        "url": "https://sites.music.columbia.edu/cmc/MusicAndComputers/chapter1/01_04.php",
+        "title": "1.4 Timbre — Music and Computers, Columbia University (영어)"
+      },
+      {
+        "n": 9,
+        "url": "https://en.wikipedia.org/wiki/Envelope_(music)",
+        "title": "Envelope (music) — Wikipedia (영어)"
+      },
+      {
+        "n": 10,
+        "url": "https://www.soundonsound.com/glossary",
+        "title": "Glossary — Sound on Sound (영어)"
+      },
+      {
+        "n": 11,
+        "url": "https://ko.wikipedia.org/wiki/악기",
+        "title": "악기 — 위키백과 (한국어)"
+      },
+      {
+        "n": 12,
+        "url": "https://en.wikipedia.org/wiki/Musical_instrument_classification",
+        "title": "Musical instrument classification — Wikipedia (영어)"
+      },
+      {
+        "n": 13,
+        "url": "https://rotel.pressbooks.pub/artofmusic/chapter/chapter-1-musical-instruments-and-ensembles/",
+        "title": "Chapter 1: Musical Instruments and Ensembles — Art of Music, ROTEL Pressbooks (영어)"
+      },
+      {
+        "n": 14,
+        "url": "https://en.wikipedia.org/wiki/Hornbostel–Sachs",
+        "title": "Hornbostel–Sachs — Wikipedia (영어)"
+      },
+      {
+        "n": 15,
+        "url": "https://human.libretexts.org/Bookshelves/Music/Music_Appreciation/Music_Appreciation_(Mueller_et_al.)/2%3A_Musical_Instruments/2.1%3A_What_are_Instruments",
+        "title": "2.1 What are Instruments? — Music Appreciation (Mueller et al.), LibreTexts (영어)"
+      },
+      {
+        "n": 16,
+        "url": "https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.01%3A_Instruments-_A_World_View",
+        "title": "2.1 Instruments: A World View — Music: Its Language, History, and Culture (Cohen), LibreTexts (영어)"
+      },
+      {
+        "n": 17,
+        "url": "https://en.wikipedia.org/wiki/Synthesizer",
+        "title": "Synthesizer — Wikipedia (영어)"
+      },
+      {
+        "n": 18,
+        "url": "https://en.wikipedia.org/wiki/Sampler_(musical_instrument)",
+        "title": "Sampler (musical instrument) — Wikipedia (영어)"
+      },
+      {
+        "n": 19,
+        "url": "https://help.bandlab.com/hc/en-us/articles/46380376077593-Using-BandLab-Virtual-Instruments",
+        "title": "Using BandLab Virtual Instruments — BandLab Help Center (영어)"
+      },
+      {
+        "n": 20,
+        "url": "https://en.wikipedia.org/wiki/String_instrument",
+        "title": "String instrument — Wikipedia (영어)"
+      },
+      {
+        "n": 21,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsf2f99a20/ipados",
+        "title": "iPad용 GarageBand에서 스트링 연주하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 22,
+        "url": "https://en.wikipedia.org/wiki/Legato",
+        "title": "Legato — Wikipedia (영어)"
+      },
+      {
+        "n": 23,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs392830c2/ipados",
+        "title": "iPad용 GarageBand에서 드럼 연주하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 24,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs39282dbe/ipados",
+        "title": "iPad용 GarageBand에서 키보드 연주하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 25,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs39282a88/ipados",
+        "title": "iPad용 GarageBand에서 기타 연주하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 26,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs39282b52/ipados",
+        "title": "iPad용 GarageBand에서 베이스 연주하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 27,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chsff8c943/ipados",
+        "title": "iPad용 GarageBand 시작하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 28,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-ipad/chs392814a5/ipados",
+        "title": "iPad용 GarageBand에서 Sampler 사용하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 29,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chs39282dbe/ios",
+        "title": "iPhone용 GarageBand에서 키보드 연주하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 30,
+        "url": "https://support.apple.com/ko-kr/guide/garageband-iphone/chsf2f99a20/ios",
+        "title": "iPhone용 GarageBand에서 스트링 연주하기 — Apple 지원 (한국어)"
+      },
+      {
+        "n": 31,
+        "url": "https://en.wikipedia.org/wiki/Range_(music)",
+        "title": "Range (music) — Wikipedia (영어)"
+      },
+      {
+        "n": 32,
+        "url": "https://en.wikipedia.org/wiki/Instrumentation_(music)",
+        "title": "Instrumentation (music) — Wikipedia (영어)"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wikipedia.org/wiki/Bassline",
+        "title": "Bassline — Wikipedia (영어)"
+      },
+      {
+        "n": 34,
+        "url": "https://www.ujam.com/tutorials/the-basics-of-arranging-for-music-producers/",
+        "title": "The Basics of Arranging for Music Producers — UJAM (영어)"
+      },
+      {
+        "n": 35,
+        "url": "https://www.soundonsound.com/techniques/how-achieve-better-separation-your-mixes",
+        "title": "How To Achieve Better Separation In Your Mixes — Sound on Sound (영어)"
+      }
+    ],
+    "written": "2026-12-22",
+    "checked": "2026-12-22"
   }
 ]
