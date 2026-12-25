@@ -6482,5 +6482,744 @@
       "https://ssharoff.github.io/kelly/it_m3.xls"
     ],
     "checked": "2026-12-18"
+  },
+  {
+    "id": "cognome",
+    "name": "cognome",
+    "ipa": "koɲˈɲo.me",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "cognomi",
+    "meanings": [
+      "성, 성씨"
+    ],
+    "note": "이름(nome) 다음에 오는 것이 보통이지만, 명단 정렬이나 관공서 서류에서는 성이 이름 앞에 오는 일이 많다고 Treccani는 적는다. Treccani는 이 낱말의 성·수가 변하지 않는다고 설명하고, Wiktionary는 복수를 cognomi로 적는다(사전마다 다름).",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B2",
+    "related": [
+      "nome"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/cognome/",
+      "https://en.wiktionary.org/wiki/cognome",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "residenza",
+    "name": "residenza",
+    "ipa": "re.ziˈdɛn.t͡sa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "residenze",
+    "meanings": [
+      "거주지, 사는 곳"
+    ],
+    "note": "Treccani는 법·행정에서 사람이 평소 사는 곳(주민 등록부에 올라가는 곳)을 뜻한다고 적고, domicilio(생활과 이해관계의 중심지)·dimora(임시 거처)·soggiorno(가끔 머무름)와 구별한다. 발음은 Wiktionary에 re.siˈdɛn.t͡sa(전통형)도 있다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B1",
+    "related": [
+      "domicilio",
+      "soggiorno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/residenza/",
+      "https://en.wiktionary.org/wiki/residenza",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "cittadinanza",
+    "name": "cittadinanza",
+    "ipa": "t͡ʃit.ta.diˈnan.t͡sa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "cittadinanze",
+    "meanings": [
+      "시민권, 국적",
+      "(한 도시의) 시민 전체"
+    ],
+    "note": "ottenere, avere, perdere la cittadinanza처럼 얻다·갖다·잃다와 함께 쓴다(Treccani 예).",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B1",
+    "related": [
+      "straniero"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/cittadinanza/",
+      "https://en.wiktionary.org/wiki/cittadinanza",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "appuntamento",
+    "name": "appuntamento",
+    "ipa": "ap.pun.taˈmen.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "appuntamenti",
+    "meanings": [
+      "약속, 만남",
+      "데이트"
+    ],
+    "note": "Treccani는 fissare, dare, prendere (un) appuntamento(약속을 잡다)를 예로 든다. \"casa d'appuntamenti\"는 매춘 업소를 뜻한다. Treccani 표제어 번호는 appuntamento2다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "sources": [
+      "https://www.treccani.it/vocabolario/appuntamento2/",
+      "https://en.wiktionary.org/wiki/appuntamento",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "identita",
+    "name": "identità",
+    "ipa": "i.den.tiˈta",
+    "pos": "명사",
+    "gender": "여성",
+    "meanings": [
+      "정체성, 동일함",
+      "신원, 어떤 사람이 누구인지"
+    ],
+    "note": "Treccani는 carta d'identità를 시장(시청)이 발급하는 신분증으로 풀이한다. 정체성 위기(crisi d'identità)처럼 심리학 용어로도 쓴다. Wiktionary는 복수형을 적지 않는다. Wiktionary 발음 표기 끝에 별표가 붙어 있어 별표를 뺀 형태를 적었다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "sources": [
+      "https://www.treccani.it/vocabolario/identita/",
+      "https://en.wiktionary.org/wiki/identit%C3%A0",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "soggiorno",
+    "name": "soggiorno",
+    "ipa": "sodˈd͡ʒor.no",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "soggiorni",
+    "meanings": [
+      "체류, 머무름",
+      "거실"
+    ],
+    "note": "Treccani는 permesso di soggiorno를 외국인이 이탈리아에 3개월을 넘어 머물 때 필요한 서류라고 적는다. 거실 뜻은 Treccani의 stanza di soggiorno, Wiktionary의 두 번째 뜻이다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B1",
+    "related": [
+      "permesso",
+      "residenza"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/soggiorno/",
+      "https://en.wiktionary.org/wiki/soggiorno",
+      "https://www.poliziadistato.it/articolo/225",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "permesso",
+    "name": "permesso",
+    "ipa": "perˈmes.so",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "permessi",
+    "meanings": [
+      "허가, 허락",
+      "(휴가·외출 등의) 허가"
+    ],
+    "note": "\"Permesso?\"는 들어가거나 지나가도 되는지 물을 때 쓰는 공손한 말이다(Wiktionary는 감탄사로 적음). 형용사(허용된)로도 쓰며 Treccani 표제어 번호는 permesso2다. permesso di soggiorno는 외국인이 이탈리아에 머물 수 있게 해 주는 체류 허가증으로, 거주지 관할 Questura(경찰서)가 발급한다(Polizia di Stato).",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B1",
+    "related": [
+      "soggiorno"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/permesso2/",
+      "https://en.wiktionary.org/wiki/permesso",
+      "https://www.poliziadistato.it/articolo/225",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "domicilio",
+    "name": "domicilio",
+    "ipa": "do.miˈt͡ʃi.ljo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "domicili",
+    "meanings": [
+      "(법적) 주소지, 생활의 중심지"
+    ],
+    "note": "Treccani는 domicilio를 residenza와 구별한다(생활과 이해관계의 중심지). domicilio fiscale은 납세자가 세무 당국과 상대할 때 갖는 주소지다. Wiktionary는 residenza, indirizzo와 같은 말로도 적는다(사전마다 다름). Treccani는 \"집, 거처\"라는 구체적인 뜻도 적는다(Wiktionary에는 없음).",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "B2",
+    "related": [
+      "residenza"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/domicilio/",
+      "https://en.wiktionary.org/wiki/domicilio",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "codice",
+    "name": "codice",
+    "ipa": "ˈkɔ.di.t͡ʃe",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "codici",
+    "meanings": [
+      "코드, 부호",
+      "필사본 (옛 손글씨 책)"
+    ],
+    "note": "Treccani는 codice fiscale을 세무 당국이 납세자를 구별하는 글자·숫자 조합이라고 적는다. 일상에서 codice만 말하면 흔히 형법전(codice penale)을 뜻한다고 Treccani는 설명한다. 이탈리아 세무청(Agenzia delle Entrate)은 codice fiscale이 공공 기관과의 모든 업무에서 개인을 가리키는 식별 부호이며, 개인의 코드는 16자라고 설명한다. 외국인이 체류 허가를 신청할 때는 Questura가 부여한다고 한다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A1",
+    "related": [
+      "fiscale",
+      "permesso"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/codice/",
+      "https://en.wiktionary.org/wiki/codice",
+      "https://www.agenziaentrate.gov.it/portale/codice-fiscale-e-tessera-sanitaria/che-cos-",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "fiscale",
+    "name": "fiscale",
+    "ipa": "fisˈka.le",
+    "pos": "형용사",
+    "plural": "fiscali",
+    "meanings": [
+      "세금(국고)에 관한, 세무의",
+      "(비유) 엄격한, 가혹한"
+    ],
+    "note": "codice fiscale(납세자 식별 부호), cuneo fiscale, paradiso fiscale 같은 말에 쓴다. 명사로는 옛 말로 검사를 뜻한다(Treccani: 오늘은 pubblico ministero). 남성·여성 형태가 같다.",
+    "topics": [
+      "행정과 서류"
+    ],
+    "level": "A2",
+    "related": [
+      "codice"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/fiscale/",
+      "https://en.wiktionary.org/wiki/fiscale",
+      "https://www.agenziaentrate.gov.it/portale/codice-fiscale-e-tessera-sanitaria/che-cos-",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "casa",
+    "name": "casa",
+    "ipa": "ˈka.za",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "case",
+    "meanings": [
+      "집, 주거",
+      "가족, 가문",
+      "회사, 상점",
+      "(보드게임의) 칸"
+    ],
+    "note": "\"집\"의 뜻일 때는 보통 단수로, 관사 없이 쓴다(Treccani). 발음은 Wiktionary에 ˈka.sa(중·남부 전통형)도 있다. 두 사전 모두 시설·기관·회사를 가리키는 뜻을 따로 적는다.",
+    "topics": [
+      "집"
+    ],
+    "level": "A1",
+    "related": [
+      "camera",
+      "appartamento"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/casa/",
+      "https://en.wiktionary.org/wiki/casa",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "camera",
+    "name": "camera",
+    "ipa": "ˈka.me.ra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "camere",
+    "meanings": [
+      "방",
+      "침실",
+      "의회, 하원 (Camera dei deputati)",
+      "촬영 카메라 (영화·TV)"
+    ],
+    "note": "Treccani는 토스카나에서는 camera가 침실에 한정되고 다른 방은 stanza라고 적는다. 호텔에서는 camera가 더 흔하다.",
+    "topics": [
+      "집"
+    ],
+    "level": "A1",
+    "related": [
+      "stanza",
+      "casa"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/camera/",
+      "https://en.wiktionary.org/wiki/camera",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "stanza",
+    "name": "stanza",
+    "ipa": "ˈstan.t͡sa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "stanze",
+    "meanings": [
+      "방 (건물 안의 한 칸)"
+    ],
+    "note": "Treccani는 stanza가 camera보다 뜻이 일반적이라고 적고, 호텔에서는 더 흔한 camera와 같은 말로 쓴다고 한다. 시의 연(stanza)을 뜻하는 쓰임도 Treccani에 있다.",
+    "topics": [
+      "집"
+    ],
+    "level": "A2",
+    "related": [
+      "camera"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/stanza1/",
+      "https://en.wiktionary.org/wiki/stanza",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "finestra",
+    "name": "finestra",
+    "ipa": "fiˈnɛs.tra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "finestre",
+    "meanings": [
+      "창문, 창"
+    ],
+    "note": "Treccani는 컴퓨터 화면의 창 등 전문 용어 뜻도 적는다. porta finestra(복수 porte-finestre)는 창 기능에 더해 발코니·테라스·정원으로 드나들 수도 있는 창이다(Treccani).",
+    "topics": [
+      "집"
+    ],
+    "level": "A2",
+    "related": [
+      "porta"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/finestra/",
+      "https://en.wiktionary.org/wiki/finestra",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "porta",
+    "name": "porta",
+    "ipa": "ˈpɔr.ta",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "porte",
+    "meanings": [
+      "문",
+      "성문, 도시의 문",
+      "(축구 등) 골대",
+      "(컴퓨터) 포트"
+    ],
+    "note": "Treccani는 큰 건물의 정문에는 portone가 보통이라고 적는다. 골대(porta)는 두 사전 모두 적는다. Treccani는 '골(득점)'의 뜻으로 쓰는 porta만 옛말이라고 한다. Treccani 표제어 번호는 porta1이다.",
+    "topics": [
+      "집"
+    ],
+    "level": "A1",
+    "related": [
+      "finestra"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/porta1/",
+      "https://en.wiktionary.org/wiki/porta",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "cucina",
+    "name": "cucina",
+    "ipa": "kuˈt͡ʃi.na",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "cucine",
+    "meanings": [
+      "부엌, 주방",
+      "요리, 요리법, 음식"
+    ],
+    "note": "Treccani는 가스레인지·전기레인지(cucina a gas, cucina elettrica)와 주방 가구 한 벌도 cucina라고 적는다.",
+    "topics": [
+      "집"
+    ],
+    "level": "B1",
+    "related": [
+      "casa",
+      "camera"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/cucina/",
+      "https://en.wiktionary.org/wiki/cucina",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "bagno",
+    "name": "bagno",
+    "ipa": "ˈbaɲ.ɲo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "bagni",
+    "meanings": [
+      "목욕",
+      "수영, 해수욕",
+      "욕실, 화장실"
+    ],
+    "note": "Treccani는 방 이름으로는 원래 stanza da bagno(목욕하는 방)라고 풀이한다. 옛 강제노역 시설(bagno penale)을 뜻하기도 한다.",
+    "topics": [
+      "집"
+    ],
+    "level": "B1",
+    "related": [
+      "casa",
+      "camera"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/bagno/",
+      "https://en.wiktionary.org/wiki/bagno",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "piano",
+    "name": "piano",
+    "ipa": "ˈpja.no",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "piani",
+    "meanings": [
+      "평면, 면",
+      "(건물의) 층",
+      "계획"
+    ],
+    "note": "primo piano, piano terra 같은 말에 쓴다(Treccani는 영화의 primo piano도 적는다). 이 항목은 명사만 다룬다. 형용사·부사 piano(느린, 천천히)는 Treccani에서 다른 표제어(piano1)다. Wiktionary는 악기 pianoforte의 줄임말 piano도 적는다. 옛 복수형은 pianora다. Treccani 표제어 번호는 piano2다.",
+    "topics": [
+      "집"
+    ],
+    "level": "A1",
+    "related": [
+      "casa"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/piano2/",
+      "https://en.wiktionary.org/wiki/piano",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "appartamento",
+    "name": "appartamento",
+    "ipa": "ap.par.taˈmen.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "appartamenti",
+    "meanings": [
+      "아파트, 한 가족이 사는 여러 방의 집"
+    ],
+    "note": "Treccani는 한 가족의 주거를 이루는 방들의 모음이라고 풀이한다. 광고 문구 \"affittasi / vendesi appartamento\"처럼 쓴다. Treccani 표제어 번호는 appartamento1이다.",
+    "topics": [
+      "집"
+    ],
+    "level": "B2",
+    "related": [
+      "affitto",
+      "casa"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/appartamento1/",
+      "https://en.wiktionary.org/wiki/appartamento",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "affitto",
+    "name": "affitto",
+    "ipa": "afˈfit.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "affitti",
+    "meanings": [
+      "임대, 임차",
+      "임대료, 집세"
+    ],
+    "note": "prendere in affitto는 \"빌리다\", dare in affitto는 \"빌려 주다\"다(Treccani 예).",
+    "topics": [
+      "집",
+      "행정과 서류"
+    ],
+    "level": "C1",
+    "related": [
+      "appartamento"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/affitto/",
+      "https://en.wiktionary.org/wiki/affitto",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "scultura",
+    "name": "scultura",
+    "ipa": "skulˈtu.ra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "sculture",
+    "meanings": [
+      "조각(술)",
+      "조각 작품"
+    ],
+    "note": "Treccani는 scultura greca, gotica, barocca처럼 시대·양식을 붙여 쓴다고 적는다. 생물학(표면 무늬)·지질학에도 쓰이는 뜻이 있다.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "C1",
+    "related": [
+      "statua",
+      "scultore"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/scultura/",
+      "https://en.wiktionary.org/wiki/scultura",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "pittura",
+    "name": "pittura",
+    "ipa": "pitˈtu.ra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "pitture",
+    "meanings": [
+      "회화(예술)",
+      "그림, 회화 작품",
+      "칠하기, 도장"
+    ],
+    "note": "Treccani는 pittura pompeiana, senese처럼 한 시대·유파의 회화 전체도 뜻한다고 적는다. Wiktionary에는 동사 pitturare의 활용형 항목도 있다.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "B2",
+    "related": [
+      "pittore",
+      "quadro"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/pittura/",
+      "https://en.wiktionary.org/wiki/pittura",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "architettura",
+    "name": "architettura",
+    "ipa": "ar.ki.tetˈtu.ra",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "architetture",
+    "meanings": [
+      "건축(술)"
+    ],
+    "note": "Treccani 예: studiare l'architettura di un palazzo. Treccani는 gotica, rinascimentale처럼 시대 양식을 붙여 건축 양식을 가리키는 쓰임도 적는다. 대학 전공을 가리켜 laurea in architettura, facoltà di architettura라고도 한다.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "B1",
+    "related": [
+      "architetto"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/architettura/",
+      "https://en.wiktionary.org/wiki/architettura",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "colonna",
+    "name": "colonna",
+    "ipa": "koˈlon.na",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "colonne",
+    "meanings": [
+      "기둥",
+      "(인쇄의) 단",
+      "행렬, 줄",
+      "체스의 열"
+    ],
+    "note": "Wiktionary에는 발음 koˈlɔn.na도 있다. Treccani 예: le colonne di un tempio(신전의 기둥들). colonna sonora는 영화 음악이다.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "B1",
+    "related": [
+      "architettura"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/colonna/",
+      "https://en.wiktionary.org/wiki/colonna",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "chiesa",
+    "name": "chiesa",
+    "ipa": "ˈkjɛ.za",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "chiese",
+    "meanings": [
+      "교회(당), 성당"
+    ],
+    "note": "Treccani는 대문자 Chiesa가 보통 가톨릭 교회(공동체·조직)를 뜻한다고 적는다. Wiktionary에는 ˈkje.za 발음도 있다.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "architettura"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/chiesa/",
+      "https://en.wiktionary.org/wiki/chiesa",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "secolo",
+    "name": "secolo",
+    "ipa": "ˈsɛ.ko.lo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "secoli",
+    "meanings": [
+      "세기(100년)",
+      "시대",
+      "아주 오랜 시간"
+    ],
+    "note": "세기는 로마 숫자로 쓴다(XX secolo = 20세기). Treccani는 il sec. 13° 또는 XIII가 1201~1300년이라고 적는다. 줄임말은 sec.다.",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "A1",
+    "related": [
+      "medioevo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/secolo/",
+      "https://en.wiktionary.org/wiki/secolo",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "medioevo",
+    "name": "medioevo",
+    "ipa": "ˌmɛ.djoˈɛ.vo",
+    "pos": "명사",
+    "gender": "남성",
+    "meanings": [
+      "중세"
+    ],
+    "note": "Treccani는 단수로만 쓴다고 적고, Wiktionary는 불변이라고 적는다. 대문자 Medioevo로도 자주 쓴다. avere una mentalità da medioevo는 \"시대에 뒤떨어진 사고방식\"이라는 낮춰 부르는 말이다(Treccani).",
+    "topics": [
+      "미술사와 디자인사"
+    ],
+    "level": "C1",
+    "related": [
+      "secolo",
+      "arte"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/medioevo/",
+      "https://en.wiktionary.org/wiki/medioevo",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2026-12-25"
   }
 ]
