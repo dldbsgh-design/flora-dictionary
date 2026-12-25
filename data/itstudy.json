@@ -3425,5 +3425,110 @@
     ],
     "written": "2026-12-23",
     "checked": "2026-12-23"
+  },
+  {
+    "id": "olivetti-valentine-reading",
+    "no": 8,
+    "subject": "이탈리아어 독해",
+    "stage": "입문",
+    "title": "올리베티 발렌타인 — 빨간 타자기 읽기",
+    "version": "TOLD 디자인 2026/27",
+    "needs": ["vespa-piaggio-reading","it-preposizioni"],
+    "sections": [
+      {
+        "heading": "Prima di leggere — 읽기 전에",
+        "blocks": [
+          {"type":"p","text":"이번 지문은 올리베티(Olivetti)의 빨간 타자기 **발렌타인**(Valentine)이에요. 이탈리아어 위키백과와 런던 V&A 박물관은 이 타자기가 1969년에 생산되기 시작했고, 뉴욕 MoMA의 영구 소장품이라고 적어요.","cites":[1,3],"key":true},
+          {"type":"p","text":"아래 지문은 이탈리아어 위키백과, 오메로 박물관, V&A 박물관, 잡지 Domus의 내용을 쉬운 이탈리아어로 다시 쓴 거예요. 동사는 모두 **현재형**이에요. 낱말을 먼저 훑어보고, 이탈리아어로 한 번 읽은 다음 한국어 뜻을 확인하세요.","cites":[1,2,3,4]}
+        ]
+      },
+      {
+        "heading": "Parole nuove — 새 낱말",
+        "blocks": [
+          {"type":"terms","items":[{"it":"macchina da scrivere","ko":"타자기"},{"it":"portatile","ko":"휴대용의, 들고 다닐 수 있는"},{"it":"designer","ko":"디자이너"},{"it":"produzione","ko":"생산, 제작"},{"it":"cominciare (comincia)","ko":"시작하다, 시작되다"},{"it":"macchina","ko":"기계 (이 글에서는 타자기)"},{"it":"corpo","ko":"몸, 몸체"},{"it":"plastica","ko":"플라스틱"},{"it":"leggero","ko":"가벼운"},{"it":"resistente","ko":"튼튼한, 잘 견디는"},{"it":"colore","ko":"색, 색깔"},{"it":"famoso","ko":"유명한"},{"it":"rosso","ko":"빨간색, 빨간"},{"it":"maniglia","ko":"손잡이"},{"it":"custodia","ko":"케이스, 보관함"},{"it":"rivista","ko":"잡지"},{"it":"strumento","ko":"도구"},{"it":"quotidiano","ko":"일상의, 매일의"},{"it":"matita","ko":"연필"},{"it":"successo","ko":"성공"},{"it":"commerciale","ko":"상업적인"},{"it":"diventare (diventa)","ko":"…이 되다"},{"it":"classico","ko":"고전, 고전적인 것"}],"cites":[9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]}
+        ]
+      },
+      {
+        "heading": "Il testo — 지문",
+        "blocks": [
+          {"type":"it","it":"La Valentine è una macchina da scrivere portatile dell'Olivetti.","ko":"발렌타인은 올리베티의 휴대용 타자기예요.","cites":[1,2,4],"key":true},
+          {"type":"it","it":"I designer sono Ettore Sottsass e Perry King.","ko":"디자이너는 에토레 소트사스와 페리 킹이에요.","cites":[1,3,4,5],"key":true},
+          {"type":"it","it":"La produzione comincia nel 1969.","ko":"생산은 1969년에 시작돼요.","cites":[1,3],"key":true},
+          {"type":"it","it":"Il corpo della macchina è di ABS, una plastica leggera e resistente.","ko":"타자기의 몸체는 가볍고 튼튼한 플라스틱인 ABS로 되어 있어요.","cites":[1,2],"key":true},
+          {"type":"it","it":"Il suo colore più famoso è il rosso.","ko":"가장 유명한 색은 빨간색이에요.","cites":[1,2,7],"key":true},
+          {"type":"it","it":"La maniglia è sulla macchina, non sulla custodia.","ko":"손잡이는 케이스가 아니라 타자기에 달려 있어요.","cites":[1,3,4],"key":true},
+          {"type":"it","it":"Secondo la rivista Domus, la macchina da scrivere portatile è uno strumento quotidiano, come una matita.","ko":"잡지 Domus에 따르면, 휴대용 타자기는 연필 같은 일상의 도구예요.","cites":[4]},
+          {"type":"it","it":"Secondo il Victoria and Albert Museum, la Valentine non è un successo commerciale, ma diventa un classico del design.","ko":"빅토리아 앨버트 박물관에 따르면, 발렌타인은 상업적으로 성공하지 못하지만 디자인의 고전이 돼요.","cites":[3]},
+          {"type":"it","it":"Oggi la Valentine è nelle collezioni del MoMA di New York e del Victoria and Albert Museum di Londra.","ko":"지금 발렌타인은 뉴욕 MoMA와 런던 빅토리아 앨버트 박물관의 소장품이에요.","cites":[3,6],"key":true}
+        ]
+      },
+      {
+        "heading": "Note sul testo — 지문 더 알기",
+        "blocks": [
+          {"type":"p","text":"**1968년과 1969년**이 자료에 함께 나와요. 이탈리아어 위키백과와 Finestre sull'Arte는 1968년에 디자인하고 1969년에 생산했다고 적어요. 그래서 지문에는 \"La **produzione** comincia nel 1969\"라고 썼어요.","cites":[1,7],"key":true},
+          {"type":"p","text":"**콤파소 도로를 받았을까요?** 자료가 서로 달라요. 오메로 박물관은 발렌타인이 1970년 콤파소 도로를 받았다고 적어요. 그런데 상을 주는 협회 ADI의 1970년 심사평 문서에는 발렌타인이 없고, 다른 기계인 전기 덧셈기 'MC 19'가 있어요. 그래서 지문에는 상 이야기를 넣지 않았어요.","cites":[2,8]},
+          {"type":"p","text":"Domus는 **케이스**를 양동이(bucket)라고 불러요. 타자기를 그 안에 넣고, 타자기에 달린 손잡이를 잡아 케이스째 들고 다닌다고 설명해요. V&A는 케이스 입구 양쪽의 검은 고무 조각이 타자기를 고정한다고 적어요.","cites":[3,4]},
+          {"type":"p","text":"**빨간색만 있는 것은 아니에요.** 오메로 박물관은 나중에 다른 색으로도 만들었다고 적고, 이탈리아어 위키백과는 흰색, 파란색, 초록색을 들어요.","cites":[1,2]},
+          {"type":"p","text":"지문의 **dell'**와 **sulla**를 보세요. dell' = di + l'(…의), sulla = su + la(…위에)처럼 전치사와 정관사가 하나로 붙은 말이에요. \"dell'Olivetti\"(올리베티의), \"sulla macchina\"(타자기에)처럼 써요.","cites":[32,33]}
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {"type":"p","text":"실제 시험처럼 **지문에 적힌 내용만으로** 답을 고르세요. 문제와 보기는 이탈리아어예요. 문제와 보기에 나오는 새 낱말은 바로 아래에 있어요.","cites":[1,3]},
+          {"type":"terms","items":[{"it":"materiale","ko":"재료"},{"it":"metallo","ko":"금속"},{"it":"libro","ko":"책"},{"it":"quadro","ko":"그림"},{"it":"valigia","ko":"여행 가방"},{"it":"verde","ko":"초록색, 초록색의"},{"it":"frase","ko":"문장"},{"it":"vero (vera)","ko":"참인, 맞는"}],"cites":[34,35,36,37,38,39,40,41]},
+          {"type":"quiz","lang":"it","q":"In che anno comincia la produzione della Valentine?","choices":["Nel 1946","Nel 1954","Nel 1969","Nel 1981","Nel 2007"],"answer":3,"explain":"셋째 문장 \"La produzione comincia **nel 1969**.\"에 답이 있어요.","cites":[1,3]},
+          {"type":"quiz","lang":"it","q":"Di che materiale è il corpo della Valentine?","choices":["Di legno","Di vetro","Di carta","Di plastica","Di metallo"],"answer":4,"explain":"넷째 문장 \"Il corpo della macchina è di ABS, **una plastica** leggera e resistente.\"에 답이 있어요. (안쪽의 기계 장치는 강철이지만, 문제는 몸체를 물어요.)","cites":[1,2]},
+          {"type":"quiz","lang":"it","q":"Secondo la rivista Domus, la macchina da scrivere portatile è come…","choices":["un libro","una matita","un quadro","una valigia","un museo"],"answer":2,"explain":"일곱째 문장 \"…è uno strumento quotidiano, **come una matita**.\"에 답이 있어요.","cites":[4]},
+          {"type":"quiz","lang":"it","q":"Che cosa dice il Victoria and Albert Museum della Valentine?","choices":["È un grande successo commerciale.","È una rivista di design.","È un museo di Londra.","Non è un classico del design.","Non è un successo commerciale."],"answer":5,"explain":"여덟째 문장 \"…la Valentine **non è un successo commerciale**, ma diventa un classico del design.\"에 답이 있어요. 뒷부분에서 디자인의 고전이 된다고 하니 D는 틀려요.","cites":[3]},
+          {"type":"quiz","lang":"it","q":"Secondo il testo, quale frase è vera?","choices":["La maniglia è sulla macchina.","Il colore più famoso è il verde.","La Valentine è solo al MoMA di New York.","Ettore Sottsass è una rivista.","La custodia è una matita."],"answer":1,"explain":"여섯째 문장 \"**La maniglia è sulla macchina**, non sulla custodia.\" 때문에 A가 맞아요. 가장 유명한 색은 빨간색이고(다섯째 문장), 런던 박물관에도 있고(아홉째 문장), 소트사스는 디자이너예요(둘째 문장).","cites":[1,3,4]}
+        ]
+      }
+    ],
+    "sources": [
+      {"n":1,"url":"https://it.wikipedia.org/wiki/Olivetti_Valentine","title":"Wikipedia (it) — Olivetti Valentine"},
+      {"n":2,"url":"https://museoomero.it/opere/valentine/","title":"Museo Tattile Statale Omero — Valentine"},
+      {"n":3,"url":"https://collections.vam.ac.uk/item/O146042","title":"Victoria and Albert Museum — Valentine (typewriter)"},
+      {"n":4,"url":"https://www.domusweb.it/en/from-the-archive/2011/08/25/red-valentine.amp.html","title":"Domus — Red Valentine (Domus 475, 1969)"},
+      {"n":5,"url":"https://collections.lacma.org/object/65184","title":"LACMA Collections — 'Valentine' Portable Typewriter"},
+      {"n":6,"url":"https://en.wikipedia.org/wiki/Olivetti_Valentine","title":"Wikipedia (en) — Olivetti Valentine"},
+      {"n":7,"url":"https://www.finestresullarte.info/opere-e-artisti/valentine-macchina-da-scrivere-olivetti-ettore-sottsass-perry-king-macchia-rossa","title":"Finestre sull'Arte — la macchina per scrivere Valentine di Olivetti (2024)"},
+      {"n":8,"url":"https://www.adi-design.org/upl/CdO_STORICO/CdO%20storico%20MOTIVAZIONI/Motivazioni_1970.pdf","title":"ADI — Premio Compasso d'Oro 1970, Motivazioni della giuria (PDF)"},
+      {"n":9,"url":"https://en.wiktionary.org/wiki/macchina_da_scrivere","title":"Wiktionary — macchina da scrivere"},
+      {"n":10,"url":"https://en.wiktionary.org/wiki/portatile","title":"Wiktionary — portatile"},
+      {"n":11,"url":"https://en.wiktionary.org/wiki/designer","title":"Wiktionary — designer"},
+      {"n":12,"url":"https://en.wiktionary.org/wiki/produzione","title":"Wiktionary — produzione"},
+      {"n":13,"url":"https://en.wiktionary.org/wiki/cominciare","title":"Wiktionary — cominciare"},
+      {"n":14,"url":"https://en.wiktionary.org/wiki/macchina","title":"Wiktionary — macchina"},
+      {"n":15,"url":"https://en.wiktionary.org/wiki/corpo","title":"Wiktionary — corpo"},
+      {"n":16,"url":"https://en.wiktionary.org/wiki/plastica","title":"Wiktionary — plastica"},
+      {"n":17,"url":"https://en.wiktionary.org/wiki/leggero","title":"Wiktionary — leggero"},
+      {"n":18,"url":"https://en.wiktionary.org/wiki/resistente","title":"Wiktionary — resistente"},
+      {"n":19,"url":"https://en.wiktionary.org/wiki/colore","title":"Wiktionary — colore"},
+      {"n":20,"url":"https://en.wiktionary.org/wiki/famoso","title":"Wiktionary — famoso"},
+      {"n":21,"url":"https://en.wiktionary.org/wiki/rosso","title":"Wiktionary — rosso"},
+      {"n":22,"url":"https://en.wiktionary.org/wiki/maniglia","title":"Wiktionary — maniglia"},
+      {"n":23,"url":"https://en.wiktionary.org/wiki/custodia","title":"Wiktionary — custodia"},
+      {"n":24,"url":"https://en.wiktionary.org/wiki/rivista","title":"Wiktionary — rivista"},
+      {"n":25,"url":"https://en.wiktionary.org/wiki/strumento","title":"Wiktionary — strumento"},
+      {"n":26,"url":"https://en.wiktionary.org/wiki/quotidiano","title":"Wiktionary — quotidiano"},
+      {"n":27,"url":"https://en.wiktionary.org/wiki/matita","title":"Wiktionary — matita"},
+      {"n":28,"url":"https://en.wiktionary.org/wiki/successo","title":"Wiktionary — successo"},
+      {"n":29,"url":"https://en.wiktionary.org/wiki/commerciale","title":"Wiktionary — commerciale"},
+      {"n":30,"url":"https://en.wiktionary.org/wiki/diventare","title":"Wiktionary — diventare"},
+      {"n":31,"url":"https://en.wiktionary.org/wiki/classico","title":"Wiktionary — classico"},
+      {"n":32,"url":"https://en.wiktionary.org/wiki/dell%27","title":"Wiktionary — dell'"},
+      {"n":33,"url":"https://en.wiktionary.org/wiki/sulla","title":"Wiktionary — sulla"},
+      {"n":34,"url":"https://en.wiktionary.org/wiki/materiale","title":"Wiktionary — materiale"},
+      {"n":35,"url":"https://en.wiktionary.org/wiki/metallo","title":"Wiktionary — metallo"},
+      {"n":36,"url":"https://en.wiktionary.org/wiki/libro","title":"Wiktionary — libro"},
+      {"n":37,"url":"https://en.wiktionary.org/wiki/quadro","title":"Wiktionary — quadro"},
+      {"n":38,"url":"https://en.wiktionary.org/wiki/valigia","title":"Wiktionary — valigia"},
+      {"n":39,"url":"https://en.wiktionary.org/wiki/verde","title":"Wiktionary — verde"},
+      {"n":40,"url":"https://en.wiktionary.org/wiki/frase","title":"Wiktionary — frase"},
+      {"n":41,"url":"https://en.wiktionary.org/wiki/vero","title":"Wiktionary — vero"}
+    ],
+    "written": "2026-12-25",
+    "checked": "2026-12-25"
   }
 ]
