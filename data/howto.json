@@ -2291,5 +2291,362 @@
     ],
     "written": "2026-12-19",
     "checked": "2026-12-19"
+  },
+  {
+    "id": "cadcraft-precise-drawing",
+    "no": 2,
+    "subject": "캐드",
+    "stage": "입문",
+    "title": "정확하게 그리고 고치기: 좌표, 스냅, 선택, 수정",
+    "version": "CADCraft 0.22.1 (2026년 12월 17일 GitHub 공개, 개발 중인 버전)",
+    "needs": [
+      "cadcraft-interface"
+    ],
+    "sections": [
+      {
+        "heading": "이 글이 기준으로 삼은 버전",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              9,
+              10
+            ],
+            "text": "이 글은 **CADCraft 0.22.1**을 기준으로 썼어요. GitHub 릴리스 기록에 따르면 이 버전은 2026년 12월 17일에 공개됐고, ArtCraft의 CADCraft 소개 페이지는 여전히 '개발 중'(In development)이라고 적고 있어요. 1강(0.20.1)보다 새 버전이라 화면 설명이 조금 다를 수 있어요. 메뉴와 단추 이름은 공식 자료에 적힌 그대로 영어로 적었어요."
+          }
+        ]
+      },
+      {
+        "heading": "좌표로 점을 정확하게 찍기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              5,
+              2
+            ],
+            "text": "CAD에서는 점을 클릭하는 대신 좌표를 입력해서 점을 정확하게 정할 수 있어요. Autodesk 도움말에 따르면 2D에서는 평면 위의 점을 정하고, X 값은 가로 거리, Y 값은 세로 거리를 뜻하며, (0,0)인 **원점**에서 두 축이 만나요. 좌표와 거리는 늘 '단위'로 재고, 이 단위가 밀리미터인지 인치인지는 도면을 시작하기 전에 사용자가 정한다고 해요. CADCraft는 새 도면이 인치 단위로 시작하니, 밀리미터로 쓰고 싶다면 1강에서 본 `New (metric)`을 고르면 돼요."
+          },
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              3,
+              5
+            ],
+            "text": "점을 입력하는 방법은 크게 네 가지예요. Craft Wiki의 표는 이렇게 설명해요. `3,4`는 X가 3, Y가 4인 점이에요. `@10,0`은 **마지막으로 찍은 점**에서 X 방향으로 10만큼 떨어진 점이에요. `@5<45`는 마지막 점에서 45도 방향으로 5만큼 떨어진 점이고, 그냥 `10`만 입력하면 커서가 가리키는 방향으로 10만큼 떨어진 점이 돼요. 이 마지막 방법을 **직접 거리 입력**(direct distance entry)이라고 불러요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              5,
+              6,
+              1
+            ],
+            "text": "Autodesk 도움말은 이 방식들에 이름을 붙여 줘요. 원점(0,0)을 기준으로 잰 좌표가 **절대 좌표**이고, 마지막으로 정한 점을 기준으로 잰 좌표가 **상대 좌표**예요. 상대 좌표는 값 앞에 `@`를 붙이고, **극좌표**는 거리와 각도를 `<` 기호로 나누어 적는 방식이에요. 예를 들어 `@1<45`는 마지막 점에서 1만큼, X축에서 45도 방향으로 떨어진 점이에요. 같은 도움말은 AutoCAD에서 각도가 기본으로 반시계 방향으로 커진다고 적고 있어요. CADCraft 자료에는 각도의 방향을 따로 설명한 곳이 아직 없어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              2,
+              3
+            ],
+            "text": "Craft Wiki의 시작 안내 예시 `line 0,0 @10,0 @0,5 c`를 이제 좌표로 읽어 볼 수 있어요. 첫 점은 (0,0)이고, 둘째 점은 거기서 오른쪽으로 10만큼 간 곳이에요. 셋째 점은 둘째 점에서 위로 5만큼 간 곳이라서 절대 좌표로 (10,5)가 돼요. 마지막 `c`는 마지막 점에서 첫 점으로 선을 이어 도형을 닫아요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              3,
+              4
+            ],
+            "text": "GitHub 설명서의 기능 표는 명령줄이 `@dx,dy`, `@d<a`, `#x,y` 같은 입력을 받는다고 적고 있어요. 이 가운데 `#x,y`에 대해 UI 비교표는 CADCraft에서 `#`가 절대 좌표와 같다고 적고 있고, 그 까닭은 UCS가 없기 때문이라고 해요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              5
+            ],
+            "text": "좌표는 모눈종이의 칸 번호 같아요. 원점에서 센 번호가 절대 좌표이고, '방금 찍은 점에서 몇 칸 더'라고 말하는 것이 상대 좌표예요."
+          }
+        ]
+      },
+      {
+        "heading": "제도 보조 기능 켜고 끄기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "Craft Wiki에 따르면 정확하게 그리도록 돕는 기능들이 상태 표시줄에 있고, 각각 기능 키가 하나씩 있어요. 아래 키는 모두 Craft Wiki의 표에서 가져왔어요."
+          },
+          {
+            "type": "shortcut",
+            "keys": "F3",
+            "text": "오브젝트 스냅 켜고 끄기",
+            "cites": [
+              1,
+              4
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "F7",
+            "text": "격자(Grid) 켜고 끄기",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "F8",
+            "text": "Ortho 켜고 끄기: 선이 가로나 세로로만 그려져요",
+            "cites": [
+              1,
+              4
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "F9",
+            "text": "격자 스냅(Grid snap) 켜고 끄기",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "F10",
+            "text": "극좌표 추적(Polar tracking) 켜고 끄기",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "F11",
+            "text": "오브젝트 스냅 추적(Object snap tracking) 켜고 끄기",
+            "cites": [
+              1,
+              4
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "F12",
+            "text": "커서 옆 동적 입력(Dynamic input) 켜고 끄기",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              4
+            ],
+            "text": "GitHub의 UI 비교표에 따르면 Ortho는 Shift 키를 누르고 있는 동안에는 켜져 있으면 꺼지고, 꺼져 있으면 켜져요."
+          }
+        ]
+      },
+      {
+        "heading": "오브젝트 스냅: 도형의 정확한 자리 집기",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              7,
+              1,
+              3
+            ],
+            "text": "**오브젝트 스냅**(object snap)은 점을 물어볼 때 이미 있는 도형 위의 정확한 자리를 고르게 해 주는 기능이에요. Autodesk 도움말은 원의 중심에서 다른 선의 중점까지 선을 긋는 것을 예로 들어요. CADCraft는 끝점, 중점, 중심, 교차점, 접점, 수직점 같은 스냅을 지원하고, Craft Wiki에 따르면 어떤 스냅을 켤지는 `Tools > Drafting Settings…`에서 골라요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              7,
+              4
+            ],
+            "text": "Autodesk 도움말에 따르면 AutoCAD에서 오브젝트 스냅은 점을 물어볼 때만 작동하고, 스냅 자리 위에 커서를 가져가면 표시와 설명이 나타나서 어떤 스냅이 잡혔는지 알려 줘요. GitHub의 UI 비교표에 따르면 CADCraft도 스냅 종류마다 표시를 그리고 이름 라벨을 보여 줘요."
+          },
+          {
+            "type": "analogy",
+            "cites": [
+              7
+            ],
+            "text": "눈대중으로 점을 찍는 대신, 도형의 끝이나 가운데처럼 정해진 자리를 정확히 집어 주는 기능이라고 생각하면 돼요."
+          }
+        ]
+      },
+      {
+        "heading": "오브젝트 선택하기",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              8,
+              4
+            ],
+            "text": "Craft Wiki에 따르면 먼저 오브젝트를 선택하고 명령을 시작해도 되고, 명령을 시작한 뒤 물을 때 선택해도 돼요. 사각형을 끌어서 여러 개를 한꺼번에 고를 수도 있는데, 끄는 방향에 따라 결과가 달라요. 왼쪽에서 오른쪽으로 끌면 **윈도 선택**(window)이라서 사각형 안에 **완전히 들어온** 오브젝트만 선택돼요. 오른쪽에서 왼쪽으로 끌면 **크로싱 선택**(crossing)이라서 사각형에 **걸쳐진** 오브젝트까지 함께 선택돼요. Autodesk 도움말의 SELECT 명령 설명도 같은 규칙을 적고 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              8,
+              4
+            ],
+            "text": "Autodesk 도움말에 따르면 크로싱 선택은 점선이나 다른 강조로 표시돼서 윈도 선택과 구별돼요. GitHub의 UI 비교표도 CADCraft가 두 선택 사각형을 색과 점선으로 구분해 그린다고 적고 있어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "화면에서 끌기가 불편하면 Craft Wiki가 안내하는 방법이 있어요. `Tools > Options…`의 `Selection` 탭에서 `Select using two clicks only`를 켜면, 끄는 대신 클릭 한 번씩으로 사각형의 두 모서리를 정할 수 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "수정 도구와 첫 번째 Offset",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1,
+              2
+            ],
+            "text": "Craft Wiki에 따르면 `Modify` 메뉴에는 Move, Copy, Rotate, Scale, Mirror, Stretch, Offset, Trim, Extend, Fillet, Chamfer, Break, Join, Explode, Array 등이 있어요. 명령줄에 이름이나 줄임말을 입력해도 되는데, 줄임말의 예로 Craft Wiki의 시작 안내는 OFFSET은 `o`, TRIM은 `tr`을 들어요."
+          },
+          {
+            "type": "p",
+            "cites": [
+              2
+            ],
+            "text": "Craft Wiki의 시작 안내는 Offset을 이렇게 연습해 보라고 해요. 1강에서 `circle 5,2 1`로 그린 원이 화면에 있다면 아래 순서로 따라 해 보세요."
+          },
+          {
+            "type": "steps",
+            "key": true,
+            "cites": [
+              2,
+              3
+            ],
+            "items": [
+              "명령줄에 `offset 0.25`를 입력하고 Enter 키를 누릅니다.",
+              "원을 클릭합니다.",
+              "원의 바깥쪽을 클릭합니다. 원보다 0.25만큼 큰 두 번째 원이 그려집니다."
+            ]
+          },
+          {
+            "type": "p",
+            "cites": [
+              3
+            ],
+            "text": "GitHub 설명서는 같은 예시를 '`offset 0.25`를 입력한 다음 원과 한쪽 면을 고른다'라고 적고 있어요. 안쪽을 클릭하면 어떻게 되는지는 공식 자료에 아직 설명이 없어요."
+          }
+        ]
+      },
+      {
+        "heading": "그립으로 바로 고치기",
+        "blocks": [
+          {
+            "type": "p",
+            "key": true,
+            "cites": [
+              1,
+              3
+            ],
+            "text": "Craft Wiki에 따르면 선택한 오브젝트의 **그립**(grip)을 클릭하면 그 그립이 '뜨거운' 상태(hot)가 되고, 그다음 마우스를 움직여 고칠 수 있어요. 이때 Space 키나 Enter 키를 누를 때마다 STRETCH, MOVE, ROTATE, SCALE, MIRROR 방식이 차례로 바뀌어요. GitHub 설명서도 hot grip에서 Space로 Stretch, Move, Rotate, Scale, Mirror를 돌려 쓴다고 적고 있어요."
+          }
+        ]
+      },
+      {
+        "heading": "실수했을 때 되돌리기",
+        "blocks": [
+          {
+            "type": "p",
+            "cites": [
+              1
+            ],
+            "text": "Craft Wiki의 키보드 단축키 표에 따르면 Mac에서는 Ctrl 대신 Command를 써요."
+          },
+          {
+            "type": "shortcut",
+            "keys": "Ctrl+Z",
+            "mac": "Cmd+Z",
+            "text": "실행 취소(Undo)",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "shortcut",
+            "keys": "Ctrl+Y 또는 Ctrl+Shift+Z",
+            "mac": "Cmd+Y 또는 Cmd+Shift+Z",
+            "text": "다시 실행(Redo)",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://craft.wiki/apps/cadcraft/workflows/",
+        "title": "Craft Wiki — CADCraft: Workflows"
+      },
+      {
+        "n": 2,
+        "url": "https://craft.wiki/apps/cadcraft/getting-started/",
+        "title": "Craft Wiki — CADCraft: Getting started"
+      },
+      {
+        "n": 3,
+        "url": "https://github.com/storytold/cadcraft/blob/v0.22.1/README.md",
+        "title": "CADCraft GitHub — README (v0.22.1)"
+      },
+      {
+        "n": 4,
+        "url": "https://github.com/storytold/cadcraft/blob/v0.22.1/docs/ui-parity.md",
+        "title": "CADCraft GitHub — UI parity (v0.22.1)"
+      },
+      {
+        "n": 5,
+        "url": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-LT/files/GUID-0A0135DB-3216-482B-81DD-74E6DB8CA3E3.htm",
+        "title": "Autodesk 도움말 — About Coordinate Entry (AutoCAD LT 2025)"
+      },
+      {
+        "n": 6,
+        "url": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-LT/files/GUID-58C1D97C-A9B3-4C3C-AC1B-95BE3DF2EDB9.htm",
+        "title": "Autodesk 도움말 — About Entering 2D Polar Coordinates (AutoCAD LT 2025)"
+      },
+      {
+        "n": 7,
+        "url": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-LT/files/GUID-8F5E5431-9EFB-414E-BC6D-2C65EFB2DAC3.htm",
+        "title": "Autodesk 도움말 — About Using Object Snaps (AutoCAD LT 2025)"
+      },
+      {
+        "n": 8,
+        "url": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-LT/files/GUID-0DD5DA73-9DC5-4424-8FED-7BBE3BE52A4D.htm",
+        "title": "Autodesk 도움말 — SELECT (Command) (AutoCAD LT 2025)"
+      },
+      {
+        "n": 9,
+        "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1",
+        "title": "CADCraft GitHub — Release v0.22.1"
+      },
+      {
+        "n": 10,
+        "url": "https://getartcraft.com/apps/cadcraft",
+        "title": "ArtCraft — CADCraft 소개 페이지"
+      }
+    ],
+    "written": "2026-12-26",
+    "checked": "2026-12-26"
   }
 ]
