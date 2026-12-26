@@ -20356,5 +20356,809 @@
     ],
     "written": "2026-12-24",
     "checked": "2026-12-24"
+  },
+  {
+    "id": "art-primo-rinascimento",
+    "no": 13,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "초기 르네상스 미술 — Rinascimento, Brunelleschi, prospettiva, Masaccio, Donatello, Botticelli",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "art-gotico",
+      "art-roma"
+    ],
+    "sections": [
+      {
+        "heading": "Che cos'è il Rinascimento — 르네상스란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "앞 글의 고딕 다음 차례는 **르네상스**(Rinascimento)예요. 트레카니 백과사전은 르네상스가 **14세기 중반** 무렵 이탈리아에서 시작해 다음 세기에 자리 잡았고, 대략 **16세기 말**까지 이어졌다고 봐요. 이탈리아어 위키백과도 14세기 중반부터 16세기 말까지로 적었어요. 다만 두 자료 모두 학자나 분야에 따라 시작과 끝을 다르게 잡는다고 덧붙여요. 트레카니 사전(낱말 사전)은 끝을 16세기 중반으로 봐요.",
+            "cites": [
+              1,
+              3,
+              27
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "미술만 따로 보면, 이탈리아어 위키백과는 르네상스 미술이 **15세기 초 피렌체**(Firenze)에서 자라나 이탈리아 다른 곳과 유럽으로 퍼졌다고 설명해요. 트레카니 어린이 백과사전도 15세기에 이 변화가 일어났고 첫 거장들이 피렌체 사람이었다고 적었어요.",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'arte del Rinascimento nasce a Firenze all'inizio del Quattrocento.",
+            "ko": "르네상스 미술은 15세기 초 피렌체에서 생겨나요.",
+            "cites": [
+              2,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어의 **Quattrocento**는 \"400\"이라는 말이지만, 미술사에서는 **1400년대, 곧 15세기**를 가리켜요. 트레카니 어린이 백과사전도 \"15° secolo\"와 \"Quattrocento\"를 같은 시대의 이름으로 써요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Rinascimento는 **rinascere**(다시 태어나다)에서 온 말이에요(트레카니 사전). 트레카니 어린이 백과사전에 따르면, 당시 사람들은 고대 미술의 황금기가 지난 뒤 중세에 미술이 스러졌다가 15세기 초에 **다시 피어났다**고 생각했어요. 그래서 고대 미술이 모든 미술가가 공부하는 **완벽함의 본보기**가 되었어요.",
+            "cites": [
+              4,
+              27
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Gli artisti studiano l'arte antica come modello.",
+            "ko": "미술가들은 고대 미술을 본보기로 공부해요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "그 바탕에는 고대 그리스·로마의 글을 새롭게 읽는 **인문주의**(Umanesimo)가 있었어요. 이탈리아어 위키백과는 르네상스가 14세기에 문학에서 **페트라르카**(Petrarca) 덕분에 시작된 인문주의의 생각을 키워, 미술과 철학에까지 영향을 주었다고 설명해요. 트레카니 사전도 인문주의의 특징으로 고대 라틴어·그리스어 글을 새롭게 읽은 것과 고대의 건축·조각·그림을 새롭게 보고 본받은 것을 들어요.",
+            "cites": [
+              1,
+              28
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 어린이 백과사전에 따르면 15세기 미술의 큰 주제는 **사람**과 **사람을 둘러싼 공간**이었어요. 그래서 몸을 바르게 나타내는 **해부학**(anatomia)과 공간을 바르게 나타내는 **원근법**(prospettiva)으로 차츰 나아갔어요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "첫 거장은 세 사람이에요. 건축의 **브루넬레스키**(Brunelleschi), 조각의 **도나텔로**(Donatello), 그림의 **마사초**(Masaccio)예요. 트레카니 어린이 백과사전은 이 셋이 서로를 보며 세 미술의 언어를 바꿨다고 적었고, 이탈리아어 위키백과는 이들을 피렌체 르네상스의 **세 아버지**라고 불러요.",
+            "cites": [
+              4,
+              19
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "I tre padri del Rinascimento fiorentino sono Brunelleschi, Donatello e Masaccio.",
+            "ko": "피렌체 르네상스의 세 아버지는 브루넬레스키, 도나텔로, 마사초예요.",
+            "cites": [
+              4,
+              19
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "유네스코 이탈리아 위원회 누리집은 피렌체를 **\"이탈리아 르네상스의 요람\"**(culla del Rinascimento italiano)이라고 소개하며, 이 세 사람과 미켈란젤로, 레오나르도 다 빈치를 함께 들어요.",
+            "cites": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Brunelleschi e la cupola — 브루넬레스키와 큰 돔",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**필리포 브루넬레스키**(Filippo Brunelleschi)는 **1377년** 피렌체에서 태어나 **1446년** 피렌체에서 죽은 건축가이자 조각가예요. 트레카니 백과사전에 따르면 처음에는 금세공사와 조각가로 일했고, 1401년 피렌체 세례당 문을 위한 공모에 나갔지만 **기베르티**(Ghiberti)가 이겼어요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "그의 대표작은 피렌체 대성당 **산타 마리아 델 피오레**(Santa Maria del Fiore)의 **돔**(cupola)이에요. 1418년에 공모가 열렸고, 공사는 **1420년 8월 7일**에 시작했어요. 이탈리아어 위키백과에 따르면 돔은 꼭대기의 등탑 자리만 남기고 **1436년**에 다 올라갔어요.",
+            "cites": [
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La costruzione della cupola di Santa Maria del Fiore è iniziata nel 1420.",
+            "ko": "산타 마리아 델 피오레의 돔은 1420년에 짓기 시작했어요.",
+            "cites": [
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 돔은 당시 세계에서 가장 컸고, 지금도 **벽돌이나 돌로 쌓은 돔(cupola in muratura) 가운데 세계에서 가장 커요**. 지름은 안쪽 돔이 **45.5m**, 바깥쪽 돔이 **54.8m**예요.",
+            "cites": [
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "È la più grande cupola in muratura del mondo.",
+            "ko": "세계에서 가장 큰 조적식(쌓아 만든) 돔이에요.",
+            "cites": [
+              6,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "너무 커서 나무로 만든 받침틀(centine)을 받치고 쌓는 보통 방법을 쓸 수 없었어요. 브루넬레스키는 돔을 **안팎 두 겹**(due calotte)으로 만들고, 벽돌을 **물고기 뼈 무늬**(a spina di pesce)로 놓았어요. 트레카니 백과사전에 따르면 이 벽돌 놓기 덕분에 돔은 **받침틀 없이 스스로 버티며** 올라갈 수 있었어요.",
+            "cites": [
+              6,
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 백과사전에 따르면 돔에는 돌로 된 갈빗대(costoloni)가 24개 있고, 그 가운데 **8개**가 밖에서 보여요. 꼭대기는 **등탑**(lanterna)으로 끝나요. 이탈리아어 위키백과에 따르면 등탑은 브루넬레스키가 죽은 뒤인 **1461년**에 완성되었어요.",
+            "cites": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La prospettiva — 원근법",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**원근법**(prospettiva)은 트레카니 백과사전에 따르면 평평한 면 위에서 **세 번째 차원, 곧 깊이**가 느껴지도록 물체를 나타내는 방법이에요. 앞 글의 조토도 공간을 그럴듯하게 그렸지만, 같은 사전은 아직 **하나로 통일된 공간**은 아니었다고 설명해요.",
+            "cites": [
+              9
+            ]
+          },
+          {
+            "type": "p",
+            "text": "같은 사전에 따르면 **중심 원근법**(prospettiva centrale)은 15세기 초 피렌체에서 **브루넬레스키**가 결정적으로 되살렸어요. 그는 피렌체의 세례당과 베키오 궁을 그린 **작은 판 두 점**(due tavolette)으로 이 방법을 보여 주었는데, 두 판 모두 지금은 없어졌어요. 이탈리아어 위키백과도 두 판이 없어졌고 글로만 전해진다고 적었어요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Brunelleschi ha dimostrato la prospettiva con due tavolette, oggi perdute.",
+            "ko": "브루넬레스키는 지금은 없어진 작은 판 두 점으로 원근법을 보여 주었어요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "원근법의 핵심은 **소실점**(punto di fuga)이에요. 이탈리아어 위키백과는 소실점을 \"나란한 선들이 모이는 것처럼 보이는 점\"으로 풀고, 트레카니 어린이 백과사전은 물체가 **하나의 소실점**을 향해 점점 작아지는 원리라고 설명해요.",
+            "cites": [
+              4,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nella prospettiva le linee parallele sembrano convergere verso il punto di fuga.",
+            "ko": "원근법에서 나란한 선들은 소실점을 향해 모이는 것처럼 보여요.",
+            "cites": [
+              13
+            ]
+          },
+          {
+            "type": "analogy",
+            "text": "곧게 뻗은 기찻길을 가운데 서서 바라보면 두 레일이 멀리서 한 점으로 만나는 것처럼 보여요. 레일은 실제로는 끝까지 나란하지만요. 그 \"만나는 것처럼 보이는 점\"이 그림에서 소실점이에요.",
+            "cites": [
+              13,
+              14
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이 방법을 글로 정리한 사람은 **레온 바티스타 알베르티**(Leon Battista Alberti, 1404~1472)예요. 그의 「**회화론**」(De pictura)은 **1435년**에 라틴어로 쓰였고 이탈리아어판도 나왔으며, **브루넬레스키에게** 바쳐졌어요. 트레카니 백과사전은 이 책이 알려진 것 가운데 원근법을 **처음으로 짜임새 있게** 다룬 글이라고 적었어요. 이탈리아어판의 해는 트레카니 백과사전의 「원근법」 항목과 이탈리아어 위키백과가 모두 1436년으로 적었어요.",
+            "cites": [
+              9,
+              11,
+              12
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Masaccio — 마사초",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**마사초**(Masaccio)는 **1401년** 지금의 산 조반니 발다르노에서 태어나 **1428년** 로마에서 죽은 화가예요. 겨우 스물여섯 살이었어요. 마사초는 별명이고, 트레카니 백과사전은 그가 15세기부터 브루넬레스키, 도나텔로와 나란히 그림에서 **새 미술을 연 사람**으로 꼽혔다고 적었어요.",
+            "cites": [
+              15,
+              16,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "피렌체 산타 마리아 노벨라 성당의 프레스코화 「**성 삼위일체**」(Trinità)는 원근법을 쓴 그림의 대표예요. 트레카니 백과사전은 보통 **1427년**으로 보고, 이탈리아어 위키백과는 **1425~1427년** 사이로 적었어요. 이탈리아어 위키백과에 따르면 그림 속 **반원통 천장**(volta a botte) 때문에 벽 너머에 진짜 예배당이 열려 있는 듯한 착각이 들어요.",
+            "cites": [
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Trinità di Masaccio si trova nella basilica di Santa Maria Novella a Firenze.",
+            "ko": "마사초의 「성 삼위일체」는 피렌체 산타 마리아 노벨라 성당에 있어요.",
+            "cites": [
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이 그림의 소실점은 아주 낮아서 **보는 사람의 눈높이**에 있어요. 그래서 그림 속 공간과 실제 공간이 이어진 것처럼 느껴져요.",
+            "cites": [
+              16
+            ]
+          },
+          {
+            "type": "p",
+            "text": "또 다른 대표작은 산타 마리아 델 카르미네 성당의 **브란카치 예배당**(Cappella Brancacci) 프레스코화예요. **1424년** 무렵 **마솔리노**(Masolino)와 함께 시작했고, 뒤에 **필리피노 리피**(Filippino Lippi)가 마무리했어요. 마사초가 그린 장면으로는 「**낙원에서의 추방**」(Cacciata dal Paradiso)과 「**세금을 바침**」(Tributo)이 있어요.",
+            "cites": [
+              15,
+              18
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Donatello — 도나텔로",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**도나텔로**(Donatello, **1386~1466년**)는 피렌체에서 태어나 피렌체에서 죽은 조각가로, 본이름은 도나토 디 니콜로 디 베토 바르디예요. 태어난 해를 트레카니 백과사전은 **1386년 무렵**이라고 적었어요. 이탈리아어 위키백과에 따르면 두께를 아주 조금씩만 다르게 깎아 깊은 공간을 느끼게 하는 얕은 돋을새김, **스티아차토**(stiacciato)를 만들어 냈어요.",
+            "cites": [
+              19,
+              20
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "청동 「**다비드**」(David)는 피렌체의 **바르젤로 국립 박물관**(Museo Nazionale del Bargello)에 있어요. 만든 때는 자료마다 달라요. 트레카니 어린이 백과사전은 **1430년 무렵**, 이탈리아어 위키백과는 **1440년 무렵**이라고 적었어요.",
+            "cites": [
+              19,
+              20,
+              21
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "두 자료 모두 이 조각이 **고대 이후 처음**이라는 점을 짚어요. 트레카니 어린이 백과사전은 그리스·로마 시대 이후 처음으로 완전히 벗은 사람의 모습을 내놓아 큰 화제가 되었다고 적었고, 이탈리아어 위키백과는 고대 이후 처음으로 건축에 딸리지 않고 **사방에서 볼 수 있게**(a tutto tondo) 만든 나체상이라고 설명해요.",
+            "cites": [
+              19,
+              21
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il David di bronzo di Donatello si trova al Museo del Bargello.",
+            "ko": "도나텔로의 청동 다비드는 바르젤로 박물관에 있어요.",
+            "cites": [
+              19,
+              20
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "도나텔로는 대리석 「다비드」도 만들었어요. 트레카니 백과사전에 따르면 **1408년** 작품이고, 1416년에 시뇨리아 궁(지금의 베키오 궁)으로 옮겨졌다가 지금은 역시 바르젤로에 있어요. 시험에서는 **재료**(marmo 대리석, bronzo 청동)를 보고 두 작품을 나눠 생각하세요.",
+            "cites": [
+              19,
+              20
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "도나텔로는 **파도바**(Padova)에서 말을 탄 용병 대장의 청동 기념상 「**가타멜라타**」(monumento equestre al Gattamelata)도 만들었어요. 트레카니 백과사전은 만든 때를 **1445~53년**으로 적었어요.",
+            "cites": [
+              19,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Botticelli e i Medici — 보티첼리와 메디치 가문",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**산드로 보티첼리**(Sandro Botticelli)는 **1444년 또는 1445년**에 피렌체에서 태어나 **1510년**에 피렌체에서 죽은 화가예요. 트레카니 백과사전에 따르면 **필리포 리피**(Filippo Lippi)의 제자였고, **메디치 가문**(i Medici)이 많은 작품을 맡겼어요.",
+            "cites": [
+              22
+            ]
+          },
+          {
+            "type": "p",
+            "text": "미술가를 돕고 작품을 맡기는 사람을 이탈리아어로 **mecenate**라고 해요. 트레카니 사전은 이 낱말의 예로 **로렌초 데 메디치**(Lorenzo de' Medici)를 들어, 르네상스의 가장 큰 mecenate 가운데 한 사람이었다고 적었어요. 이 말은 고대 로마에서 문인과 미술가를 도운 **마이케나스**(Maecenas)의 이름에서 왔어요.",
+            "cites": [
+              32
+            ]
+          },
+          {
+            "type": "p",
+            "text": "「**봄**」(Primavera)과 「**비너스의 탄생**」(Nascita di Venere)은 둘 다 피렌체 **우피치 미술관**(Galleria degli Uffizi)에 있어요. 우피치 공식 누리집은 「봄」을 **1480년 무렵**, 「비너스의 탄생」을 **1485년 무렵**으로 적었어요. 「봄」은 트레카니가 1478년 무렵, 이탈리아어 위키백과가 1482년 무렵으로 봐서 자료마다 조금 달라요.",
+            "cites": [
+              22,
+              23,
+              24,
+              26
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Primavera e la Nascita di Venere sono agli Uffizi di Firenze.",
+            "ko": "「봄」과 「비너스의 탄생」은 피렌체 우피치 미술관에 있어요.",
+            "cites": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "「봄」에는 꽃이 핀 풀밭 위에 고대 신화의 인물 **아홉 명**이 있어요. 가운데에 사랑의 여신 **비너스**(Venere), 그 위에 **큐피드**(Cupido), 왼쪽에 춤추는 **삼미신**(le tre Grazie)과 **메르쿠리우스**(Mercurio), 오른쪽에 봄바람의 신 **제피로스**(Zefiro)와 님프 **클로리스**(Clori), 꽃의 여신 **플로라**(Flora)가 있어요. 우피치 누리집은 그림에서 알아볼 수 있는 식물이 **42종**이라고 적었어요.",
+            "cites": [
+              23,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "「비너스의 탄생」은 제목과 달리 태어나는 순간이 아니라, 조개껍데기를 타고 **키프로스섬**(Cipro)에 닿는 장면이에요. 우피치 누리집과 이탈리아어 위키백과가 똑같이 설명해요.",
+            "cites": [
+              25,
+              26
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "두 그림은 **바탕**이 달라요. 「봄」은 **나무판**(tavola), 「비너스의 탄생」은 **천**(tela)에 그렸어요. 물감은 둘 다 **템페라**(tempera)예요. 트레카니 사전은 템페라를 가루 물감을 기름이 아닌 것(옛날에는 달걀노른자)에 갠 기법으로 풀어요. 다만 이탈리아어 위키백과에 따르면 「비너스의 탄생」에는 물감을 **동물과 식물에서 얻은 풀**에 갠 템페라를 썼어요.",
+            "cites": [
+              23,
+              24,
+              25,
+              26,
+              31
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Primavera è dipinta su tavola, la Nascita di Venere su tela.",
+            "ko": "「봄」은 나무판에, 「비너스의 탄생」은 천에 그려져 있어요.",
+            "cites": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "rinascimento (남성)",
+                "ko": "르네상스, 다시 피어남"
+              },
+              {
+                "it": "umanesimo (남성)",
+                "ko": "인문주의"
+              },
+              {
+                "it": "prospettiva (여성)",
+                "ko": "원근법"
+              },
+              {
+                "it": "punto di fuga (남성)",
+                "ko": "소실점"
+              },
+              {
+                "it": "mecenate (남성)",
+                "ko": "(문인·미술가를 돕는) 후원자"
+              }
+            ],
+            "cites": [
+              13,
+              27,
+              28,
+              32,
+              33
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "cupola (여성)",
+                "ko": "돔, 둥근 지붕"
+              },
+              {
+                "it": "lanterna (여성)",
+                "ko": "등탑 (돔 꼭대기의 창 있는 작은 탑)"
+              },
+              {
+                "it": "mattone (남성)",
+                "ko": "벽돌"
+              },
+              {
+                "it": "scultura (여성)",
+                "ko": "조각"
+              },
+              {
+                "it": "bronzo (남성)",
+                "ko": "청동"
+              },
+              {
+                "it": "tempera (여성)",
+                "ko": "템페라 (물감, 기법)"
+              }
+            ],
+            "cites": [
+              29,
+              30,
+              31,
+              34,
+              35,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale città nasce l'arte del Rinascimento?",
+            "choices": [
+              "Milano",
+              "Venezia",
+              "Napoli",
+              "Firenze",
+              "Palermo"
+            ],
+            "answer": 4,
+            "explain": "르네상스 미술은 15세기 초 **피렌체**(Firenze)에서 생겨나 다른 곳으로 퍼졌어요.",
+            "cites": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha progettato la cupola di Santa Maria del Fiore?",
+            "choices": [
+              "Leon Battista Alberti",
+              "Filippo Brunelleschi",
+              "Donatello",
+              "Masaccio",
+              "Sandro Botticelli"
+            ],
+            "answer": 2,
+            "explain": "피렌체 대성당의 돔(cupola)은 **브루넬레스키**(Filippo Brunelleschi)의 작품이에요. 알베르티는 「회화론」을 쓴 사람이에요.",
+            "cites": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Come si chiama il punto verso il quale le linee parallele sembrano convergere?",
+            "choices": [
+              "Punto di fuga",
+              "Lanterna",
+              "Volta a botte",
+              "Chiave di volta",
+              "Arco acuto"
+            ],
+            "answer": 1,
+            "explain": "나란한 선들이 모이는 것처럼 보이는 점은 **소실점**(punto di fuga)이에요. lanterna는 돔 꼭대기의 등탑, volta a botte는 반원통 천장이에요.",
+            "cites": [
+              13,
+              16,
+              30
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha dipinto la Trinità in Santa Maria Novella a Firenze?",
+            "choices": [
+              "Giotto",
+              "Sandro Botticelli",
+              "Filippo Lippi",
+              "Filippino Lippi",
+              "Masaccio"
+            ],
+            "answer": 5,
+            "explain": "산타 마리아 노벨라 성당의 「성 삼위일체」(Trinità)는 **마사초**(Masaccio)의 프레스코화예요. 필리피노 리피는 브란카치 예배당을 마무리한 화가, 필리포 리피는 보티첼리의 스승이에요.",
+            "cites": [
+              15,
+              16,
+              22
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale opera di Botticelli è dipinta su tela?",
+            "choices": [
+              "La Primavera",
+              "Il David",
+              "La Nascita di Venere",
+              "La Trinità",
+              "Il Tributo"
+            ],
+            "answer": 3,
+            "explain": "천(tela)에 그린 보티첼리 작품은 **「비너스의 탄생」**(La Nascita di Venere)이에요. 「봄」은 나무판(tavola)에 그렸어요. 다비드는 도나텔로의 조각, 「성 삼위일체」와 「세금을 바침」은 마사초의 프레스코화예요.",
+            "cites": [
+              15,
+              19,
+              23,
+              24,
+              25,
+              26
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://it.wikipedia.org/wiki/Rinascimento",
+        "title": "Wikipedia (italiano) — Rinascimento"
+      },
+      {
+        "n": 2,
+        "url": "https://it.wikipedia.org/wiki/Arte_del_Rinascimento",
+        "title": "Wikipedia (italiano) — Arte del Rinascimento"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/rinascimento/",
+        "title": "Treccani Enciclopedia — Rinascimento"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/enciclopedia/arte-del-rinascimento_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Rinascimento, arte del"
+      },
+      {
+        "n": 5,
+        "url": "https://www.unesco.it/it/unesco-vicino-a-te/siti-patrimonio-mondiale/centro-storico-di-firenze/",
+        "title": "Commissione Nazionale Italiana per l'UNESCO — Centro storico di Firenze"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Cupola_di_Santa_Maria_del_Fiore",
+        "title": "Wikipedia (italiano) — Cupola del Brunelleschi"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/enciclopedia/filippo-brunelleschi/",
+        "title": "Treccani Enciclopedia — Filippo Brunelleschi"
+      },
+      {
+        "n": 8,
+        "url": "https://www.finestresullarte.info/opere-e-artisti/la-cupola-di-filippo-brunelleschi-storia-del-capolavoro",
+        "title": "Finestre sull'Arte — La Cupola di Brunelleschi"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/prospettiva/",
+        "title": "Treccani Enciclopedia — Prospettiva"
+      },
+      {
+        "n": 10,
+        "url": "https://it.wikipedia.org/wiki/Filippo_Brunelleschi",
+        "title": "Wikipedia (italiano) — Filippo Brunelleschi"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/De_pictura",
+        "title": "Wikipedia (italiano) — De pictura"
+      },
+      {
+        "n": 12,
+        "url": "https://www.treccani.it/enciclopedia/leon-battista-alberti/",
+        "title": "Treccani Enciclopedia — Leon Battista Alberti"
+      },
+      {
+        "n": 13,
+        "url": "https://it.wikipedia.org/wiki/Punto_di_fuga",
+        "title": "Wikipedia (italiano) — Punto di fuga"
+      },
+      {
+        "n": 14,
+        "url": "https://en.wikipedia.org/wiki/Vanishing_point",
+        "title": "Wikipedia (English) — Vanishing point"
+      },
+      {
+        "n": 15,
+        "url": "https://www.treccani.it/enciclopedia/masaccio/",
+        "title": "Treccani Enciclopedia — Masaccio"
+      },
+      {
+        "n": 16,
+        "url": "https://it.wikipedia.org/wiki/Trinit%C3%A0_(Masaccio)",
+        "title": "Wikipedia (italiano) — Trinità (Masaccio)"
+      },
+      {
+        "n": 17,
+        "url": "https://www.finestresullarte.info/opere-e-artisti/una-nuova-pittura-la-trinita-di-masaccio",
+        "title": "Finestre sull'Arte — La Trinità di Masaccio"
+      },
+      {
+        "n": 18,
+        "url": "https://it.wikipedia.org/wiki/Cappella_Brancacci",
+        "title": "Wikipedia (italiano) — Cappella Brancacci"
+      },
+      {
+        "n": 19,
+        "url": "https://it.wikipedia.org/wiki/Donatello",
+        "title": "Wikipedia (italiano) — Donatello"
+      },
+      {
+        "n": 20,
+        "url": "https://www.treccani.it/enciclopedia/donato-di-niccolo-di-betto-bardi-detto-donatello/",
+        "title": "Treccani Enciclopedia — Donatello"
+      },
+      {
+        "n": 21,
+        "url": "https://www.treccani.it/enciclopedia/davide-e-golia_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Davide e Golia"
+      },
+      {
+        "n": 22,
+        "url": "https://www.treccani.it/enciclopedia/sandro-di-mariano-filipepi-detto-il-botticelli/",
+        "title": "Treccani Enciclopedia — Sandro Botticelli"
+      },
+      {
+        "n": 23,
+        "url": "https://it.wikipedia.org/wiki/Primavera_(Botticelli)",
+        "title": "Wikipedia (italiano) — Primavera (Botticelli)"
+      },
+      {
+        "n": 24,
+        "url": "https://www.uffizi.it/opere/botticelli-primavera",
+        "title": "Gallerie degli Uffizi (sito ufficiale) — Primavera"
+      },
+      {
+        "n": 25,
+        "url": "https://it.wikipedia.org/wiki/Nascita_di_Venere_(Botticelli)",
+        "title": "Wikipedia (italiano) — Nascita di Venere (Botticelli)"
+      },
+      {
+        "n": 26,
+        "url": "https://www.uffizi.it/opere/nascita-di-venere",
+        "title": "Gallerie degli Uffizi (sito ufficiale) — Nascita di Venere"
+      },
+      {
+        "n": 27,
+        "url": "https://www.treccani.it/vocabolario/rinascimento/",
+        "title": "Treccani Vocabolario — rinascimento"
+      },
+      {
+        "n": 28,
+        "url": "https://www.treccani.it/vocabolario/umanesimo/",
+        "title": "Treccani Vocabolario — umanesimo"
+      },
+      {
+        "n": 29,
+        "url": "https://www.treccani.it/vocabolario/cupola/",
+        "title": "Treccani Vocabolario — cupola"
+      },
+      {
+        "n": 30,
+        "url": "https://www.treccani.it/vocabolario/lanterna/",
+        "title": "Treccani Vocabolario — lanterna"
+      },
+      {
+        "n": 31,
+        "url": "https://www.treccani.it/vocabolario/tempera/",
+        "title": "Treccani Vocabolario — tempera"
+      },
+      {
+        "n": 32,
+        "url": "https://www.treccani.it/vocabolario/mecenate/",
+        "title": "Treccani Vocabolario — mecenate"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wiktionary.org/wiki/prospettiva",
+        "title": "Wiktionary — prospettiva"
+      },
+      {
+        "n": 34,
+        "url": "https://en.wiktionary.org/wiki/mattone",
+        "title": "Wiktionary — mattone"
+      },
+      {
+        "n": 35,
+        "url": "https://en.wiktionary.org/wiki/scultura",
+        "title": "Wiktionary — scultura"
+      },
+      {
+        "n": 36,
+        "url": "https://en.wiktionary.org/wiki/bronzo",
+        "title": "Wiktionary — bronzo"
+      }
+    ],
+    "written": "2026-12-26",
+    "checked": "2026-12-26"
   }
 ]
