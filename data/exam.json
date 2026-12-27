@@ -21160,5 +21160,773 @@
     ],
     "written": "2026-12-26",
     "checked": "2026-12-26"
+  },
+  {
+    "id": "logic-successioni-figure",
+    "no": 7,
+    "subject": "논리",
+    "stage": "기초",
+    "title": "수와 도형의 규칙 찾기 — successione, progressione, ragione, rotazione",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "logic-insiemi-venn",
+      "geo-polygons",
+      "geo-angoli"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "폴리테크니코 학교 페이지에 따르면 TOLD의 **논리**(Logica) 영역은 **추상 추론**(ragionamento astratto) 능력을 말이나 기호로 된 문제로 확인해요. 수열이나 도형 규칙 문제가 나온다고 따로 적혀 있지는 않아요. 페이지에 직접 적힌 것은 집합, 가정과 결론, 필요·충분 조건, 추론의 오류 찾기예요. 이번 수업은 이 책이 추가로 고른 연습이에요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La sezione di logica verifica le capacità di ragionamento astratto.",
+            "ko": "논리 영역은 추상 추론 능력을 확인해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La successione e la sua regola — 수열과 규칙",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "순서대로 늘어놓은 수의 줄을 **수열**(successione)이라고 하고, 그 안의 수 하나하나를 **항**(termine)이라고 해요. 트레카니 수학 백과와 이탈리아어 위키백과가 모두 수열의 값을 termini라고 불러요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 수학에서는 보통 끝없이 이어지는 것을 수열이라고 해요. 포커스 주니어가 설명하는 규칙 찾기 문제에서는 다섯 개쯤 되는 수만 보여 줘요.",
+            "cites": [
+              3,
+              17
+            ]
+          },
+          {
+            "type": "p",
+            "text": "1강에서 배운 **집합**(insieme)과는 달라요. 이탈리아어 위키백과에 따르면 집합의 원소에는 순서가 없지만, 수열에서는 **순서가 중요**하고 같은 것이 여러 번 나올 수 있어요.",
+            "cites": [
+              3,
+              27
+            ]
+          },
+          {
+            "type": "it",
+            "it": "In una successione l'ordine dei termini è importante.",
+            "ko": "수열에서는 항의 순서가 중요해요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "어린이 과학 잡지 포커스 주니어는 이런 문제에 물음이 두 가지 있다고 설명해요. 하나는 **다음에 올 수는 무엇인가**, 다른 하나는 **어떤 규칙(regola)으로 다음 수로 넘어가는가**예요. 규칙을 먼저 찾으면 다음 수는 계산으로 나와요.",
+            "cites": [
+              17
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Con quale regola si passa da un numero al successivo?",
+            "ko": "어떤 규칙으로 한 수에서 다음 수로 넘어가나요?",
+            "cites": [
+              17
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "successione",
+                "ko": "수열"
+              },
+              {
+                "it": "sequenza",
+                "ko": "순서대로 이어진 줄, 수열"
+              },
+              {
+                "it": "termine",
+                "ko": "항"
+              },
+              {
+                "it": "regola",
+                "ko": "규칙"
+              },
+              {
+                "it": "precedente",
+                "ko": "앞의, 바로 전의"
+              },
+              {
+                "it": "successivo",
+                "ko": "다음의"
+              }
+            ],
+            "cites": [
+              2,
+              3,
+              30,
+              31,
+              32,
+              33,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Progressione aritmetica e geometrica — 등차수열과 등비수열",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**등차수열**(progressione aritmetica)은 각 항에서 바로 앞 항을 뺀 **차이**(differenza)가 늘 같은 수열이에요. 이 일정한 차이를 **ragione**(공차)라고 해요. 이탈리아어 위키백과의 예 3, 5, 7, 9, 11은 ragione가 2이고, 트레카니 수학 백과의 예 3, 7, 11, 15, 19는 차이가 늘 4예요.",
+            "cites": [
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "In una progressione aritmetica la differenza tra un termine e il precedente è costante.",
+            "ko": "등차수열에서는 한 항과 바로 앞 항의 차이가 일정해요.",
+            "cites": [
+              5,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "analogy",
+            "text": "계단을 떠올려 보세요. 한 칸 오를 때마다 늘 같은 높이만큼 올라가는 계단이 등차수열이에요. 한 칸의 높이가 ragione예요.",
+            "cites": [
+              5,
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**등비수열**(progressione geometrica)은 각 항을 바로 앞 항으로 나눈 **비**(rapporto)가 늘 같은 수열이에요. 이 일정한 비도 **ragione**(공비)라고 불러요. 트레카니 수학 백과의 예 2, 4, 8, 16, 32, 64는 ragione가 2예요. 앞 항에 늘 2를 곱해요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "In una progressione geometrica il rapporto tra un termine e il precedente è costante.",
+            "ko": "등비수열에서는 한 항과 바로 앞 항의 비가 일정해요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "낱말을 조심하세요. **ragione**는 등차수열에서는 차이이고, 등비수열에서는 비예요. 한국어는 '공차'와 '공비'로 나누지만 이탈리아어는 같은 낱말을 써요. 또 연습 문제 사이트는 이런 문제를 흔히 **serie numeriche**라고 하는데, 이탈리아어 위키백과에 따르면 수학에서 serie aritmetica는 등차수열의 항을 **더한 합**이에요.",
+            "cites": [
+              4,
+              5,
+              6,
+              7,
+              16
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "progressione aritmetica",
+                "ko": "등차수열"
+              },
+              {
+                "it": "progressione geometrica",
+                "ko": "등비수열"
+              },
+              {
+                "it": "ragione",
+                "ko": "공차 또는 공비"
+              },
+              {
+                "it": "differenza",
+                "ko": "차이, 뺄셈의 결과"
+              },
+              {
+                "it": "rapporto",
+                "ko": "비, 나눗셈의 몫"
+              },
+              {
+                "it": "costante",
+                "ko": "일정한"
+              },
+              {
+                "it": "raddoppiare",
+                "ko": "두 배로 하다"
+              }
+            ],
+            "cites": [
+              4,
+              5,
+              6,
+              28,
+              29,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Altre regole utili — 알아 두면 좋은 다른 규칙",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**제곱수**(quadrato perfetto)는 어떤 정수를 두 번 곱한 수예요. 9는 3 × 3이라서 제곱수이고, 트레카니 사전에 따르면 8은 제곱수가 아니에요. 1, 4, 9, 16, 25처럼 이어지고, 이웃한 두 수의 차이는 3, 5, 7, 9로 **홀수**가 차례로 나와요.",
+            "cites": [
+              11,
+              12,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "같은 수를 세 번 곱하면 **세제곱**(cubo)이에요. 트레카니 사전은 9의 세제곱을 9 × 9 × 9 = 729로 보여 줘요. 작은 수로 해 보면 1, 8, 27, 64, 125예요.",
+            "cites": [
+              13
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**삼각수**(numero triangolare)는 점을 삼각형 모양으로 늘어놓을 수 있는 수예요. 1, 3, 6, 10, 15, 21로 이어지고, 더하는 수가 2, 3, 4, 5, 6으로 하나씩 커져요. 수의 규칙과 도형의 규칙이 만나는 예예요.",
+            "cites": [
+              14,
+              15
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**피보나치 수열**(successione di Fibonacci)은 처음 두 항 다음부터 **바로 앞 두 항을 더해** 만들어요. 0, 1, 1, 2, 3, 5, 8, 13, 21처럼 이어져요. 피사의 수학자 레오나르도 피보나치의 이름을 땄고, 피보나치는 토끼의 수가 늘어나는 모습을 설명하려고 이 수열을 썼어요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nella successione di Fibonacci ogni numero è la somma dei due precedenti, eccetto i primi due.",
+            "ko": "피보나치 수열에서 각 수는 앞의 두 수의 합이에요. 처음 두 수는 빼고요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "연습 문제 사이트 콘코르산도(Concorsando.it)는 **두 수열이 섞인 줄**도 소개해요. 홀수 번째 항과 짝수 번째 항이 서로 다른 규칙을 따르는 거예요. 이 사이트의 예 2, 20, 7, 18, 12, 16, 17에서 홀수 번째는 2, 7, 12, 17(+5)이고, 짝수 번째는 20, 18, 16(−2)이에요.",
+            "cites": [
+              16
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "quadrato perfetto",
+                "ko": "제곱수"
+              },
+              {
+                "it": "cubo",
+                "ko": "세제곱, 정육면체"
+              },
+              {
+                "it": "numero triangolare",
+                "ko": "삼각수"
+              },
+              {
+                "it": "somma",
+                "ko": "합"
+              },
+              {
+                "it": "pari",
+                "ko": "짝수의"
+              },
+              {
+                "it": "dispari",
+                "ko": "홀수의"
+              },
+              {
+                "it": "alternato",
+                "ko": "번갈아 나오는"
+              }
+            ],
+            "cites": [
+              11,
+              13,
+              14,
+              15,
+              41,
+              36,
+              37,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il metodo, passo per passo — 푸는 순서",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "콘코르산도가 권하는 순서에서 일부만 골라 쉽게 줄이면 이래요.",
+            "cites": [
+              16
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              "이웃한 수의 **차이**(differenze)를 구해요. 일정하면 등차수열이에요. 차이가 +2, +4, +6처럼 규칙 있게 바뀌는지도 봐요.",
+              "나눗셈으로 **비**(rapporti)를 봐요. 일정하면 등비수열이에요.",
+              "**짝수 번째와 홀수 번째**(posizione pari e dispari)를 나누어 따로 봐요.",
+              "**제곱수, 세제곱수**가 숨어 있는지 봐요.",
+              "30~40초 안에 규칙이 안 보이면 넘어갔다가 나중에 돌아와요."
+            ],
+            "cites": [
+              16
+            ]
+          },
+          {
+            "type": "p",
+            "text": "규칙을 찾으면 **보이는 모든 항**에 맞는지 꼭 확인하세요. 영어 위키백과에는 원 위의 점들을 이어 원을 나눌 때 생기는 조각의 최대 개수가 나와요. 1, 2, 4, 8, 16으로 두 배씩 커지는 것 같지만, 다음은 32가 아니라 **31**이에요. 앞의 몇 개만 보고 규칙을 단정하면 위험하다는 예예요.",
+            "cites": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le serie di figure — 도형의 규칙",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "도형이 차례로 바뀌는 문제도 있어요. 이탈리아어 위키백과에 따르면 **레이븐 행렬**(Matrici di Raven)이라는 검사는 빠진 그림을 찾아 도형의 줄을 완성하게 해요. 로마 사피엔차 대학교 사이트에 있는 고등학교 활동지는 **어떤 요소가 의미 있는지**도 물어요. 다른 문제에서는 의미 있는 요소의 예로 색(colore)과 방향(orientamento)을 들어요.",
+            "cites": [
+              19,
+              20
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Quale figura completa la sequenza?",
+            "ko": "어떤 도형이 이 줄을 완성하나요?",
+            "cites": [
+              20
+            ]
+          },
+          {
+            "type": "p",
+            "text": "도형이 돌아가는 규칙은 **회전**(rotazione)이에요. 트레카니 수학 백과에 따르면 회전은 **중심, 크기(각도), 방향**(centro, ampiezza, verso)으로 정해져요. 그래서 '몇 도'와 '어느 쪽'을 함께 찾아야 해요.",
+            "cites": [
+              24
+            ]
+          },
+          {
+            "type": "p",
+            "text": "방향은 시곗바늘로 말해요. 시곗바늘과 같은 쪽이면 **시계 방향**(senso orario), 반대쪽이면 **시계 반대 방향**(senso antiorario)이에요. 이탈리아어 위키백과는 나침반 바늘이 시계 방향으로 돌면 **북 → 동 → 남 → 서**(nord, est, sud, ovest) 순서로 지난다고 설명해요.",
+            "cites": [
+              22,
+              23
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il senso antiorario è opposto a quello delle lancette dell'orologio.",
+            "ko": "시계 반대 방향은 시곗바늘이 도는 방향의 반대예요.",
+            "cites": [
+              23,
+              22
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "시험 준비 학원 WAU의 풀이에 따르면 180° 회전은 90° 회전을 같은 방향으로 **두 번** 한 것과 같아요. 이때는 어느 쪽으로 돌려도 결과가 같아요.",
+            "cites": [
+              21
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "figura",
+                "ko": "도형, 그림"
+              },
+              {
+                "it": "rotazione",
+                "ko": "회전"
+              },
+              {
+                "it": "senso orario",
+                "ko": "시계 방향"
+              },
+              {
+                "it": "senso antiorario",
+                "ko": "시계 반대 방향"
+              },
+              {
+                "it": "freccia",
+                "ko": "화살표"
+              },
+              {
+                "it": "lancetta (dell'orologio)",
+                "ko": "시곗바늘"
+              },
+              {
+                "it": "ettagono",
+                "ko": "칠각형"
+              }
+            ],
+            "cites": [
+              20,
+              22,
+              23,
+              24,
+              26,
+              39,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아어로 직접 만든 연습 문제예요. 문제마다 정답은 하나예요. 규칙을 찾은 다음, 모든 항에 맞는지 확인하고 답을 고르세요.",
+            "cites": [
+              1,
+              16
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale numero completa la successione? 4, 9, 14, 19, ?",
+            "choices": [
+              "21",
+              "23",
+              "24",
+              "25",
+              "28"
+            ],
+            "answer": 3,
+            "explain": "차이를 구해 보면 9 − 4 = 5, 14 − 9 = 5, 19 − 14 = 5예요. 차이(differenza)가 늘 5이니까 **등차수열**(progressione aritmetica)이고 ragione는 5예요. 19 + 5 = **24**라서 C가 정답이에요.",
+            "cites": [
+              5,
+              6
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Qual è la ragione della progressione geometrica 2, 6, 18, 54?",
+            "choices": [
+              "2",
+              "3",
+              "4",
+              "6",
+              "12"
+            ],
+            "answer": 2,
+            "explain": "**등비수열**(progressione geometrica)의 ragione는 한 항을 앞 항으로 나눈 **비**(rapporto)예요. 6 ÷ 2 = 3, 18 ÷ 6 = 3, 54 ÷ 18 = 3이라서 B가 정답이에요. A의 2는 첫 항이에요. C의 4와 E의 12는 6 − 2, 18 − 6으로 구한 차이라서 ragione가 아니에요.",
+            "cites": [
+              7,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale numero completa la successione? 3, 40, 7, 36, 11, 32, ?",
+            "choices": [
+              "15",
+              "28",
+              "14",
+              "36",
+              "12"
+            ],
+            "answer": 1,
+            "explain": "커졌다 작아졌다 하니까 **홀수 번째**(posizione dispari)와 **짝수 번째**(posizione pari)를 나누어 봐요. 홀수 번째는 3, 7, 11로 4씩 커지고, 짝수 번째는 40, 36, 32로 4씩 작아져요. 물음표는 일곱째, 곧 홀수 번째 자리라서 11 + 4 = **15**, A가 정답이에요. B의 28은 짝수 번째 규칙을 잘못 이어 쓴 답이에요.",
+            "cites": [
+              16
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Una freccia indica il nord. A ogni passo ruota di 90° in senso orario. Quale direzione indica dopo cinque passi?",
+            "choices": [
+              "Nord",
+              "Sud",
+              "Ovest",
+              "Est",
+              "Nord-ovest"
+            ],
+            "answer": 4,
+            "explain": "시계 방향(**senso orario**)으로 90°씩 돌면 1번째 동, 2번째 남, 3번째 서, 4번째 북이에요. 네 번이면 360°라서 제자리로 와요. 5번째는 다시 **동쪽**(est)이라서 D가 정답이에요. C의 서쪽(ovest)은 시계 반대 방향(senso antiorario)으로 돌렸을 때의 답이에요.",
+            "cites": [
+              22,
+              23
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale figura completa la sequenza? Triangolo bianco, quadrato nero, pentagono bianco, esagono nero, ?",
+            "choices": [
+              "Ettagono nero",
+              "Ottagono bianco",
+              "Esagono bianco",
+              "Pentagono nero",
+              "Ettagono bianco"
+            ],
+            "answer": 5,
+            "explain": "바뀌는 요소가 두 가지예요. **변의 수**(numero di lati)는 3, 4, 5, 6으로 하나씩 늘어서 다음은 7, 곧 **칠각형**(ettagono)이에요. **색**(colore)은 흰색, 검은색이 번갈아 나와서 다음은 흰색(bianco)이에요. 둘 다 맞는 것은 E뿐이에요. A는 색이 틀리고, B, C, D는 변의 수가 틀려요.",
+            "cites": [
+              20,
+              25,
+              26
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/told/materie-del-told",
+        "title": "Politecnico di Milano — Le materie del TOLD (Test di Design)"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/successione_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — successione"
+      },
+      {
+        "n": 3,
+        "url": "https://it.wikipedia.org/wiki/Successione_(matematica)",
+        "title": "Wikipedia (italiano) — Successione (matematica)"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/vocabolario/progressione/",
+        "title": "Treccani Vocabolario — progressione"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/enciclopedia/progressione-aritmetica_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — progressione aritmetica"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Progressione_aritmetica",
+        "title": "Wikipedia (italiano) — Progressione aritmetica"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/enciclopedia/progressione-geometrica_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — progressione geometrica"
+      },
+      {
+        "n": 8,
+        "url": "https://it.wikipedia.org/wiki/Progressione_geometrica",
+        "title": "Wikipedia (italiano) — Progressione geometrica"
+      },
+      {
+        "n": 9,
+        "url": "https://it.wikipedia.org/wiki/Successione_di_Fibonacci",
+        "title": "Wikipedia (italiano) — Successione di Fibonacci"
+      },
+      {
+        "n": 10,
+        "url": "https://www.treccani.it/enciclopedia/successione-di-fibonacci_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2017) — Fibonacci, successione di"
+      },
+      {
+        "n": 11,
+        "url": "https://www.treccani.it/vocabolario/quadrato2/",
+        "title": "Treccani Vocabolario — quadrato²"
+      },
+      {
+        "n": 12,
+        "url": "https://it.wikipedia.org/wiki/Quadrato_perfetto",
+        "title": "Wikipedia (italiano) — Quadrato perfetto"
+      },
+      {
+        "n": 13,
+        "url": "https://www.treccani.it/vocabolario/cubo/",
+        "title": "Treccani Vocabolario — cubo"
+      },
+      {
+        "n": 14,
+        "url": "https://www.treccani.it/enciclopedia/numero-figurato_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — numero figurato"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/Numero_triangolare",
+        "title": "Wikipedia (italiano) — Numero triangolare"
+      },
+      {
+        "n": 16,
+        "url": "https://www.concorsando.it/blog/serie-numeriche/",
+        "title": "Concorsando.it — Serie numeriche: come si risolvono"
+      },
+      {
+        "n": 17,
+        "url": "https://www.focusjunior.it/scuola/matematica/logica-matematica-i-trucchi-per-capire-il-nesso-nelle-sequenze-numeriche/",
+        "title": "Focus Junior — Logica matematica: i trucchi per capire il nesso nelle sequenze numeriche (2022)"
+      },
+      {
+        "n": 18,
+        "url": "https://en.wikipedia.org/wiki/Moser%27s_circle_problem",
+        "title": "Wikipedia (English) — Moser's circle problem"
+      },
+      {
+        "n": 19,
+        "url": "https://it.wikipedia.org/wiki/Matrici_di_Raven",
+        "title": "Wikipedia (italiano) — Matrici di Raven"
+      },
+      {
+        "n": 20,
+        "url": "https://www.mat.uniroma1.it/sites/default/files/liceomatematico/logica_giochi/AVOGADRO-Logica-parte1.pdf",
+        "title": "Sapienza Università di Roma, Liceo Matematico — La logica delle figure (PDF)"
+      },
+      {
+        "n": 21,
+        "url": "https://wauniversity.it/?p=13797",
+        "title": "WAU — Test logica figure: esercizi con spiegazione"
+      },
+      {
+        "n": 22,
+        "url": "https://it.wikipedia.org/wiki/Senso_di_rotazione",
+        "title": "Wikipedia (italiano) — Senso di rotazione"
+      },
+      {
+        "n": 23,
+        "url": "https://www.treccani.it/vocabolario/antiorario/",
+        "title": "Treccani Vocabolario — antiorario"
+      },
+      {
+        "n": 24,
+        "url": "https://www.treccani.it/enciclopedia/rotazione_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani, Enciclopedia della Matematica (2013) — rotazione"
+      },
+      {
+        "n": 25,
+        "url": "https://it.wikipedia.org/wiki/Poligono",
+        "title": "Wikipedia (italiano) — Poligono"
+      },
+      {
+        "n": 26,
+        "url": "https://www.treccani.it/vocabolario/ettagono/",
+        "title": "Treccani Vocabolario — ettagono"
+      },
+      {
+        "n": 27,
+        "url": "https://it.wikipedia.org/wiki/Insieme",
+        "title": "Wikipedia (italiano) — Insieme"
+      },
+      {
+        "n": 28,
+        "url": "https://www.treccani.it/vocabolario/differenza/",
+        "title": "Treccani Vocabolario — differenza"
+      },
+      {
+        "n": 29,
+        "url": "https://www.treccani.it/vocabolario/rapporto/",
+        "title": "Treccani Vocabolario — rapporto"
+      },
+      {
+        "n": 30,
+        "url": "https://en.wiktionary.org/wiki/sequenza",
+        "title": "Wiktionary — sequenza"
+      },
+      {
+        "n": 31,
+        "url": "https://en.wiktionary.org/wiki/regola",
+        "title": "Wiktionary — regola"
+      },
+      {
+        "n": 32,
+        "url": "https://en.wiktionary.org/wiki/termine",
+        "title": "Wiktionary — termine"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wiktionary.org/wiki/precedente",
+        "title": "Wiktionary — precedente"
+      },
+      {
+        "n": 34,
+        "url": "https://en.wiktionary.org/wiki/successivo",
+        "title": "Wiktionary — successivo"
+      },
+      {
+        "n": 35,
+        "url": "https://en.wiktionary.org/wiki/raddoppiare",
+        "title": "Wiktionary — raddoppiare"
+      },
+      {
+        "n": 36,
+        "url": "https://en.wiktionary.org/wiki/pari",
+        "title": "Wiktionary — pari"
+      },
+      {
+        "n": 37,
+        "url": "https://en.wiktionary.org/wiki/dispari",
+        "title": "Wiktionary — dispari"
+      },
+      {
+        "n": 38,
+        "url": "https://en.wiktionary.org/wiki/alternato",
+        "title": "Wiktionary — alternato"
+      },
+      {
+        "n": 39,
+        "url": "https://en.wiktionary.org/wiki/orario",
+        "title": "Wiktionary — orario"
+      },
+      {
+        "n": 40,
+        "url": "https://en.wiktionary.org/wiki/freccia",
+        "title": "Wiktionary — freccia"
+      },
+      {
+        "n": 41,
+        "url": "https://en.wiktionary.org/wiki/somma",
+        "title": "Wiktionary — somma"
+      }
+    ],
+    "written": "2026-12-27",
+    "checked": "2026-12-27"
   }
 ]
