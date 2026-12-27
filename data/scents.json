@@ -530,7 +530,7 @@
     "moods": ["따뜻함", "관능", "신비"],
     "kind": "천연",
     "pairs": ["oakmoss", "benzoin", "patchouli"],
-    "flowers": [],
+    "flowers": ["cistus-ladanifer"],
     "photo": {
       "file": "images/scents/labdanum.jpg",
       "author": "Alvesgaspar",
@@ -1185,5 +1185,172 @@
     "photo": null,
     "sources": ["https://premierepeau.com/pages/glossary-terms/suederal", "https://fraterworks.com/products/suederal"],
     "checked": "2026-12-13"
+  },
+  {
+    "id": "choya-nakh",
+    "name": "초야 나크",
+    "nameEn": "Choya Nakh",
+    "material": "바다 고둥류(Murex)의 뚜껑(구각)을 구워 건류한 인도의 전통 아타르. 증류한 연기를 샌달우드나 시더우드 오일 같은 바탕 오일에 받는다",
+    "family": "아쿠아틱",
+    "notes": [
+      "베이스"
+    ],
+    "description": "강한 연기 냄새에 짭짤한 바다 향이 나고, 마른 가죽과 잉크 느낌이 있다. 연기 아래로 바다와 미네랄, 짠 이끼 같은 깊이와 은은한 동물적 따스함이 깔린다. 충분히 묽히면 소금, 마른 이끼, 따뜻한 미네랄 앰버가 드러난다.",
+    "moods": [
+      "신비",
+      "강렬함",
+      "고독"
+    ],
+    "kind": "천연",
+    "pairs": [
+      "labdanum"
+    ],
+    "flowers": [],
+    "photo": {
+      "file": "images/scents/choya-nakh.jpg",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Haustellum_brandaris_02.jpg"
+    },
+    "sources": [
+      "https://premierepeau.com/pages/glossary-terms/choya-nakh",
+      "https://fraterworks.com/products/choya-nakh"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "civet",
+    "name": "시벳",
+    "nameEn": "Civet",
+    "material": "사향고양이과(Viverridae) 동물의 회음부 샘 분비물. 용매로 추출해 팅크처, 앱솔루트, 레지노이드로 만든다. 오늘날에는 합성 향료로 대신하는 일이 많다",
+    "family": "머스크",
+    "notes": [
+      "베이스"
+    ],
+    "description": "원액은 동물적이고 분변 같은 강한 냄새에 기름지고 왁스 같은 느낌이 나지만, 묽게 희석하면 기분 좋게 달콤하고 벨벳 같은 플로럴 향이 된다.",
+    "moods": [
+      "관능",
+      "따뜻함",
+      "강렬함"
+    ],
+    "kind": "천연",
+    "pairs": [],
+    "flowers": [],
+    "photo": {
+      "file": "images/scents/civet.jpg",
+      "author": "Cliff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:African_Civet_(Civettictis_civetta).jpg"
+    },
+    "sources": [
+      "https://premierepeau.com/pages/glossary-terms/civet",
+      "https://en.wikipedia.org/wiki/Civet_(perfumery)"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "tobacco-absolute",
+    "name": "토바코 앱솔루트",
+    "nameEn": "Tobacco Absolute",
+    "material": "건조·숙성한 담배 잎 (Nicotiana tabacum)을 용매로 추출한 앱솔루트",
+    "family": "레더",
+    "notes": [
+      "베이스"
+    ],
+    "description": "좋은 파이프 담배를 떠올리게 하는 진하고 따뜻한 우디 향에 부드러운 가죽, 달콤한 건초, 당밀, 말린 과일, 젖은 흙과 연기 느낌이 있다.",
+    "moods": [
+      "따뜻함",
+      "단단함",
+      "향수"
+    ],
+    "kind": "천연",
+    "pairs": [
+      "honey",
+      "clary-sage",
+      "clove",
+      "sandalwood",
+      "patchouli",
+      "cedarwood",
+      "oakmoss",
+      "coumarin"
+    ],
+    "flowers": [],
+    "photo": {
+      "file": "images/scents/tobacco-absolute.jpg",
+      "author": "Keshuseeker",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dried_Tobacco_Leaves.jpg"
+    },
+    "sources": [
+      "https://premierepeau.com/pages/glossary-terms/tobacco-absolute",
+      "https://www.scentspiracy.com/fragrance-ingredients/p/tobacco-absolute"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "vanillin",
+    "name": "바닐린",
+    "nameEn": "Vanillin",
+    "material": "4-하이드록시-3-메톡시벤즈알데하이드. 바닐라의 주된 향 성분인 방향족 알데하이드로, 오늘날에는 주로 구아이아콜이나 리그닌에서 합성한다. 흰색에서 옅은 노란색의 결정",
+    "family": "구르망",
+    "notes": [
+      "베이스"
+    ],
+    "description": "달콤하고 크리미하며 파우더리한 바닐라 향이 난다. 발사믹한 느낌이 있고, 희석하지 않으면 탄 듯한 페놀 느낌이 난다.",
+    "moods": [
+      "따뜻함",
+      "위로"
+    ],
+    "kind": "합성",
+    "pairs": [
+      "coumarin",
+      "tonka-bean"
+    ],
+    "flowers": [],
+    "photo": {
+      "file": "images/scents/vanillin.jpg",
+      "author": "Chemsiker",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vanillin_Crystals.jpg"
+    },
+    "sources": [
+      "https://premierepeau.com/pages/glossary-terms/vanillin",
+      "https://www.scentspiracy.com/fragrance-ingredients/p/vanillin"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "bitter-almond",
+    "name": "비터 아몬드",
+    "nameEn": "Bitter Almond Oil",
+    "material": "비터 아몬드 (Prunus dulcis) 씨앗에서 얻는 에센셜 오일. 거의 순수한 벤즈알데하이드로 이루어져 있다",
+    "family": "구르망",
+    "notes": [
+      "탑"
+    ],
+    "description": "체리 씨 같은 향에 달콤하고 과일 같은 파우더리한 느낌이 깔린다.",
+    "moods": [
+      "장난스러움",
+      "향수"
+    ],
+    "kind": "천연",
+    "pairs": [],
+    "flowers": [],
+    "photo": {
+      "file": "images/scents/bitter-almond.jpg",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Prunus_dulcis_var._amara_Flowers_2010February28_DehesaBoyaldePuertollano.jpg"
+    },
+    "sources": [
+      "https://premierepeau.com/pages/glossary-terms/almond",
+      "https://en.wikipedia.org/wiki/Almond"
+    ],
+    "checked": "2026-12-27"
   }
 ]

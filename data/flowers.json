@@ -3566,5 +3566,330 @@
     },
     "sources": ["https://en.wikipedia.org/wiki/Nerium", "https://ko.wikipedia.org/wiki/협죽도", "https://greensnap.jp/article/9824"],
     "checked": "2026-12-13"
+  },
+  {
+    "id": "eranthis-hyemalis",
+    "name": "노랑너도바람꽃",
+    "latin": "Eranthis hyemalis",
+    "aka": [
+      "Winter aconite",
+      "Piè di gallo"
+    ],
+    "family": "미나리아재비과",
+    "origin": "프랑스, 이탈리아, 발칸반도의 석회질 숲",
+    "note": "늦겨울에서 이른 봄 사이, 옷깃처럼 둘러난 잎 모양의 포 세 장 위에 지름 2~3cm의 노란 컵 모양 꽃이 핀다. 꽃잎처럼 보이는 밝은 노란색 여섯 장은 꽃받침이다. 키 15cm까지 자라는 덩이뿌리 여러해살이풀로, 꽃이 지면 땅 위 부분이 모두 시들어 덩이뿌리로 돌아간다. 속명은 그리스어 봄(er)과 꽃(anthos)을 합친 말이고, 종소명 hyemalis는 \"겨울에 피는\"이라는 뜻이다. 식물 전체에 독이 있다.",
+    "colors": [
+      "노랑"
+    ],
+    "seasons": [
+      "겨울",
+      "봄"
+    ],
+    "moods": [
+      "명랑",
+      "생명력",
+      "맑음"
+    ],
+    "meanings": [],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/eranthis-hyemalis.jpg",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Winterakoniet_(Eranthis_hyemalis)_(d.j.b.).jpg"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eranthis_hyemalis",
+      "https://it.wikipedia.org/wiki/Eranthis_hyemalis",
+      "https://shinh-k791104.tistory.com/15508"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "farfugium-japonicum",
+    "name": "털머위",
+    "latin": "Farfugium japonicum",
+    "aka": [
+      "말곰취 (문화어)",
+      "Leopard plant",
+      "Tsuwabuki (石蕗)"
+    ],
+    "family": "국화과",
+    "origin": "한국, 일본, 중국, 대만",
+    "note": "가을과 겨울에 지름 2.5~5cm의 데이지를 닮은 노란 꽃이 느슨하게 모여 핀다. 바닷가 숲속의 습기 있는 반그늘에서 잘 자라는 늘푸른 여러해살이풀로, 잎은 크고 둥글거나 콩팥 모양이며 두껍고 윤이 난다. 한국에서는 울릉도와 제주도 등 남해안 섬 지방에 주로 분포한다.",
+    "colors": [
+      "노랑"
+    ],
+    "seasons": [
+      "가을",
+      "겨울"
+    ],
+    "moods": [
+      "소박함",
+      "단단함",
+      "생명력"
+    ],
+    "meanings": [
+      {
+        "text": "겸양",
+        "region": "일본",
+        "sources": [
+          "https://hananokotoba.com/tsuwabuki/",
+          "https://greensnap.co.jp/columns/tsuwabuki_language"
+        ]
+      },
+      {
+        "text": "어려움에 지지 않는다",
+        "region": "일본",
+        "sources": [
+          "https://hananokotoba.com/tsuwabuki/",
+          "https://greensnap.co.jp/columns/tsuwabuki_language"
+        ]
+      },
+      {
+        "text": "사랑이여 되살아나라",
+        "region": "일본",
+        "sources": [
+          "https://greensnap.co.jp/columns/tsuwabuki_language"
+        ]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/farfugium-japonicum.jpg",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Farfugium_japonicum_(flower).jpg"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Farfugium_japonicum",
+      "https://ko.wikipedia.org/wiki/털머위",
+      "https://hananokotoba.com/tsuwabuki/"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "euphorbia-pulcherrima",
+    "name": "포인세티아",
+    "latin": "Euphorbia pulcherrima",
+    "aka": [
+      "Poinsettia",
+      "Christmas flower",
+      "Cuetlaxochitl",
+      "猩々木 (쇼조보쿠)"
+    ],
+    "family": "대극과",
+    "origin": "멕시코와 중앙아메리카",
+    "note": "꽃잎처럼 보이는 붉은 부분은 꽃이 아니라 색이 든 포(잎)이고, 진짜 꽃은 가운데 모여 있는 작고 노란 부분이다. 포는 보통 빨강이지만 분홍, 흰색, 노랑 등의 품종도 있다. 밤이 길어져야 색이 들며, 크리스마스 장식으로 널리 쓰인다. 자생지에서는 키 0.6~4m의 떨기나무나 작은 나무로 자란다. 이름은 이 식물을 미국에 소개한 초대 주멕시코 미국 공사 조엘 로버츠 포인세트에게서 왔다.",
+    "colors": [
+      "빨강",
+      "분홍",
+      "흰색",
+      "노랑"
+    ],
+    "seasons": [
+      "겨울"
+    ],
+    "moods": [
+      "축하",
+      "따뜻함",
+      "강렬함"
+    ],
+    "meanings": [
+      {
+        "text": "축복",
+        "region": "한국",
+        "sources": [
+          "https://www.sidae.com/article/2013120508528060544",
+          "https://www.munhwa.com/article/11400601"
+        ]
+      },
+      {
+        "text": "축하",
+        "region": "한국",
+        "sources": [
+          "https://www.sidae.com/article/2013120508528060544"
+        ]
+      },
+      {
+        "text": "행복",
+        "region": "한국",
+        "sources": [
+          "https://www.munhwa.com/article/11400601"
+        ]
+      },
+      {
+        "text": "축복",
+        "region": "일본",
+        "sources": [
+          "https://hananokotoba.com/poinsettia/",
+          "https://greensnap.co.jp/columns/poinsettia_language"
+        ]
+      },
+      {
+        "text": "행운을 빈다",
+        "region": "일본",
+        "sources": [
+          "https://hananokotoba.com/poinsettia/",
+          "https://greensnap.co.jp/columns/poinsettia_language"
+        ]
+      },
+      {
+        "text": "내 마음은 불타고 있다",
+        "region": "일본",
+        "sources": [
+          "https://hananokotoba.com/poinsettia/",
+          "https://greensnap.co.jp/columns/poinsettia_language"
+        ]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/euphorbia-pulcherrima.jpg",
+      "author": "Soumyapatra13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_2.jpg"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poinsettia",
+      "https://ko.wikipedia.org/wiki/포인세티아",
+      "https://hananokotoba.com/poinsettia/"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "acanthus-mollis",
+    "name": "아칸투스",
+    "latin": "Acanthus mollis",
+    "aka": [
+      "Bear's breeches",
+      "Sea dock",
+      "Bear's foot plant",
+      "ハアザミ (葉薊)"
+    ],
+    "family": "쥐꼬리망초과",
+    "origin": "지중해 지역 (동부와 중부)",
+    "note": "여름에 2m까지 곧게 서는 꽃대에 흰 꽃과 자줏빛 꽃받침이 이삭처럼 달린다. 짙은 녹색의 크고 갈라진 잎이 뿌리 쪽에 모여 나는 여러해살이풀이다. 이 잎 모양은 고대 그리스 조각가 칼리마코스가 코린트식 기둥머리를 만들 때 영감을 주었다고 전해지며, 그 뒤 건축과 가구의 아칸서스 장식으로 이어졌다. 종소명 mollis는 부드럽다는 뜻이다.",
+    "colors": [
+      "흰색",
+      "보라"
+    ],
+    "seasons": [
+      "여름"
+    ],
+    "moods": [
+      "우아함",
+      "단단함",
+      "강렬함"
+    ],
+    "meanings": [
+      {
+        "text": "예술",
+        "region": "일본",
+        "sources": [
+          "https://hananokotoba.com/acanthus/",
+          "https://greensnap.co.jp/columns/acanthus_language"
+        ]
+      },
+      {
+        "text": "기교",
+        "region": "일본",
+        "sources": [
+          "https://hananokotoba.com/acanthus/",
+          "https://greensnap.co.jp/columns/acanthus_language"
+        ]
+      },
+      {
+        "text": "순수 예술 (The fine arts)",
+        "region": "영미권",
+        "sources": [
+          "https://www.gutenberg.org/cache/epub/31591/pg31591-images.html",
+          "https://www.almanac.com/flower-meanings-language-flowers"
+        ]
+      },
+      {
+        "text": "기교 (Artifice)",
+        "region": "영미권",
+        "sources": [
+          "https://www.gutenberg.org/cache/epub/31591/pg31591-images.html",
+          "https://www.almanac.com/flower-meanings-language-flowers"
+        ]
+      }
+    ],
+    "pairs": [],
+    "scents": [],
+    "photo": {
+      "file": "images/flowers/acanthus-mollis.jpg",
+      "author": "Alan Rockefeller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Acanthus_mollis_inflorescence.JPG"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Acanthus_mollis",
+      "https://ko.wikipedia.org/wiki/쥐꼬리망초과",
+      "https://hananokotoba.com/acanthus/"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "cistus-ladanifer",
+    "name": "키스투스",
+    "latin": "Cistus ladanifer",
+    "aka": [
+      "Gum rockrose",
+      "Gum cistus",
+      "Jara pringosa",
+      "Esteva"
+    ],
+    "family": "키스투스과",
+    "origin": "서지중해 지역 (이베리아반도, 프랑스 남부, 북아프리카)",
+    "note": "지름 5~8cm의 종이처럼 얇은 흰 꽃잎 다섯 장이 노란 수술을 둘러싸고, 꽃잎 밑동에는 대개 붉은색에서 적갈색의 반점이 있다. 자생지에서는 4월부터 6월까지 꽃을 볼 수 있다. 키 1~2.5m의 늘푸른떨기나무로, 식물 전체가 향기롭고 끈적한 수지로 덮여 있다. 이 수지가 향수에 쓰는 라브다넘의 원료다.",
+    "colors": [
+      "흰색",
+      "자주"
+    ],
+    "seasons": [
+      "봄",
+      "여름"
+    ],
+    "moods": [
+      "섬세함",
+      "강렬함",
+      "관능"
+    ],
+    "meanings": [
+      {
+        "text": "나는 내일 죽으리라 (I shall die to-morrow)",
+        "region": "영미권",
+        "sources": [
+          "https://www.gutenberg.org/cache/epub/31591/pg31591-images.html",
+          "https://publicdomainreview.org/collection/the-language-of-flowers-an-alphabet-of-floral-emblems-1857/"
+        ]
+      }
+    ],
+    "pairs": [],
+    "scents": [
+      "labdanum"
+    ],
+    "photo": {
+      "file": "images/flowers/cistus-ladanifer.jpg",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Cistus_ladanifer_FlowerCloseup_2009April26_DehesaBoyaldePuertollano.jpg"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cistus_ladanifer",
+      "https://www.first-nature.com/flowers/cistus-ladanifer.php",
+      "https://ko.wikipedia.org/wiki/시스투스속"
+    ],
+    "checked": "2026-12-27"
   }
 ]
