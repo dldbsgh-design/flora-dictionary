@@ -21928,5 +21928,718 @@
     ],
     "written": "2026-12-27",
     "checked": "2026-12-27"
+  },
+  {
+    "id": "design-razionalismo-italiano",
+    "no": 14,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "이탈리아 합리주의 — Razionalismo italiano, Gruppo 7, Terragni, Casa del Fascio",
+    "version": "TOLD 디자인 2026/27",
+    "needs": [
+      "design-futurismo",
+      "design-bauhaus"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa studiamo — 무엇을 배우나",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "지난 디자인사 글에서는 독일의 바우하우스를 배웠어요. 강의 페이지는 2주 차(1910~40년)에서 유럽의 아방가르드가 **근대 운동**(movimento moderno)의 밑바탕이 되고, 그 흐름이 기능주의(funzionalismo), **합리주의**(razionalismo) 등으로 나뉜다고 적었어요. 1930년대의 이탈리아도 함께 다뤄요. 그래서 이번에는 **이탈리아 합리주의**(razionalismo italiano)를 공부해요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Che cos'è il razionalismo italiano — 이탈리아 합리주의란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아 합리주의는 **1920~30년대** 이탈리아에서 펼쳐진 **건축**(architettura)의 흐름이에요. 이탈리아어 위키백과는 국제적인 근대 운동과 이어져 있고 기능주의의 원칙을 따랐다고 적었어요. 도무스(Domus)도 20~30년대의 합리주의가 유럽 아방가르드의 실험과 얽혀 있었다고 적었어요.",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il razionalismo italiano nasce negli anni Venti del Novecento.",
+            "ko": "이탈리아 합리주의는 1920년대(anni Venti del Novecento)에 태어나요(nasce).",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "도무스에 따르면 합리주의자들은 **철근 콘크리트**(cemento armato) 같은 새 기술을 받아들이는 «새로운» 건축을 바랐고, 르코르뷔지에(Le Corbusier)와 미스 반데어로에, 그로피우스에게서 영향을 받았어요.",
+            "cites": [
+              12
+            ]
+          },
+          {
+            "type": "p",
+            "text": "앞서 배운 것과도 이어져요. 트레카니는 합리주의의 앞선 싹으로 **미술 공예 운동**(Arts and Crafts)과 **독일 공작 연맹**(Deutscher Werkbund)을 들고, 1919년에 세워진 **바우하우스**에서 뚜렷한 계획이 나왔다고 설명해요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il Gruppo 7 — 일곱 명의 젊은 건축가",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "시작은 **1926년**에 생긴 **그루포 세테**(Gruppo 7, «일곱 명의 모임»)예요. 회원은 **루이지 피지니**(Luigi Figini), **지노 폴리니**(Gino Pollini), **주세페 테라니**(Giuseppe Terragni), 귀도 프레테(Guido Frette), 세바스티아노 라르코(Sebastiano Larco), 카를로 엔리코 라바(Carlo Enrico Rava), 우발도 카스타뇰리(Ubaldo Castagnoli)였어요. 카스타뇰리의 자리는 곧 **아달베르토 리베라**(Adalberto Libera)가 이어받았어요.",
+            "cites": [
+              3,
+              12,
+              14
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Gruppo 7 nasce nel 1926 ed è formato da sette architetti.",
+            "ko": "그루포 세테는 1926년에 태어났고(nasce), 일곱 명의 건축가(sette architetti)로 이루어져 있어요.",
+            "cites": [
+              3,
+              12,
+              14
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과는 처음의 일곱 명을 **밀라노 공과 대학**(Politecnico di Milano) 출신으로 소개해요. 테라니가 이 학교에서 공부한 것은 트레카니에도 나와요. 여러분이 준비하는 바로 그 학교예요.",
+            "cites": [
+              5,
+              6,
+              14
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이들은 잡지 **«라세냐 이탈리아나»**(Rassegna italiana)에 **글 네 편**(quattro articoli)을 실어 생각을 알렸어요. 트레카니와 이탈리아어 위키백과 모두 1926년부터 1927년 사이라고 적었어요.",
+            "cites": [
+              6,
+              14
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Gruppo 7 pubblica quattro articoli sulla rivista «Rassegna italiana».",
+            "ko": "그루포 세테는 잡지(rivista) «라세냐 이탈리아나»에 글 네 편(quattro articoli)을 실어요(pubblica).",
+            "cites": [
+              6,
+              14
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Nuovo e tradizione — 새것과 전통",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**미래주의**와는 달랐어요. 이탈리아어 위키백과는 그루포 세테가 미래주의자들과 거리를 두었다고 적었고, 트레카니도 리베라 항목에서 이 모임의 건축이 미래주의의 들끓는 기운과는 멀었다고 적었어요.",
+            "cites": [
+              7,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "전통을 어떻게 보았는지는 자료마다 달라요. 이탈리아어 위키백과가 옮긴 그루포 세테의 말은 «Noi non vogliamo rompere con la tradizione»(우리는 전통과 끊어지고 싶지 않다)예요. 그런데 트레카니의 리베라 항목은 이 모임의 건축이 전통과 «드러내 놓고 끊어졌고», 스스로 **새로운 고전성**(nuova classicità)에 이르려 했다고 설명해요.",
+            "cites": [
+              7,
+              13
+            ]
+          },
+          {
+            "type": "p",
+            "text": "같은 때 이탈리아에는 **노베첸토**(Novecento)라는 다른 흐름도 있었어요. 트레카니에 따르면 이탈리아의 옛 미술과 르네상스 전통을 되살리려 한 미술 운동이에요. 강의 페이지도 2주 차에 노베첸토를 함께 다룬다고 적었어요.",
+            "cites": [
+              1,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il MIAR e il fascismo — 미아르와 파시즘",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "모임은 전국으로 커졌어요. **1928년** 로마에서 리베라와 가에타노 민누치(Gaetano Minnucci)가 **첫 번째 이탈리아 합리주의 건축 전시회**를 열었고, 같은 해에 **미아르**(MIAR, Movimento italiano per l'architettura razionale, 이탈리아 합리주의 건축 운동)도 생겼어요.",
+            "cites": [
+              2,
+              4,
+              12,
+              14
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La prima mostra di architettura razionale è a Roma nel 1928.",
+            "ko": "첫 번째 합리주의 건축 전시회(mostra)는 1928년 로마에서 열려요.",
+            "cites": [
+              4,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "하지만 **1931년** 로마의 두 번째 전시회가 옛 양식을 따르는 공식 건축을 세게 비판하자, **파시스트 정권**(regime fascista)이 등을 돌렸고 미아르는 흩어졌어요. 트레카니와 도무스가 함께 적은 내용이에요. 흩어진 해는 트레카니의 리베라 항목이 1931년, 이탈리아어 위키백과의 합리주의 항목이 1932년 12월로 다르게 적었어요.",
+            "cites": [
+              4,
+              7,
+              12,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 시대의 건축은 정치와 떼어 놓고 볼 수 없어요. 도무스에 따르면 큰 물음은 합리주의 건축이 파시즘 **독재**(dittatura)의 이상을 나타낼 수 있느냐였어요. 1930년대 중반부터 정권은 합리주의를 더 멀리했고, 제2차 세계 대전이 시작될 무렵에는 마르첼로 피아첸티니(Marcello Piacentini)의 기념비 같은 건축을 골랐어요.",
+            "cites": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Giuseppe Terragni e il Novocomum — 테라니와 노보코뭄",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**주세페 테라니**(1904~43년)는 이탈리아 합리주의를 대표하는 건축가예요. 트레카니에 따르면 메다(Meda)에서 태어나 다섯 살 무렵 가족과 **코모**(Como)로 옮겨 갔고, 그곳에서 많은 건물을 지었어요. 도무스는 그를 합리주의의 «다툼 없는 주인공»이라고 불러요.",
+            "cites": [
+              5,
+              6,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Giuseppe Terragni è un architetto importante del razionalismo italiano.",
+            "ko": "주세페 테라니는 이탈리아 합리주의의 중요한 건축가(architetto)예요.",
+            "cites": [
+              5,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "첫 대표작은 코모의 아파트 **노보코뭄**(Novocomum)이에요. 트레카니의 테라니 항목과 도무스는 1927~29년, 이탈리아어 위키백과는 공사 기간을 1928~29년으로 적었어요. **철근 콘크리트** 뼈대에, 건물 모서리에는 **유리 원기둥**(cilindro vetrato)이 있어요.",
+            "cites": [
+              5,
+              12,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에는 재미있는 이야기가 있어요. 테라니는 허가를 못 받을까 봐 시청에 신고전주의 모습의 가짜 그림을 냈고, 공사가 끝나 비계(발판)를 걷자 큰 소동이 났다고 해요.",
+            "cites": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La Casa del Fascio di Como — 코모의 카사 델 파쇼",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "가장 유명한 작품은 코모의 **카사 델 파쇼**(Casa del Fascio, **1932~36년**)예요. 이름은 «파시스트당의 집»이라는 뜻으로, 파시스트당의 지역 사무소로 지은 건물이에요. 이탈리아어 위키백과에 따르면 실제 공사는 1933년 7월에 시작해 1936년에 끝났어요.",
+            "cites": [
+              5,
+              12,
+              15,
+              19
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Casa del Fascio di Como è un edificio di Giuseppe Terragni.",
+            "ko": "코모의 카사 델 파쇼는 주세페 테라니의 건물(edificio)이에요.",
+            "cites": [
+              5,
+              12,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 바닥은 한 변이 33.20m인 **정사각형**(pianta quadrata)이고, 높이는 그 절반인 16.60m예요.",
+            "cites": [
+              15
+            ]
+          },
+          {
+            "type": "p",
+            "text": "네 **바깥 면**(facciata)은 저마다 다르게 짜였어요. 그래도 **황금비**(sezione aurea)에 따른 비례가 전체를 묶어 줘요. 트레카니 인물 사전과 이탈리아어 위키백과가 함께 짚는 점이에요.",
+            "cites": [
+              6,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "벽은 **대리석**(marmo)으로 덮였고 넓은 창이 나 있어요. 이탈리아어 위키백과는 겉에 붙인 돌이 정확히는 «보티치노 석회암»(calcare di Botticino)이고, 빛이 통하는 **유리 블록 콘크리트**(vetrocemento)도 썼다고 적었어요.",
+            "cites": [
+              5,
+              15
+            ]
+          },
+          {
+            "type": "it",
+            "it": "I muri della Casa del Fascio sono rivestiti di marmo.",
+            "ko": "카사 델 파쇼의 벽(muri)은 대리석(marmo)으로 덮여 있어요(rivestiti).",
+            "cites": [
+              5,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "1945년 파시즘에서 해방된 뒤에는 쓰임이 바뀌었어요. 이탈리아어 위키백과에 따르면 1957년에 재무 경찰(Guardia di Finanza)에 배정되었고, 1986년에 역사·예술 가치가 큰 문화재로 정식 보호를 받게 되었어요.",
+            "cites": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "La sedia Lariana — 라리아나 의자",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "테라니는 건물에 놓을 **가구**도 함께 디자인했어요. 카사 델 파쇼를 위해 만든 **라리아나 의자**(sedia Lariana)가 그 예예요. 비트라 디자인 박물관과 가구 회사 차노타(Zanotta)가 모두 이 건물을 위한 의자라고 적었어요.",
+            "cites": [
+              19,
+              20
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**등받이와 앉는 자리가 서로 떨어져 있는 것**이 특징이에요. 차노타는 휘어지는 금속관 뼈대 덕분에 두 부분에 탄력이 생겨 편하다고 설명해요. 비트라 디자인 박물관도 등받이를 자리에서 떼어 내 «이중으로 탄력을 받는» 의자라고 적고, 브로이어의 엄격한 기하학 디자인과 다르다고 견주었어요.",
+            "cites": [
+              19,
+              20
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Terragni disegna la sedia Lariana per la Casa del Fascio.",
+            "ko": "테라니는 카사 델 파쇼를 위해(per) 라리아나 의자(sedia)를 디자인해요(disegna).",
+            "cites": [
+              19,
+              20
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Altri protagonisti — 다른 주인공들",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**피지니와 폴리니**는 주요 작품을 함께 만들었어요. 도무스에 따르면 1930년 몬차(Monza)의 전시회에서 합리적인 집의 **시제품**(prototipo)인 **«전기의 집»**(Casa elettrica)을 선보였어요. 두 사람은 이브레아(Ivrea)에서 **올리베티**(Olivetti) 공장을 맡았어요.",
+            "cites": [
+              8,
+              12
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**주세페 파가노**(Giuseppe Pagano)는 잡지 **«카사벨라»**(Casabella)를 이끌며 합리주의를 알렸어요. 비평가 **에도아르도 페르시코**(Edoardo Persico)가 함께했어요. 책임을 맡은 해는 트레카니가 1930년, 도무스와 이탈리아어 위키백과가 1933년으로 적었어요.",
+            "cites": [
+              9,
+              12,
+              18
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Giuseppe Pagano dirige la rivista «Casabella».",
+            "ko": "주세페 파가노는 잡지 «카사벨라»를 이끌어요(dirige).",
+            "cites": [
+              9,
+              12,
+              18
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니에 따르면 파가노는 1943년에 **저항 운동**(Resistenza)에 들어갔다가 붙잡혔어요. 그리고 1945년 마우트하우젠(Mauthausen) 강제 수용소에서 목숨을 잃었어요.",
+            "cites": [
+              9,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "피렌체의 **산타 마리아 노벨라 역**(stazione di Santa Maria Novella)도 꼭 알아 둘 건물이에요. **조반니 미켈루치**(Giovanni Michelucci)가 이끈 «토스카나 모임»(Gruppo Toscano)이 1932년의 공모전에서 뽑혀 지었어요. 도무스는 1932~34년, 트레카니는 1935년으로 적었어요.",
+            "cites": [
+              10,
+              12,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La stazione di Santa Maria Novella a Firenze è un esempio di razionalismo italiano.",
+            "ko": "피렌체의 산타 마리아 노벨라 역(stazione)은 이탈리아 합리주의의 한 예(esempio)예요.",
+            "cites": [
+              12,
+              17
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "architetto (남성) / architetta (여성)",
+                "ko": "건축가"
+              },
+              {
+                "it": "edificio (남성)",
+                "ko": "건물"
+              },
+              {
+                "it": "facciata (여성)",
+                "ko": "건물의 정면, 바깥 면"
+              },
+              {
+                "it": "cemento armato (남성)",
+                "ko": "철근 콘크리트"
+              },
+              {
+                "it": "vetrocemento (남성)",
+                "ko": "유리 블록을 끼운 콘크리트 구조"
+              },
+              {
+                "it": "marmo (남성)",
+                "ko": "대리석"
+              },
+              {
+                "it": "rivista (여성)",
+                "ko": "잡지"
+              },
+              {
+                "it": "mostra (여성)",
+                "ko": "전시회"
+              },
+              {
+                "it": "sedia (여성)",
+                "ko": "의자"
+              },
+              {
+                "it": "stazione (여성)",
+                "ko": "역"
+              }
+            ],
+            "cites": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale anno nasce il Gruppo 7?",
+            "choices": [
+              "1907",
+              "1919",
+              "1926",
+              "1936",
+              "1945"
+            ],
+            "answer": 3,
+            "explain": "그루포 세테는 **1926년**에 태어나요(nasce). 1907년은 독일 공작 연맹, 1919년은 바우하우스가 생긴 해예요.",
+            "cites": [
+              2,
+              3,
+              12,
+              14
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi è l'architetto della Casa del Fascio di Como?",
+            "choices": [
+              "Giuseppe Terragni",
+              "Giovanni Michelucci",
+              "Marcello Piacentini",
+              "Walter Gropius",
+              "Giuseppe Pagano"
+            ],
+            "answer": 1,
+            "explain": "코모의 카사 델 파쇼를 지은 건축가(architetto)는 **주세페 테라니**예요. 미켈루치는 피렌체의 역, 파가노는 잡지 «카사벨라»로 기억하세요.",
+            "cites": [
+              5,
+              12,
+              15
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Di quale materiale sono rivestiti i muri della Casa del Fascio?",
+            "choices": [
+              "Di legno",
+              "Di mattoni",
+              "Di plastica",
+              "Di stoffa",
+              "Di marmo"
+            ],
+            "answer": 5,
+            "explain": "벽(muri)을 덮은 재료(materiale)는 **대리석**(marmo)이에요. 트레카니는 «rivestiti di marmo»라고 적었어요.",
+            "cites": [
+              5,
+              15
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale rivista dirige Giuseppe Pagano?",
+            "choices": [
+              "Quadrante",
+              "Casabella",
+              "Rassegna italiana",
+              "La Zanzara",
+              "900"
+            ],
+            "answer": 2,
+            "explain": "파가노가 이끈(dirige) 잡지(rivista)는 **«카사벨라»**(Casabella)예요. «라세냐 이탈리아나»는 그루포 세테가 글 네 편을 실은 잡지예요.",
+            "cites": [
+              6,
+              9,
+              12
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale città è la stazione di Santa Maria Novella?",
+            "choices": [
+              "Roma",
+              "Como",
+              "Milano",
+              "Firenze",
+              "Torino"
+            ],
+            "answer": 4,
+            "explain": "산타 마리아 노벨라 역(stazione)은 **피렌체**(Firenze)에 있어요. 미켈루치가 이끈 «토스카나 모임»의 작품이에요.",
+            "cites": [
+              12,
+              17
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.pok.polimi.it/course/view.php?id=115",
+        "title": "Politecnico di Milano (POK) — Introduzione alla Storia del Design"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/razionalismo/",
+        "title": "Treccani Enciclopedia — Razionalismo"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/gruppo-7/",
+        "title": "Treccani Enciclopedia — Gruppo 7"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/enciclopedia/miar/",
+        "title": "Treccani Enciclopedia — MIAR"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-terragni/",
+        "title": "Treccani Enciclopedia — Giuseppe Terragni"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-terragni_(Dizionario-Biografico)/",
+        "title": "Treccani, Dizionario Biografico — Giuseppe Terragni"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/enciclopedia/adalberto-libera/",
+        "title": "Treccani Enciclopedia — Adalberto Libera"
+      },
+      {
+        "n": 8,
+        "url": "https://www.treccani.it/enciclopedia/luigi-figini/",
+        "title": "Treccani Enciclopedia — Luigi Figini"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-pagano-pogatschnig/",
+        "title": "Treccani Enciclopedia — Giuseppe Pagano Pogatschnig"
+      },
+      {
+        "n": 10,
+        "url": "https://www.treccani.it/enciclopedia/giovanni-michelucci/",
+        "title": "Treccani Enciclopedia — Giovanni Michelucci"
+      },
+      {
+        "n": 11,
+        "url": "https://www.treccani.it/enciclopedia/novecento/",
+        "title": "Treccani Enciclopedia — Novecento"
+      },
+      {
+        "n": 12,
+        "url": "https://www.domusweb.it/it/movimenti/razionalismo-italiano.html",
+        "title": "Domus — Razionalismo italiano"
+      },
+      {
+        "n": 13,
+        "url": "https://it.wikipedia.org/wiki/Razionalismo_italiano",
+        "title": "Wikipedia (italiano) — Razionalismo italiano"
+      },
+      {
+        "n": 14,
+        "url": "https://it.wikipedia.org/wiki/Gruppo_7",
+        "title": "Wikipedia (italiano) — Gruppo 7"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/Casa_del_Fascio_(Como)",
+        "title": "Wikipedia (italiano) — Casa del Fascio (Como)"
+      },
+      {
+        "n": 16,
+        "url": "https://it.wikipedia.org/wiki/Novocomum",
+        "title": "Wikipedia (italiano) — Novocomum"
+      },
+      {
+        "n": 17,
+        "url": "https://it.wikipedia.org/wiki/Stazione_di_Firenze_Santa_Maria_Novella",
+        "title": "Wikipedia (italiano) — Stazione di Firenze Santa Maria Novella"
+      },
+      {
+        "n": 18,
+        "url": "https://it.wikipedia.org/wiki/Casabella",
+        "title": "Wikipedia (italiano) — Casabella"
+      },
+      {
+        "n": 19,
+        "url": "https://collection.design-museum.de/en/collection/item/42512/",
+        "title": "Vitra Design Museum — Lariana, Chair for the Casa del Fascio"
+      },
+      {
+        "n": 20,
+        "url": "https://www.zanotta.com/en-us/products/furnishing-accessories/follia",
+        "title": "Zanotta — Follia (Giuseppe Terragni)"
+      },
+      {
+        "n": 21,
+        "url": "https://www.treccani.it/vocabolario/architetto/",
+        "title": "Treccani Vocabolario — architetto"
+      },
+      {
+        "n": 22,
+        "url": "https://www.treccani.it/vocabolario/edificio/",
+        "title": "Treccani Vocabolario — edificio"
+      },
+      {
+        "n": 23,
+        "url": "https://www.treccani.it/vocabolario/facciata/",
+        "title": "Treccani Vocabolario — facciata"
+      },
+      {
+        "n": 24,
+        "url": "https://www.treccani.it/vocabolario/cemento/",
+        "title": "Treccani Vocabolario — cemento"
+      },
+      {
+        "n": 25,
+        "url": "https://www.treccani.it/vocabolario/vetrocemento/",
+        "title": "Treccani Vocabolario — vetrocemento"
+      },
+      {
+        "n": 26,
+        "url": "https://www.treccani.it/vocabolario/marmo/",
+        "title": "Treccani Vocabolario — marmo"
+      },
+      {
+        "n": 27,
+        "url": "https://www.treccani.it/vocabolario/rivista/",
+        "title": "Treccani Vocabolario — rivista"
+      },
+      {
+        "n": 28,
+        "url": "https://www.treccani.it/vocabolario/mostra/",
+        "title": "Treccani Vocabolario — mostra"
+      },
+      {
+        "n": 29,
+        "url": "https://www.treccani.it/vocabolario/sedia/",
+        "title": "Treccani Vocabolario — sedia"
+      },
+      {
+        "n": 30,
+        "url": "https://www.treccani.it/vocabolario/stazione/",
+        "title": "Treccani Vocabolario — stazione"
+      }
+    ],
+    "written": "2026-12-28",
+    "checked": "2026-12-28"
   }
 ]
