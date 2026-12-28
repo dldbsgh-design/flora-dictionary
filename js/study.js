@@ -113,12 +113,12 @@ function block(b, scentIds) {
     return `<figure class="code"><pre data-lang="${esc(b.lang)}"><code>${esc(b.text)}</code></pre>${b.caption ? `<figcaption>${inline(b.caption, scentIds)}${cite(b.cites)}</figcaption>` : cite(b.cites)}</figure>`;
   }
   if (b.type === "it") {
-    // An Italian sentence with its Korean meaning underneath.
-    return `<p class="it-line"><span lang="it">${inline(b.it, scentIds)}</span><span class="ko">${inline(b.ko, scentIds)}</span>${cite(b.cites)}</p>`;
+    // A sentence (Italian unless `lang` says otherwise) with its Korean meaning underneath.
+    return `<p class="it-line"><span lang="${esc(b.lang || "it")}">${inline(b.it, scentIds)}</span><span class="ko">${inline(b.ko, scentIds)}</span>${cite(b.cites)}</p>`;
   }
   if (b.type === "terms") {
-    // Words to know: Italian on the left, Korean on the right.
-    return `<dl class="terms">${(b.items || []).map((t) => `<dt lang="it">${inline(t.it, scentIds)}</dt><dd>${inline(t.ko, scentIds)}</dd>`).join("")}</dl>${cite(b.cites)}`;
+    // Words to know: Italian (or `lang`) on the left, Korean on the right.
+    return `<dl class="terms">${(b.items || []).map((t) => `<dt lang="${esc(b.lang || "it")}">${inline(t.it, scentIds)}</dt><dd>${inline(t.ko, scentIds)}</dd>`).join("")}</dl>${cite(b.cites)}`;
   }
   if (b.type === "quiz") {
     // A multiple-choice question as in the exam: the answer stays folded until opened.

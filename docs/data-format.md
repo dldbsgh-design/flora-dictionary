@@ -136,7 +136,7 @@
 | 파일 | 과목 |
 |---|---|
 | `data/itstudy.json` | 이탈리아어 문법, 이탈리아어 독해 |
-| `data/exam.json` | 디자인사·미술사, 기하와 표현, 일반 상식, 논리 |
+| `data/exam.json` | 디자인사·미술사, 기하와 표현, 일반 상식, 논리, 영어 |
 
 시험이 이탈리아어로 나오기 때문에 **한국어로만 쓰지 않습니다.** 설명은 한국어로 하되, 아래 세 조각으로 이탈리아어를 함께 싣습니다.
 `version`에는 기준으로 삼은 시험 요강 해를 적습니다 (예: `TOLD 디자인 2026/27`).
@@ -152,6 +152,8 @@
 { "type": "terms", "items": [{ "it": "lato", "ko": "변" }, { "it": "vertice", "ko": "꼭짓점" }], "cites": [2, 3] }
 { "type": "quiz", "lang": "it", "q": "Quanti lati ha un esagono?", "choices": ["Quattro", "Cinque", "Sei", "Otto", "Dieci"], "answer": 3, "explain": "esagono는 육각형이라 변이 **6개**(sei)예요.", "cites": [1] }
 ```
+
+영어 과목은 `it`·`terms` 조각에 `"lang": "en"`을 적고, 영어 문장·낱말을 `it` 칸에 넣습니다. 연습 문제도 `"lang": "en"`입니다. (`lang`을 안 적으면 이탈리아어)
 
 규칙
 - 세 조각 모두 `cites`가 꼭 있어야 하고, `"key": true`면 서로 다른 사이트 2곳 이상이어야 합니다 (`p`와 같음).

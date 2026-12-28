@@ -51,7 +51,7 @@ export const STUDIES = {
   },
   exam: {
     label: "시험 공부", data: "data/exam.json", optional: true, color: "#8A3B2E",
-    subjects: ["디자인사·미술사", "기하와 표현", "일반 상식", "논리"],
+    subjects: ["디자인사·미술사", "기하와 표현", "일반 상식", "논리", "영어"],
   },
 };
 

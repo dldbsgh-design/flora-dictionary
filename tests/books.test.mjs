@@ -145,6 +145,15 @@ test("Italian lines and word lists render with lang=it next to the Korean", () =
   assert.match(html, /<dl class="terms"><dt lang="it">faccia<\/dt><dd>면<\/dd><dt lang="it">spigolo<\/dt><dd>모서리<\/dd><\/dl><sup class="cite">\[1\]<\/sup>/);
 });
 
+test("English lessons mark their lines and words with lang=en", () => {
+  const html = renderLesson(examLesson([
+    { type: "it", lang: "en", it: "She **works** here.", ko: "그 사람은 여기서 일해요.", cites: [1] },
+    { type: "terms", lang: "en", items: [{ it: "habit", ko: "습관" }], cites: [1] },
+  ]), { prev: null, next: null, needs: [], scentIds, vol: vol("exam") });
+  assert.match(html, /<span lang="en">She <b>works<\/b> here\.<\/span>/);
+  assert.match(html, /<dt lang="en">habit<\/dt>/);
+});
+
 test("it and terms blocks need both languages and cites", () => {
   const v2 = { ...vocab, subjects: [...vocab.subjects, "기하와 표현"] };
   const go = (b) => validate({ flowers: [], scents: [], vocab: v2, exam: [examLesson([b])] });
