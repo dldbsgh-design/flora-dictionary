@@ -3530,5 +3530,138 @@
     ],
     "written": "2026-12-25",
     "checked": "2026-12-25"
+  },
+  {
+    "id": "it-possessivi",
+    "no": 7,
+    "subject": "이탈리아어 문법",
+    "stage": "입문",
+    "title": "소유 형용사 — mio, tuo, suo와 관사, 가족을 말할 때",
+    "version": "TOLD 디자인 2027/28",
+    "needs": ["it-nomi-genere-numero","it-articoli","it-pronomi-essere-avere","it-preposizioni"],
+    "sections": [
+      {
+        "heading": "Che cos'è un possessivo — 소유 형용사란",
+        "blocks": [
+          { "type": "p", "text": "**소유 형용사**(aggettivo possessivo)는 \"나의, 너의, 우리의\"처럼 **누구의 것인지**를 나타내는 말이에요. 물건을 가진 것뿐 아니라 **가족이나 친구 같은 관계**에도 써요. 예: la mia casa(나의 집), tua madre(너의 어머니).", "cites": [1,2,3,4], "key": true },
+          { "type": "it", "it": "Il possessivo indica di chi è una cosa.", "ko": "소유사는 어떤 것이 누구의 것인지 나타내요.", "cites": [1,2] },
+          { "type": "terms", "items": [{"it":"mio, mia, miei, mie","ko":"나의"},{"it":"tuo, tua, tuoi, tue","ko":"너의"},{"it":"suo, sua, suoi, sue","ko":"그의, 그녀의, 그것의"},{"it":"nostro, nostra, nostri, nostre","ko":"우리의"},{"it":"vostro, vostra, vostri, vostre","ko":"너희의"},{"it":"loro","ko":"그들의 (모양이 바뀌지 않음)"}], "cites": [1,2,5,6,7], "key": true },
+          { "type": "p", "text": "위 표는 한 줄마다 **남성 단수, 여성 단수, 남성 복수, 여성 복수** 순서예요. 끝소리는 대체로 2강에서 본 -o, -a, -i, -e 그대로예요. 남성 복수 **miei, tuoi, suoi**만 모양이 조금 다르니 따로 외우세요. **loro**는 네 경우 모두 **loro**예요.", "cites": [1,2,4,5,6], "key": true },
+          { "type": "terms", "items": [{"it":"possessivo","ko":"소유의, (문법) 소유를 나타내는"},{"it":"possessore","ko":"가진 사람, 주인"},{"it":"aggettivo","ko":"형용사"},{"it":"concordare","ko":"(문법) 일치하다"},{"it":"invariabile","ko":"변하지 않는"}], "cites": [8,9,10,11,12] }
+        ]
+      },
+      {
+        "heading": "La concordanza — 가진 사람이 아니라 뒤의 명사에 맞춰요",
+        "blocks": [
+          { "type": "p", "text": "소유 형용사의 성과 수는 **가진 사람**이 아니라 **함께 쓰는 명사**에 맞춰요. 내가 남자든 여자든 casa(집)는 여성 명사라 **la mia** casa이고, libro(책)는 남성 명사라 **il mio** libro예요.", "cites": [1,3,6,7], "key": true },
+          { "type": "it", "it": "Il possessivo concorda con il nome, non con il possessore.", "ko": "소유사는 가진 사람이 아니라 명사에 일치해요.", "cites": [3,6,7] },
+          { "type": "p", "text": "그래서 **suo** 하나로 \"그의\"와 \"그녀의\"를 **둘 다** 나타내요. 영어의 his와 her처럼 나누지 않아요. 주인이 누구인지는 앞뒤 문장으로 알아내요.", "cites": [1,6,7,13], "key": true },
+          { "type": "it", "it": "Marco ha un cane. Il suo cane è grande.", "ko": "마르코는 개가 한 마리 있어요. 그의 개는 커요.", "cites": [6,14,15] },
+          { "type": "it", "it": "Giulia ha un cane. Il suo cane è piccolo.", "ko": "줄리아는 개가 한 마리 있어요. 그녀의 개는 작아요.", "cites": [6,14,16] },
+          { "type": "p", "text": "트레카니 사전도 suo가 누구를 가리키는지 **헷갈릴 수 있다**고 적어요. D'accordo 교재에 따르면 꼭 구별해야 할 때는 **di lui**(그의), **di lei**(그녀의)를 써요. 예: l'amico di lei(그녀의 친구).", "cites": [7,13] },
+          { "type": "p", "text": "4강에서 배운 높임말 **Lei**(당신)의 \"당신의\"도 **suo**예요. 대문자로 **Suo**라고 쓰기도 해요.", "cites": [5,17], "key": true }
+        ]
+      },
+      {
+        "heading": "L'articolo — 보통은 관사와 함께",
+        "blocks": [
+          { "type": "p", "text": "영어는 my house처럼 관사 없이 말하지만, 이탈리아어는 보통 소유 형용사 **앞에 관사**를 써요. 순서는 **관사 + 소유 형용사 + 명사**예요. 예: **la mia casa**.", "cites": [1,3,5,18], "key": true },
+          { "type": "terms", "items": [{"it":"il mio zaino","ko":"나의 배낭"},{"it":"la tua amica","ko":"너의 친구 (여자)"},{"it":"i suoi libri","ko":"그의 책들, 그녀의 책들"},{"it":"il nostro professore","ko":"우리 교수님(선생님)"},{"it":"le mie amiche","ko":"나의 친구들 (여자)"},{"it":"la loro università","ko":"그들의 대학교"}], "cites": [3] },
+          { "type": "p", "text": "위 표의 소유 형용사는 모두 자음으로 시작해요. 그래서 바로 앞 정관사는 **il, la, i, le** 네 가지만 쓴다고 LibreTexts 교재는 설명해요. 명사만 있을 때는 **lo** zaino지만, 사이에 mio가 들어가면 **il** mio zaino가 돼요.", "cites": [3,19,20] },
+          { "type": "it", "it": "Il mio zaino è nuovo.", "ko": "내 배낭은 새것이에요.", "cites": [3,20,21] },
+          { "type": "p", "text": "**loro**는 모양이 그대로이고 **관사만** 바뀌어요: il loro, la loro, i loro, le loro.", "cites": [1,3,6,7], "key": true },
+          { "type": "it", "it": "I loro amici sono simpatici.", "ko": "그들의 친구들은 호감이 가요(성격이 좋아요).", "cites": [3,6,22] },
+          { "type": "p", "text": "**부정관사**(un, una)와도 써요. **un mio amico**는 \"내 친구 가운데 한 명\"이라는 뜻이에요.", "cites": [4,7,18,23], "key": true },
+          { "type": "it", "it": "Luca è un mio amico.", "ko": "루카는 내 친구 중 한 명이에요.", "cites": [23] },
+          { "type": "p", "text": "전치사가 앞에 오면 6강에서 배운 대로 **전치사와 관사를 합쳐요**. 예: in + il mio zaino = **nel mio zaino**. 이때도 zaino가 아니라 바로 뒤의 mio에 맞춘 관사 il과 합쳐요.", "cites": [1,3,4,7,19], "key": true },
+          { "type": "it", "it": "La matita è nel mio zaino.", "ko": "연필은 내 배낭 안에 있어요.", "cites": [3,7,19,24] }
+        ]
+      },
+      {
+        "heading": "La famiglia — 가족을 말할 때는 관사를 빼요",
+        "blocks": [
+          { "type": "p", "text": "**가족 한 사람**(단수)을 말할 때는 관사를 보통 **빼요**: mio padre, tua madre, suo fratello, nostra zia.", "cites": [1,5,6,18], "key": true },
+          { "type": "it", "it": "Mio padre abita a Milano.", "ko": "우리(나의) 아버지는 밀라노에 사세요.", "cites": [1,6,25,26] },
+          { "type": "terms", "items": [{"it":"padre","ko":"아버지"},{"it":"madre","ko":"어머니"},{"it":"fratello / sorella","ko":"형제(형, 오빠, 남동생) / 자매(누나, 언니, 여동생)"},{"it":"figlio / figlia","ko":"아들 / 딸"},{"it":"nonno / nonna","ko":"할아버지 / 할머니"},{"it":"zio / zia","ko":"삼촌·이모부·고모부 등 / 이모·고모·숙모 등"},{"it":"cugino","ko":"사촌 (남자)"},{"it":"genitori","ko":"부모"}], "cites": [25,27,28,29,30,31,32,33,34,35,36,37] },
+          { "type": "p", "text": "하지만 아래 세 경우에는 가족이라도 관사를 **다시 써요**.", "cites": [5,7,18,38], "key": true },
+          { "type": "steps", "items": ["**복수**일 때: **i miei** fratelli(나의 형제들), **le mie** sorelle(나의 자매들)","**loro**를 쓸 때: **il loro** fratello(그들의 형제), **la loro** nonna(그들의 할머니)","**꾸미는 말**이 붙을 때: **la mia** sorella maggiore(나의 누나·언니), **la mia** cara madre(나의 사랑하는 어머니)"], "cites": [1,5,7,18,38,39], "key": true },
+          { "type": "it", "it": "I miei genitori abitano a Milano.", "ko": "나의 부모님은 밀라노에 사세요.", "cites": [5,18,26,37,38] },
+          { "type": "it", "it": "La loro nonna abita a Roma.", "ko": "그들의 할머니는 로마에 사세요.", "cites": [1,6,26,33] },
+          { "type": "p", "text": "**sorellina**(여동생)처럼 작고 귀엽게 부르는 꼬리(-ina, -ino)가 붙은 말에도 관사를 써요: **la mia sorellina**. 크루스카 학회는 아직 가족이 아닌 연인을 말할 때도 관사가 필요하다고 해요: **il mio fidanzato**(나의 약혼자·남자 친구). 해버퍼드 대학 교재도 이 말에 관사를 써요.", "cites": [6,7,38,40,41], "key": true },
+          { "type": "p", "text": "**mamma**(엄마)와 **papà**(아빠)는 자료마다 말이 조금 달라요. 크루스카 학회와 트레카니는 **la mia mamma, il mio papà**처럼 관사를 쓰는 것이 보통이라고 해요. 다만 일상 말투에서는 관사를 빼고 **mia mamma, mio papà**라고도 한다고 해요. 버몬트 대학교 자료는 mamma, papà, nonno, nonna 모두 관사를 써도 되고 안 써도 된다고 해요. 헷갈리면 mia **madre**, mio **padre**를 쓰면 돼요.", "cites": [18,40,42], "key": true }
+        ]
+      },
+      {
+        "heading": "La posizione — 자리와 굳은 표현",
+        "blocks": [
+          { "type": "p", "text": "소유 형용사는 보통 명사 **앞**에 와요. 명사 **뒤**에 두면 대개 **강조**하는 느낌이 돼요. 트레카니에 따르면 \"다른 사람이 아니라 바로 그 사람의\"라는 뜻이 될 때가 많아요.", "cites": [1,5,23], "key": true },
+          { "type": "p", "text": "다만 뒤에 두고 관사도 쓰지 않는 **굳은 표현**이 있어요: **a casa mia**(우리 집에서, 우리 집으로), **è colpa mia**(내 잘못이에요). 덩어리째 외우세요.", "cites": [1,7,23], "key": true },
+          { "type": "it", "it": "Studio a casa mia.", "ko": "나는 우리 집에서 공부해요.", "cites": [1,7,43] },
+          { "type": "it", "it": "È colpa mia.", "ko": "내 잘못이에요.", "cites": [7,23,44] },
+          { "type": "p", "text": "명사 없이 **il mio, la tua**만 쓰면 \"내 것, 네 것\"이라는 **소유 대명사**(pronome possessivo)가 돼요. 모양은 형용사와 같아요. 이때는 가족을 가리켜도 관사를 써요: mio fratello e **il tuo**(내 형제와 네 형제).", "cites": [1,7,18], "key": true },
+          { "type": "it", "it": "La mia casa è grande, la tua è piccola.", "ko": "내 집은 크고, 네 것은 작아요.", "cites": [7,15,16,18] }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          { "type": "p", "text": "문제와 보기를 이탈리아어로 냈어요. 답을 고른 뒤 **정답과 풀이**를 눌러 확인하세요.", "cites": [3] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «Marta ha un cane. ___ cane è simpatico.»", "choices": ["La sua","Il suo","I suoi","Le sue","La loro"], "answer": 2, "explain": "가진 사람 Marta는 여자지만, cane가 **남성 단수**라서 **il suo**예요: **Il suo** cane è simpatico (그녀의 개는 귀여워요).", "cites": [3,6,14,22] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «___ padre abita a Milano.» (io)", "choices": ["Il mio","Mia","Mio","I miei","La mia"], "answer": 3, "explain": "가족 한 사람을 말할 때는 관사를 빼요. padre는 남성 단수라 **mio**예요: **Mio** padre abita a Milano (나의 아버지는 밀라노에 사세요). 크루스카 학회는 il mio padre가 맞지 않는다고 해요.", "cites": [1,25,40] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «___ sorelle studiano a Roma.» (tu)", "choices": ["Tue","Tua","I tuoi","Le tue","La tua"], "answer": 4, "explain": "가족이라도 **복수**면 관사를 써요. sorelle는 여성 복수라 **le tue**예요: **Le tue** sorelle studiano a Roma (너의 자매들은 로마에서 공부해요).", "cites": [5,18,29,38] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «Paolo e Anna hanno una figlia. ___ figlia studia a Torino.»", "choices": ["La loro","Loro","Il loro","Le loro","I loro"], "answer": 1, "explain": "가진 사람이 두 명이니 loro예요. **loro**는 가족 한 사람에게도 관사를 써요. figlia가 여성 단수라 **la loro**예요: **La loro** figlia studia a Torino (그들의 딸은 토리노에서 공부해요).", "cites": [1,5,6,31] },
+          { "type": "quiz", "lang": "it", "q": "Completa: «Il libro è ___ zaino.» (in + il mio)", "choices": ["in mio","nello mio","nella mia","nei miei","nel mio"], "answer": 5, "explain": "in + il = **nel**이에요. 관사는 바로 뒤의 mio에 맞추니까 nello가 아니에요: Il libro è **nel mio** zaino (책은 내 배낭 안에 있어요).", "cites": [3,7,19,45] }
+        ]
+      }
+    ],
+    "sources": [
+      {"n":1,"url":"https://www.treccani.it/enciclopedia/aggettivi-e-pronomi-possessivi_(Enciclopedia-dell'Italiano)/","title":"Treccani, Enciclopedia dell'Italiano — possessivi, aggettivi e pronomi (Francesca Ramaglia)"},
+      {"n":2,"url":"https://it.wikipedia.org/wiki/Aggettivo_possessivo","title":"Wikipedia (it) — Aggettivo possessivo"},
+      {"n":3,"url":"https://human.libretexts.org/Courses/De_Anza_College/Passo_Dopo_Passo%3A_Italiano_1/02%3A_Capitolo_2-_Che_bella_passeggiata/2.02%3A_Un_passo_avanti/2.2.04%3A_Gli_aggettivi_possessivi","title":"LibreTexts, Passo Dopo Passo: Italiano 1 — 2.2.4 Gli aggettivi possessivi (Diana Ferrara, De Anza College)"},
+      {"n":4,"url":"https://www.treccani.it/vocabolario/mio/","title":"Treccani, Vocabolario — mio"},
+      {"n":5,"url":"https://it.wikipedia.org/wiki/Grammatica_italiana","title":"Wikipedia (it) — Grammatica italiana"},
+      {"n":6,"url":"https://oer.haverford.edu/cottoemangiato1/chapter/unita-5-grammatica/","title":"Haverford College OER, Cotto e mangiato 1 — Unità 5: grammatica"},
+      {"n":7,"url":"https://human.libretexts.org/Bookshelves/Languages/Italian/D'accordo_-_Intermediate_Italian_(Blum_and_Gemmani)/03%3A_Grammatica_III-_accordo_della_frase/3.10%3A_Possessivi","title":"LibreTexts, D'accordo: Intermediate Italian — 3.10 Possessivi (Blum, Gemmani)"},
+      {"n":8,"url":"https://en.wiktionary.org/wiki/possessivo","title":"Wiktionary — possessivo"},
+      {"n":9,"url":"https://en.wiktionary.org/wiki/possessore","title":"Wiktionary — possessore"},
+      {"n":10,"url":"https://en.wiktionary.org/wiki/aggettivo","title":"Wiktionary — aggettivo"},
+      {"n":11,"url":"https://en.wiktionary.org/wiki/concordare","title":"Wiktionary — concordare"},
+      {"n":12,"url":"https://en.wiktionary.org/wiki/invariabile","title":"Wiktionary — invariabile"},
+      {"n":13,"url":"https://www.treccani.it/vocabolario/suo/","title":"Treccani, Vocabolario — suo"},
+      {"n":14,"url":"https://en.wiktionary.org/wiki/cane","title":"Wiktionary — cane"},
+      {"n":15,"url":"https://en.wiktionary.org/wiki/grande","title":"Wiktionary — grande"},
+      {"n":16,"url":"https://en.wiktionary.org/wiki/piccolo","title":"Wiktionary — piccolo"},
+      {"n":17,"url":"https://en.wiktionary.org/wiki/suo","title":"Wiktionary — suo"},
+      {"n":18,"url":"https://www.uvm.edu/~cmazzoni/3grammatica/grammatica/possessives.html","title":"University of Vermont — il sito di grammatica italiana: possessive adjectives and pronouns (Cristina Mazzoni)"},
+      {"n":19,"url":"https://human.libretexts.org/Courses/De_Anza_College/Passo_Dopo_Passo%3A_Italiano_1/03%3A_Capitolo_3-_Che_fai_di_bello_oggi/3.02%3A_Un_passo_avanti/3.2.03%3A_Preposizioni_semplici_e_articolate","title":"LibreTexts, Passo Dopo Passo: Italiano 1 — 3.2.3 Preposizioni semplici e articolate (Diana Ferrara, De Anza College)"},
+      {"n":20,"url":"https://en.wiktionary.org/wiki/zaino","title":"Wiktionary — zaino"},
+      {"n":21,"url":"https://en.wiktionary.org/wiki/nuovo","title":"Wiktionary — nuovo"},
+      {"n":22,"url":"https://en.wiktionary.org/wiki/simpatico","title":"Wiktionary — simpatico"},
+      {"n":23,"url":"https://en.wikipedia.org/wiki/Italian_grammar","title":"Wikipedia (en) — Italian grammar"},
+      {"n":24,"url":"https://en.wiktionary.org/wiki/matita","title":"Wiktionary — matita"},
+      {"n":25,"url":"https://en.wiktionary.org/wiki/padre","title":"Wiktionary — padre"},
+      {"n":26,"url":"https://en.wiktionary.org/wiki/abitare","title":"Wiktionary — abitare"},
+      {"n":27,"url":"https://en.wiktionary.org/wiki/madre","title":"Wiktionary — madre"},
+      {"n":28,"url":"https://en.wiktionary.org/wiki/fratello","title":"Wiktionary — fratello"},
+      {"n":29,"url":"https://en.wiktionary.org/wiki/sorella","title":"Wiktionary — sorella"},
+      {"n":30,"url":"https://en.wiktionary.org/wiki/figlio","title":"Wiktionary — figlio"},
+      {"n":31,"url":"https://en.wiktionary.org/wiki/figlia","title":"Wiktionary — figlia"},
+      {"n":32,"url":"https://en.wiktionary.org/wiki/nonno","title":"Wiktionary — nonno"},
+      {"n":33,"url":"https://en.wiktionary.org/wiki/nonna","title":"Wiktionary — nonna"},
+      {"n":34,"url":"https://en.wiktionary.org/wiki/zio","title":"Wiktionary — zio"},
+      {"n":35,"url":"https://en.wiktionary.org/wiki/zia","title":"Wiktionary — zia"},
+      {"n":36,"url":"https://en.wiktionary.org/wiki/cugino","title":"Wiktionary — cugino"},
+      {"n":37,"url":"https://en.wiktionary.org/wiki/genitore","title":"Wiktionary — genitore"},
+      {"n":38,"url":"https://human.libretexts.org/Courses/De_Anza_College/Passo_Dopo_Passo%3A_Italiano_1/04%3A_Come_stanno_i_tuoi/4.02%3A_Un_passo_avanti/4.2.01%3A_Gli_aggettivi_possessivi_e_la_famiglia","title":"LibreTexts, Passo Dopo Passo: Italiano 1 — 4.2.1 Gli aggettivi possessivi e la famiglia (Diana Ferrara, De Anza College)"},
+      {"n":39,"url":"https://en.wiktionary.org/wiki/maggiore","title":"Wiktionary — maggiore"},
+      {"n":40,"url":"https://accademiadellacrusca.it/it/consulenza/uso-dellarticolo-e-dellaggettivo-possessivo-coi-nomi-di-parentela/182","title":"Accademia della Crusca — Uso dell'articolo e dell'aggettivo possessivo coi nomi di parentela (Marina Bongi)"},
+      {"n":41,"url":"https://en.wiktionary.org/wiki/fidanzato","title":"Wiktionary — fidanzato"},
+      {"n":42,"url":"https://www.treccani.it/enciclopedia/nomi-dei-prontuario-genitori_(Enciclopedia-dell'Italiano)/","title":"Treccani, Enciclopedia dell'Italiano — genitori, nomi dei [prontuario]"},
+      {"n":43,"url":"https://en.wiktionary.org/wiki/studiare","title":"Wiktionary — studiare"},
+      {"n":44,"url":"https://en.wiktionary.org/wiki/colpa","title":"Wiktionary — colpa"},
+      {"n":45,"url":"https://en.wiktionary.org/wiki/libro","title":"Wiktionary — libro"}
+    ],
+    "written": "2026-12-30",
+    "checked": "2026-12-30"
   }
 ]
