@@ -24275,5 +24275,846 @@
     ],
     "written": "2026-12-31",
     "checked": "2026-12-31"
+  },
+  {
+    "id": "geo-solidi",
+    "no": 8,
+    "subject": "기하와 표현",
+    "stage": "기초",
+    "title": "입체 도형의 이탈리아어 — solido, prisma, piramide, cilindro, volume",
+    "version": "TOLD 디자인 2027/28",
+    "needs": [
+      "geo-polygons",
+      "geo-perimetro-area",
+      "geo-similitudine-pitagora"
+    ],
+    "sections": [
+      {
+        "heading": "Che cos'è un solido — 입체 도형",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "지금까지는 종이 위의 평평한 도형을 배웠어요. 이제 **입체 도형**(solido)이에요. 입체는 길이, 너비, 높이처럼 **세 방향의 크기**(tre dimensioni)가 있고, 면으로 둘러싸인 공간의 한 부분이에요.",
+            "cites": [
+              2,
+              8,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Un solido ha tre dimensioni.",
+            "ko": "입체 도형은 3차원이에요.",
+            "cites": [
+              2,
+              8,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "밀라노 공과대학의 무료 강의 안내를 보면, 1주차 기하에 평면 기하, **입체 기하**(geometria solida), 해석 기하가 들어 있어요. 배우고 나면 평면 도형과 입체의 성질을 떠올리고 알아볼 수 있어야 한다고 적혀 있어요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "text": "입체는 크게 둘로 나눠 보면 편해요. 다각형으로만 둘러싸인 입체는 **poliedro**(다면체)예요. 평면 도형을 축 둘레로 돌려서 만든 입체는 **solido di rotazione**(회전체)예요.",
+            "cites": [
+              2,
+              9,
+              20,
+              8
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Facce, spigoli e vertici — 면, 모서리, 꼭짓점",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "다면체의 부분 이름은 세 가지예요. 둘러싼 다각형 하나하나가 **faccia**(면), 그 다각형의 변이 **spigolo**(모서리), 그 다각형의 꼭짓점이 **vertice**(꼭짓점)예요.",
+            "cites": [
+              3,
+              7,
+              8,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "평면 도형의 변은 lato이고, 다면체의 모서리는 **spigolo**예요. 모서리 하나는 언제나 **두 면**이 함께 써요.",
+            "cites": [
+              3,
+              6,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Ogni spigolo appartiene a due facce.",
+            "ko": "모든 모서리는 두 면에 속해요.",
+            "cites": [
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "정육면체(cubo)로 세어 보세요. 면 6개, 모서리 12개, 꼭짓점 8개예요. 한 꼭짓점에서 모서리 3개와 면 3개가 만나요.",
+            "cites": [
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il cubo ha 6 facce, 12 spigoli e 8 vertici.",
+            "ko": "정육면체는 면이 6개, 모서리가 12개, 꼭짓점이 8개예요.",
+            "cites": [
+              14,
+              15
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "세 수 사이에는 규칙이 있어요. 면의 수(F)와 꼭짓점의 수(V)를 더하고 모서리의 수(S)를 빼면 **2**예요. 이것을 **relazione di Eulero**(오일러의 관계)라고 해요. 정육면체는 6 + 8 − 12 = 2예요. 이탈리아어 위키백과에 따르면 볼록한 다면체는 모두 이 규칙에 맞아요.",
+            "cites": [
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "그래서 두 수를 알면 나머지 하나를 구할 수 있어요. 면이 4개이고 꼭짓점이 4개인 사면체라면 모서리는 4 + 4 − 2 = **6개**예요. 단, 구멍이 뚫린 도넛 같은 모양의 다면체에는 이 규칙이 맞지 않을 수 있다고 이탈리아어 위키백과가 알려 줘요.",
+            "cites": [
+              4,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prismi e parallelepipedi — 각기둥과 직육면체",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**prisma**(각기둥)는 똑같은 다각형 두 개가 나란히 마주 보고, 옆면은 모두 평행사변형인 다면체예요. 마주 보는 두 다각형을 **basi**(밑면)라고 하고, 두 밑면 사이의 거리가 **altezza**(높이)예요.",
+            "cites": [
+              10,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il prisma ha due basi congruenti e parallele.",
+            "ko": "각기둥은 합동이고 평행한 밑면이 두 개 있어요.",
+            "cites": [
+              10,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이름은 밑면의 모양을 따라요. 밑면이 삼각형이면 prisma **triangolare**, 육각형이면 prisma **esagonale**예요. 옆 모서리가 밑면에 수직이면 prisma **retto**(직각기둥)예요.",
+            "cites": [
+              10,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 밑면이 n각형인 각기둥은 면이 n + 2개, 모서리가 3n개, 꼭짓점이 2n개예요. 오각기둥은 면 7개, 모서리 15개, 꼭짓점 10개이고, 7 + 10 − 15 = 2로 오일러의 관계에도 맞아요.",
+            "cites": [
+              11,
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "밑면까지 평행사변형인 각기둥은 **parallelepipedo**(평행육면체)예요. 여섯 면이 모두 직사각형이면 **parallelepipedo rettangolo**(직육면체), 모두 정사각형이면 **cubo**(정육면체)예요.",
+            "cites": [
+              12,
+              13
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "직육면체에서 가장 먼 두 꼭짓점을 잇는 **대각선**(diagonale)은 피타고라스 정리를 두 번 써서 구해요. 세 모서리가 a, b, c이면 d = √(a² + b² + c²)예요. 3, 4, 12 cm이면 9 + 16 + 144 = 169이고, √169 = **13 cm**예요.",
+            "cites": [
+              12,
+              29
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Piramidi e solidi platonici — 각뿔과 정다면체",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**piramide**(각뿔)는 밑면이 다각형 하나이고, 옆면은 모두 삼각형이에요. 옆면들은 밑면과 같은 평면에 있지 않은 한 점, 곧 각뿔의 **vertice**에서 만나요.",
+            "cites": [
+              16,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Le facce laterali della piramide sono triangoli.",
+            "ko": "각뿔의 옆면은 삼각형이에요.",
+            "cites": [
+              16,
+              17
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "높이 두 가지를 헷갈리지 마세요. 꼭짓점에서 밑면까지의 거리는 **altezza**(높이)예요. 밑면이 정다각형인 정각뿔에서 옆면 삼각형의 높이는 **apotema**라고 해요.",
+            "cites": [
+              16,
+              31
+            ]
+          },
+          {
+            "type": "p",
+            "text": "면이 가장 적은 다면체는 **tetraedro**(사면체)예요. 삼각형 4개로 되어 있어요.",
+            "cites": [
+              3,
+              4,
+              17,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**정다면체**(poliedri regolari)는 모든 면이 똑같은 정다각형이고, 꼭짓점마다 같은 모양으로 만나는 볼록한 다면체예요. **solidi platonici**(플라톤의 입체)라고도 하고, **다섯 가지**뿐이에요.",
+            "cites": [
+              3,
+              7,
+              18,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "I solidi platonici sono solo cinque.",
+            "ko": "플라톤의 입체는 다섯 가지뿐이에요.",
+            "cites": [
+              3,
+              18,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "면의 수는 이래요. **tetraedro** 4개, **cubo**(다른 이름 esaedro regolare) 6개, **ottaedro** 8개, **dodecaedro** 12개, **icosaedro** 20개예요. 면은 정사면체·정팔면체·정이십면체가 정삼각형, 정육면체가 정사각형, 정십이면체가 정오각형이에요.",
+            "cites": [
+              3,
+              18,
+              8
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "I solidi di rotazione — 회전체",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "회전체는 평면 도형을 **축**(asse) 둘레로 한 바퀴, 곧 360° 돌려서 만든 입체예요.",
+            "cites": [
+              19,
+              20
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**cilindro**(원기둥)는 직사각형을 한 변을 축으로 돌린 것이에요. **cono**(원뿔)는 직각 삼각형을 직각을 낀 한 변(cateto)을 축으로 돌린 것이에요. **sfera**(구)는 반원을 지름을 축으로 돌린 것이에요.",
+            "cites": [
+              19,
+              20,
+              21,
+              23,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il cilindro si ottiene dalla rotazione di un rettangolo attorno a un suo lato.",
+            "ko": "원기둥은 직사각형을 한 변을 축으로 돌리면 만들어져요.",
+            "cites": [
+              21,
+              19,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "원뿔에서 돌아간 직각 삼각형을 떠올려 보세요. 축이 된 변이 **altezza**(높이), 밑면을 그린 변이 **raggio**(반지름), 빗변이 **apotema**(모선)예요. 그래서 여기에도 피타고라스 정리를 써요. 반지름 3 cm, 높이 4 cm이면 apotema는 √(9 + 16) = **5 cm**예요.",
+            "cites": [
+              23,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**sfera**는 중심에서의 거리가 반지름(raggio)보다 작거나 같은 점을 모두 모은 입체예요. 트레카니 수학 백과사전에 따르면 구를 평면으로 자른 면은 **원**(cerchio)이고, 중심을 지나게 자를 때 가장 큰 원이 나와요.",
+            "cites": [
+              25,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il volume — 부피",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**volume**(부피)는 입체가 공간에서 차지하는 크기예요. 단위는 **metro cubo**(m³, 세제곱미터)처럼 세제곱이에요. 1 m³는 모서리가 1 m인 정육면체의 부피예요.",
+            "cites": [
+              27,
+              28,
+              30,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**각기둥과 원기둥**은 밑면의 넓이에 높이를 곱해요. 직육면체는 세 모서리를 곱하면 되니까 2 × 3 × 5 cm이면 **30 cm³**이고, 정육면체는 한 모서리를 세 번 곱해요. 원기둥은 밑면이 원이라 **πr²h**예요.",
+            "cites": [
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il volume del prisma è l'area della base per l'altezza.",
+            "ko": "각기둥의 부피는 밑면의 넓이 곱하기 높이예요.",
+            "cites": [
+              10,
+              11,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**각뿔과 원뿔**은 밑면과 높이가 같은 기둥의 **3분의 1**이에요. 밑면의 넓이에 높이를 곱한 다음 3으로 나눠요. 원뿔은 **πr²h ÷ 3**이에요. 반지름 3 cm, 높이 4 cm이면 9π × 4 ÷ 3 = **12π cm³**예요.",
+            "cites": [
+              16,
+              17,
+              23,
+              24,
+              9
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il volume del cono è un terzo del volume del cilindro con la stessa base e la stessa altezza.",
+            "ko": "원뿔의 부피는 밑면과 높이가 같은 원기둥 부피의 3분의 1이에요.",
+            "cites": [
+              23,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "다면체의 **겉넓이**(superficie totale)는 모든 면의 넓이를 더한 값이에요. 정육면체는 똑같은 정사각형이 6개라 한 모서리가 5 cm이면 6 × 25 = **150 cm²**예요. 직육면체는 2(ab + ac + bc)예요.",
+            "cites": [
+              12,
+              9,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**구**의 부피는 **4πr³ ÷ 3**이고, 겉넓이는 **4πr²**예요. 반지름이 3 cm이면 부피는 4π × 27 ÷ 3 = 36π cm³, 겉넓이는 4π × 9 = 36π cm²예요. 숫자가 같아도 단위가 달라요.",
+            "cites": [
+              26,
+              9
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말 정리",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "solido (남성, 복수 solidi)",
+                "ko": "입체, 입체 도형"
+              },
+              {
+                "it": "poliedro (남성, 복수 poliedri)",
+                "ko": "다면체"
+              },
+              {
+                "it": "faccia (여성, 복수 facce)",
+                "ko": "면; 얼굴"
+              },
+              {
+                "it": "spigolo (남성, 복수 spigoli)",
+                "ko": "모서리"
+              },
+              {
+                "it": "vertice (남성, 복수 vertici)",
+                "ko": "꼭짓점"
+              },
+              {
+                "it": "prisma (남성, 복수 prismi)",
+                "ko": "각기둥"
+              },
+              {
+                "it": "parallelepipedo (남성, 복수 parallelepipedi)",
+                "ko": "평행육면체"
+              },
+              {
+                "it": "cubo (남성, 복수 cubi)",
+                "ko": "정육면체"
+              },
+              {
+                "it": "piramide (여성, 복수 piramidi)",
+                "ko": "각뿔; 피라미드"
+              },
+              {
+                "it": "tetraedro (남성, 복수 tetraedri)",
+                "ko": "사면체"
+              },
+              {
+                "it": "cilindro (남성, 복수 cilindri)",
+                "ko": "원기둥"
+              },
+              {
+                "it": "cono (남성, 복수 coni)",
+                "ko": "원뿔"
+              },
+              {
+                "it": "sfera (여성, 복수 sfere)",
+                "ko": "구"
+              },
+              {
+                "it": "rotazione (여성, 복수 rotazioni)",
+                "ko": "회전"
+              },
+              {
+                "it": "apotema (남성, 복수 apotemi)",
+                "ko": "정각뿔 옆면의 높이, 원뿔의 모선; 정다각형의 중심에서 변까지의 거리"
+              },
+              {
+                "it": "volume (남성, 복수 volumi)",
+                "ko": "부피"
+              }
+            ],
+            "cites": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              31,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "문제와 보기를 이탈리아어로 냈어요. 먼저 facce, spigoli, vertici 가운데 무엇을 묻는지 확인하고, 부피 문제라면 끝이 뾰족한 입체인지 보세요. 뾰족하면 3으로 나눠요.",
+            "cites": [
+              3,
+              16,
+              23
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quanti spigoli ha un cubo?",
+            "choices": [
+              "4",
+              "6",
+              "8",
+              "12",
+              "24"
+            ],
+            "answer": 4,
+            "explain": "모서리(spigolo)는 **12개**예요. 6은 면(faccia)의 수, 8은 꼭짓점(vertice)의 수예요.",
+            "cites": [
+              14,
+              15
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un poliedro convesso ha 7 facce e 10 vertici. Quanti spigoli ha?",
+            "choices": [
+              "3",
+              "13",
+              "15",
+              "17",
+              "19"
+            ],
+            "answer": 3,
+            "explain": "오일러의 관계(relazione di Eulero)에서 모서리(spigolo)의 수는 7 + 10 − 2 = **15**예요. 오각기둥이 바로 이런 다면체예요. 17은 2를 빼지 않은 값이에요.",
+            "cites": [
+              3,
+              4
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale solido si ottiene dalla rotazione completa di un triangolo rettangolo attorno a un suo cateto?",
+            "choices": [
+              "Il cilindro",
+              "Il cono",
+              "La sfera",
+              "Il prisma",
+              "La piramide"
+            ],
+            "answer": 2,
+            "explain": "직각 삼각형을 직각을 낀 변(cateto) 둘레로 돌리면 **원뿔**(cono)이에요. 원기둥(cilindro)은 직사각형을 돌린 것이에요.",
+            "cites": [
+              23,
+              24,
+              19
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Una piramide ha la base quadrata con il lato di 6 cm. L'altezza della piramide è 10 cm. Qual è il volume?",
+            "choices": [
+              "120 cm³",
+              "180 cm³",
+              "216 cm³",
+              "360 cm³",
+              "60 cm³"
+            ],
+            "answer": 1,
+            "explain": "밑면의 넓이는 6 × 6 = 36 cm²이고, 부피(volume)는 36 × 10 ÷ 3 = **120 cm³**예요. 360은 3으로 나누는 것을 잊은 값, 곧 각기둥(prisma)의 부피예요.",
+            "cites": [
+              16,
+              17,
+              9
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Un cilindro ha il raggio di base di 3 cm e l'altezza di 10 cm. Qual è il volume?",
+            "choices": [
+              "30π cm³",
+              "60π cm³",
+              "180π cm³",
+              "300π cm³",
+              "90π cm³"
+            ],
+            "answer": 5,
+            "explain": "밑면의 넓이는 π × 3² = 9π cm²이고, 원기둥(cilindro)의 부피는 9π × 10 = **90π cm³**예요. 30π는 밑면과 높이가 같은 원뿔(cono)의 부피예요.",
+            "cites": [
+              21,
+              22,
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.pok.polimi.it/course/view.php?id=153",
+        "title": "POK Politecnico di Milano — Geometria e Rappresentazione per il Design"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/solido_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — solido"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/poliedro_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — poliedro"
+      },
+      {
+        "n": 4,
+        "url": "https://it.wikipedia.org/wiki/Poliedro",
+        "title": "Wikipedia (italiano) — Poliedro"
+      },
+      {
+        "n": 5,
+        "url": "https://it.wikipedia.org/wiki/Geometria_solida",
+        "title": "Wikipedia (italiano) — Geometria solida"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/vocabolario/spigolo/",
+        "title": "Treccani Vocabolario — spigolo"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/vocabolario/poliedro/",
+        "title": "Treccani Vocabolario — poliedro"
+      },
+      {
+        "n": 8,
+        "url": "https://sapere.virgilio.it/scuola/medie/matematica-geometria/la-geometria-solida/solidi-poliedri-prismi-piramidi",
+        "title": "Sapere Virgilio — I poliedri"
+      },
+      {
+        "n": 9,
+        "url": "https://sapere.virgilio.it/scuola/medie/matematica-geometria/la-geometria-solida/formulario-geometria-solida-superficie-volume",
+        "title": "Sapere Virgilio — Formulario di geometria solida: superficie e volume"
+      },
+      {
+        "n": 10,
+        "url": "https://www.treccani.it/enciclopedia/prisma_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — prisma"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/Prisma",
+        "title": "Wikipedia (italiano) — Prisma"
+      },
+      {
+        "n": 12,
+        "url": "https://www.treccani.it/enciclopedia/parallelepipedo_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — parallelepipedo"
+      },
+      {
+        "n": 13,
+        "url": "https://it.wikipedia.org/wiki/Parallelepipedo",
+        "title": "Wikipedia (italiano) — Parallelepipedo"
+      },
+      {
+        "n": 14,
+        "url": "https://www.treccani.it/enciclopedia/cubo_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — cubo"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/Cubo",
+        "title": "Wikipedia (italiano) — Cubo"
+      },
+      {
+        "n": 16,
+        "url": "https://www.treccani.it/enciclopedia/piramide_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — piramide"
+      },
+      {
+        "n": 17,
+        "url": "https://it.wikipedia.org/wiki/Piramide_(geometria)",
+        "title": "Wikipedia (italiano) — Piramide (geometria)"
+      },
+      {
+        "n": 18,
+        "url": "https://it.wikipedia.org/wiki/Solido_platonico",
+        "title": "Wikipedia (italiano) — Solido platonico"
+      },
+      {
+        "n": 19,
+        "url": "https://www.treccani.it/enciclopedia/solido-di-rotazione_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — solido di rotazione"
+      },
+      {
+        "n": 20,
+        "url": "https://it.wikipedia.org/wiki/Solido_di_rotazione",
+        "title": "Wikipedia (italiano) — Solido di rotazione"
+      },
+      {
+        "n": 21,
+        "url": "https://www.treccani.it/enciclopedia/cilindro_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — cilindro"
+      },
+      {
+        "n": 22,
+        "url": "https://it.wikipedia.org/wiki/Cilindro_(geometria)",
+        "title": "Wikipedia (italiano) — Cilindro (geometria)"
+      },
+      {
+        "n": 23,
+        "url": "https://www.treccani.it/enciclopedia/cono_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — cono"
+      },
+      {
+        "n": 24,
+        "url": "https://it.wikipedia.org/wiki/Cono",
+        "title": "Wikipedia (italiano) — Cono"
+      },
+      {
+        "n": 25,
+        "url": "https://www.treccani.it/enciclopedia/sfera_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — sfera"
+      },
+      {
+        "n": 26,
+        "url": "https://it.wikipedia.org/wiki/Sfera",
+        "title": "Wikipedia (italiano) — Sfera"
+      },
+      {
+        "n": 27,
+        "url": "https://www.treccani.it/enciclopedia/volume_(Enciclopedia-della-Matematica)/",
+        "title": "Treccani Enciclopedia della Matematica — volume"
+      },
+      {
+        "n": 28,
+        "url": "https://www.treccani.it/vocabolario/volume/",
+        "title": "Treccani Vocabolario — volume"
+      },
+      {
+        "n": 29,
+        "url": "https://en.wikipedia.org/wiki/Rectangular_cuboid",
+        "title": "Wikipedia (English) — Rectangular cuboid"
+      },
+      {
+        "n": 30,
+        "url": "https://it.wikipedia.org/wiki/Metro_cubo",
+        "title": "Wikipedia (italiano) — Metro cubo"
+      },
+      {
+        "n": 31,
+        "url": "https://www.treccani.it/vocabolario/apotema/",
+        "title": "Treccani Vocabolario — apotema"
+      },
+      {
+        "n": 32,
+        "url": "https://en.wiktionary.org/wiki/solido",
+        "title": "Wiktionary — solido"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wiktionary.org/wiki/poliedro",
+        "title": "Wiktionary — poliedro"
+      },
+      {
+        "n": 34,
+        "url": "https://en.wiktionary.org/wiki/faccia",
+        "title": "Wiktionary — faccia"
+      },
+      {
+        "n": 35,
+        "url": "https://en.wiktionary.org/wiki/spigolo",
+        "title": "Wiktionary — spigolo"
+      },
+      {
+        "n": 36,
+        "url": "https://en.wiktionary.org/wiki/vertice",
+        "title": "Wiktionary — vertice"
+      },
+      {
+        "n": 37,
+        "url": "https://en.wiktionary.org/wiki/prisma",
+        "title": "Wiktionary — prisma"
+      },
+      {
+        "n": 38,
+        "url": "https://en.wiktionary.org/wiki/parallelepipedo",
+        "title": "Wiktionary — parallelepipedo"
+      },
+      {
+        "n": 39,
+        "url": "https://en.wiktionary.org/wiki/cubo",
+        "title": "Wiktionary — cubo"
+      },
+      {
+        "n": 40,
+        "url": "https://en.wiktionary.org/wiki/piramide",
+        "title": "Wiktionary — piramide"
+      },
+      {
+        "n": 41,
+        "url": "https://en.wiktionary.org/wiki/tetraedro",
+        "title": "Wiktionary — tetraedro"
+      },
+      {
+        "n": 42,
+        "url": "https://en.wiktionary.org/wiki/cilindro",
+        "title": "Wiktionary — cilindro"
+      },
+      {
+        "n": 43,
+        "url": "https://en.wiktionary.org/wiki/cono",
+        "title": "Wiktionary — cono"
+      },
+      {
+        "n": 44,
+        "url": "https://en.wiktionary.org/wiki/sfera",
+        "title": "Wiktionary — sfera"
+      },
+      {
+        "n": 45,
+        "url": "https://en.wiktionary.org/wiki/volume",
+        "title": "Wiktionary — volume"
+      },
+      {
+        "n": 46,
+        "url": "https://en.wiktionary.org/wiki/apotema",
+        "title": "Wiktionary — apotema"
+      },
+      {
+        "n": 47,
+        "url": "https://en.wiktionary.org/wiki/rotazione",
+        "title": "Wiktionary — rotazione"
+      }
+    ],
+    "written": "2026-12-31",
+    "checked": "2026-12-31"
   }
 ]
