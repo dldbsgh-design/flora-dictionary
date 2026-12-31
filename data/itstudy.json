@@ -3669,5 +3669,783 @@
     ],
     "written": "2026-12-30",
     "checked": "2026-12-30"
+  },
+  {
+    "id": "ultima-cena-leonardo-reading",
+    "no": 9,
+    "subject": "이탈리아어 독해",
+    "stage": "입문",
+    "title": "최후의 만찬 — 밀라노에 있는 레오나르도의 벽화 읽기",
+    "version": "TOLD 디자인 2027/28",
+    "needs": [
+      "olivetti-valentine-reading",
+      "it-preposizioni",
+      "it-presente-regolari"
+    ],
+    "sections": [
+      {
+        "heading": "Prima di leggere — 읽기 전에",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이번 지문은 레오나르도 다 빈치의 벽화 **〈최후의 만찬〉**(L'Ultima Cena)에 대한 글이에요. 이 그림은 밀라노의 산타 마리아 델레 그라치에(Santa Maria delle Grazie) 수도원 식당 벽에 있어요.",
+            "cites": [
+              1,
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "아래 지문은 박물관 공식 자료, 이탈리아 유네스코 위원회, 이탈리아어 위키백과의 내용을 쉬운 이탈리아어로 다시 쓴 거예요. 동사는 모두 **현재형**이에요. 낱말을 먼저 훑어보고, 이탈리아어로 한 번 읽은 다음 한국어 뜻을 확인하세요.",
+            "cites": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Parole nuove — 새 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "ultimo (ultima)",
+                "ko": "마지막의"
+              },
+              {
+                "it": "cena",
+                "ko": "저녁 식사"
+              },
+              {
+                "it": "dipinto",
+                "ko": "그림"
+              },
+              {
+                "it": "opera",
+                "ko": "작품"
+              },
+              {
+                "it": "murale",
+                "ko": "벽의, 벽에 있는"
+              },
+              {
+                "it": "refettorio",
+                "ko": "(수도원·학교 등의) 공동 식당"
+              },
+              {
+                "it": "convento",
+                "ko": "수도원, 수녀원"
+              },
+              {
+                "it": "dipingere (dipinge)",
+                "ko": "그리다, 칠하다"
+              },
+              {
+                "it": "duca",
+                "ko": "공작 (귀족의 칭호)"
+              },
+              {
+                "it": "lavorare (lavora)",
+                "ko": "일하다, 작업하다"
+              },
+              {
+                "it": "tavola",
+                "ko": "식탁"
+              },
+              {
+                "it": "dodici",
+                "ko": "열둘, 12"
+              },
+              {
+                "it": "apostolo (apostoli)",
+                "ko": "사도 (예수의 제자)"
+              },
+              {
+                "it": "parlare (parla)",
+                "ko": "말하다"
+              },
+              {
+                "it": "traditore",
+                "ko": "배신자"
+              },
+              {
+                "it": "sorpreso (sorpresi)",
+                "ko": "놀란"
+              },
+              {
+                "it": "affresco",
+                "ko": "프레스코화"
+              },
+              {
+                "it": "intonaco",
+                "ko": "회반죽 (벽에 바르는 것)"
+              },
+              {
+                "it": "asciutto",
+                "ko": "마른"
+              },
+              {
+                "it": "tecnica",
+                "ko": "기법, 기술"
+              },
+              {
+                "it": "lentamente",
+                "ko": "천천히"
+              },
+              {
+                "it": "fragile",
+                "ko": "약한, 망가지기 쉬운"
+              },
+              {
+                "it": "visita",
+                "ko": "방문, 관람"
+              },
+              {
+                "it": "durare (dura)",
+                "ko": "(시간이) 걸리다, 계속되다"
+              },
+              {
+                "it": "quindici",
+                "ko": "열다섯, 15"
+              },
+              {
+                "it": "minuto (minuti)",
+                "ko": "분 (시간)"
+              },
+              {
+                "it": "prenotazione",
+                "ko": "예약"
+              },
+              {
+                "it": "obbligatorio (obbligatoria)",
+                "ko": "꼭 해야 하는, 의무인"
+              }
+            ],
+            "cites": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il testo — 지문",
+        "blocks": [
+          {
+            "type": "it",
+            "it": "L'Ultima Cena è un dipinto murale di Leonardo da Vinci.",
+            "ko": "〈최후의 만찬〉은 레오나르도 다 빈치의 벽화예요.",
+            "cites": [
+              1,
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il dipinto è a Milano, nel refettorio del convento di Santa Maria delle Grazie.",
+            "ko": "그림은 밀라노의 산타 마리아 델레 그라치에 수도원 식당에 있어요.",
+            "cites": [
+              1,
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Leonardo dipinge l'opera per il duca di Milano, Ludovico il Moro.",
+            "ko": "레오나르도는 밀라노 공작 루도비코 일 모로를 위해 이 작품을 그려요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Secondo il museo, Leonardo lavora al dipinto dal 1494 al 1498 circa.",
+            "ko": "박물관에 따르면, 레오나르도는 1494년부터 1498년 무렵까지 이 그림을 작업해요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel dipinto, Gesù è a tavola con i dodici apostoli.",
+            "ko": "그림에서 예수는 열두 사도와 함께 식탁에 있어요.",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Gesù parla di un traditore e gli apostoli sono sorpresi.",
+            "ko": "예수는 배신자 이야기를 하고, 사도들은 놀라요.",
+            "cites": [
+              1,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'opera non è un affresco: Leonardo dipinge sull'intonaco asciutto.",
+            "ko": "이 작품은 프레스코화가 아니에요. 레오나르도는 마른 회반죽 위에 그려요.",
+            "cites": [
+              1,
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Con questa tecnica Leonardo lavora lentamente, ma il dipinto è molto fragile.",
+            "ko": "이 기법으로 레오나르도는 천천히 작업하지만, 그림은 아주 약해요.",
+            "cites": [
+              2,
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Secondo il museo, oggi la visita dura quindici minuti e la prenotazione è obbligatoria.",
+            "ko": "박물관에 따르면, 지금 관람 시간은 15분이고 예약은 꼭 해야 해요.",
+            "cites": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Note sul testo — 지문 더 알기",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**이름이 두 개예요.** 이 그림은 **Cenacolo**(체나콜로)라고도 불려요. Treccani 사전은 cenacolo를 고대 로마에서 저녁을 먹던 방이라고 풀이하고, 최후의 만찬을 그린 그림이라는 뜻도 함께 적어요.",
+            "cites": [
+              1,
+              2,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**refettorio**는 수도원이나 학교처럼 여럿이 지내는 곳에서 함께 식사하는 방이에요. 박물관은 옛날에 도미니코회 수도사들이 이 방에서 식사했다고 적어요.",
+            "cites": [
+              3,
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**그린 때는 자료마다 조금 달라요.** 박물관 소개 자료와 이탈리아어 위키백과는 1494~1498년으로 적어요. 박물관 누리집의 작품 정보 칸은 1495~1498년, 이탈리아 유네스코 위원회는 1495~1497년이에요. 그래서 지문에 \"Secondo il museo\"(박물관에 따르면)라고 썼어요.",
+            "cites": [
+              1,
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**affresco**(프레스코)는 아직 마르지 않은 회반죽에 색을 칠하는 기법이에요. 회반죽이 마르면서 색이 굳어 붙어요. 레오나르도는 천천히 작업하고 고칠 수 있도록 마른 벽에 그렸는데, 그 때문에 그림이 잘 상하게 됐어요.",
+            "cites": [
+              3,
+              5,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "1943년 8월 폭격으로 식당의 둥근 천장이 무너졌지만 그림은 남았어요. 피닌 브람빌라 바르칠론(Pinin Brambilla Barcilon)이 이끈 마지막 복원은 20년 넘게 걸려 1999년에 끝났어요.",
+            "cites": [
+              1,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 그림은 성당, 수도원과 함께 **1980년** 유네스코 세계유산이 됐어요.",
+            "cites": [
+              1,
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "지문의 **nel**과 **sull'**을 보세요. nel = in + il(…안에), sull' = su + l'(…위에)처럼 전치사와 정관사가 하나로 붙은 말이에요. \"nel refettorio\"(식당에), \"sull'intonaco\"(회반죽 위에)처럼 써요.",
+            "cites": [
+              37,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "실제 시험처럼 **지문에 적힌 내용만으로** 답을 고르세요. 문제와 보기는 이탈리아어예요. 문제와 보기에 나오는 새 낱말은 바로 아래에 있어요.",
+            "cites": [
+              3,
+              5
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "chiesa",
+                "ko": "성당, 교회"
+              },
+              {
+                "it": "biblioteca",
+                "ko": "도서관"
+              },
+              {
+                "it": "castello",
+                "ko": "성"
+              },
+              {
+                "it": "papa",
+                "ko": "교황"
+              },
+              {
+                "it": "re",
+                "ko": "왕"
+              },
+              {
+                "it": "pittore",
+                "ko": "화가"
+              },
+              {
+                "it": "perché",
+                "ko": "왜, …때문에"
+              },
+              {
+                "it": "legno",
+                "ko": "나무 (재료)"
+              },
+              {
+                "it": "dieci",
+                "ko": "열, 10"
+              },
+              {
+                "it": "velocemente",
+                "ko": "빠르게"
+              },
+              {
+                "it": "vero (vera)",
+                "ko": "참인, 맞는"
+              }
+            ],
+            "cites": [
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Dov'è l'Ultima Cena?",
+            "choices": [
+              "In una chiesa di Roma",
+              "In un museo di Firenze",
+              "In una biblioteca di Torino",
+              "Nel refettorio di un convento a Milano",
+              "In un castello di Venezia"
+            ],
+            "answer": 4,
+            "explain": "둘째 문장 \"Il dipinto è a Milano, **nel refettorio del convento** di Santa Maria delle Grazie.\"에 답이 있어요.",
+            "cites": [
+              3,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Per chi dipinge Leonardo l'Ultima Cena?",
+            "choices": [
+              "Per il papa",
+              "Per il duca di Milano",
+              "Per il re di Francia",
+              "Per un apostolo",
+              "Per un pittore di Firenze"
+            ],
+            "answer": 2,
+            "explain": "셋째 문장 \"Leonardo dipinge l'opera **per il duca di Milano**, Ludovico il Moro.\"에 답이 있어요.",
+            "cites": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Nel dipinto, di chi parla Gesù?",
+            "choices": [
+              "Del duca di Milano",
+              "Di Leonardo",
+              "Del papa",
+              "Di un pittore",
+              "Di un traditore"
+            ],
+            "answer": 5,
+            "explain": "여섯째 문장 \"Gesù parla **di un traditore** e gli apostoli sono sorpresi.\"에 답이 있어요.",
+            "cites": [
+              1,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Perché l'Ultima Cena non è un affresco?",
+            "choices": [
+              "Perché Leonardo dipinge sull'intonaco asciutto.",
+              "Perché Leonardo dipinge sul legno.",
+              "Perché il dipinto è a Milano.",
+              "Perché gli apostoli sono dodici.",
+              "Perché la visita dura quindici minuti."
+            ],
+            "answer": 1,
+            "explain": "일곱째 문장 \"L'opera non è un affresco: Leonardo dipinge **sull'intonaco asciutto**.\"에 답이 있어요. C, D, E는 지문에 있는 내용이지만 프레스코화가 아닌 까닭은 아니에요.",
+            "cites": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Secondo il testo, quale frase è vera?",
+            "choices": [
+              "La prenotazione non è obbligatoria.",
+              "Leonardo lavora velocemente.",
+              "La visita dura quindici minuti.",
+              "Gli apostoli nel dipinto sono dieci.",
+              "Ludovico il Moro è un pittore."
+            ],
+            "answer": 3,
+            "explain": "아홉째 문장 \"…la visita **dura quindici minuti** e la prenotazione è obbligatoria.\" 때문에 C가 맞고 A는 틀려요. 레오나르도는 천천히 작업하고(여덟째 문장), 사도는 열두 명이고(다섯째 문장), 루도비코 일 모로는 공작이에요(셋째 문장).",
+            "cites": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://it.wikipedia.org/wiki/Ultima_Cena_(Leonardo)",
+        "title": "Wikipedia (it) — Ultima Cena (Leonardo)"
+      },
+      {
+        "n": 2,
+        "url": "https://cenacolovinciano.org/museo/le-opere/ultima-cena-leonardo-da-vinci-1452-1519/",
+        "title": "Museo del Cenacolo Vinciano — Ultima Cena, Leonardo da Vinci"
+      },
+      {
+        "n": 3,
+        "url": "https://cenacolovinciano.org/wp-content/uploads/2023/07/Museo-del-Cenacolo-Vinciano.pdf",
+        "title": "Museo del Cenacolo Vinciano — scheda del museo (PDF)"
+      },
+      {
+        "n": 4,
+        "url": "https://cenacolovinciano.org/info/",
+        "title": "Museo del Cenacolo Vinciano — Info utili"
+      },
+      {
+        "n": 5,
+        "url": "https://www.unesco.it/it/unesco-vicino-a-te/siti-patrimonio-mondiale/la-chiesa-e-il-convento-domenicano-di-santa-maria-delle-grazie-e-il-cenacolo-di-leonardo-da-vinci/",
+        "title": "Commissione Nazionale Italiana per l'UNESCO — Santa Maria delle Grazie e il Cenacolo"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/vocabolario/cenacolo/",
+        "title": "Treccani Vocabolario — cenacolo"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/vocabolario/refettorio/",
+        "title": "Treccani Vocabolario — refettorio"
+      },
+      {
+        "n": 8,
+        "url": "https://www.treccani.it/vocabolario/affresco/",
+        "title": "Treccani Vocabolario — affresco"
+      },
+      {
+        "n": 9,
+        "url": "https://en.wiktionary.org/wiki/ultimo",
+        "title": "Wiktionary — ultimo"
+      },
+      {
+        "n": 10,
+        "url": "https://en.wiktionary.org/wiki/cena",
+        "title": "Wiktionary — cena"
+      },
+      {
+        "n": 11,
+        "url": "https://en.wiktionary.org/wiki/dipinto",
+        "title": "Wiktionary — dipinto"
+      },
+      {
+        "n": 12,
+        "url": "https://en.wiktionary.org/wiki/opera",
+        "title": "Wiktionary — opera"
+      },
+      {
+        "n": 13,
+        "url": "https://en.wiktionary.org/wiki/murale",
+        "title": "Wiktionary — murale"
+      },
+      {
+        "n": 14,
+        "url": "https://en.wiktionary.org/wiki/refettorio",
+        "title": "Wiktionary — refettorio"
+      },
+      {
+        "n": 15,
+        "url": "https://en.wiktionary.org/wiki/convento",
+        "title": "Wiktionary — convento"
+      },
+      {
+        "n": 16,
+        "url": "https://en.wiktionary.org/wiki/dipingere",
+        "title": "Wiktionary — dipingere"
+      },
+      {
+        "n": 17,
+        "url": "https://en.wiktionary.org/wiki/duca",
+        "title": "Wiktionary — duca"
+      },
+      {
+        "n": 18,
+        "url": "https://en.wiktionary.org/wiki/lavorare",
+        "title": "Wiktionary — lavorare"
+      },
+      {
+        "n": 19,
+        "url": "https://en.wiktionary.org/wiki/tavola",
+        "title": "Wiktionary — tavola"
+      },
+      {
+        "n": 20,
+        "url": "https://en.wiktionary.org/wiki/dodici",
+        "title": "Wiktionary — dodici"
+      },
+      {
+        "n": 21,
+        "url": "https://en.wiktionary.org/wiki/apostolo",
+        "title": "Wiktionary — apostolo"
+      },
+      {
+        "n": 22,
+        "url": "https://en.wiktionary.org/wiki/parlare",
+        "title": "Wiktionary — parlare"
+      },
+      {
+        "n": 23,
+        "url": "https://en.wiktionary.org/wiki/traditore",
+        "title": "Wiktionary — traditore"
+      },
+      {
+        "n": 24,
+        "url": "https://en.wiktionary.org/wiki/sorpreso",
+        "title": "Wiktionary — sorpreso"
+      },
+      {
+        "n": 25,
+        "url": "https://en.wiktionary.org/wiki/affresco",
+        "title": "Wiktionary — affresco"
+      },
+      {
+        "n": 26,
+        "url": "https://en.wiktionary.org/wiki/intonaco",
+        "title": "Wiktionary — intonaco"
+      },
+      {
+        "n": 27,
+        "url": "https://en.wiktionary.org/wiki/asciutto",
+        "title": "Wiktionary — asciutto"
+      },
+      {
+        "n": 28,
+        "url": "https://en.wiktionary.org/wiki/tecnica",
+        "title": "Wiktionary — tecnica"
+      },
+      {
+        "n": 29,
+        "url": "https://en.wiktionary.org/wiki/lentamente",
+        "title": "Wiktionary — lentamente"
+      },
+      {
+        "n": 30,
+        "url": "https://en.wiktionary.org/wiki/fragile",
+        "title": "Wiktionary — fragile"
+      },
+      {
+        "n": 31,
+        "url": "https://en.wiktionary.org/wiki/visita",
+        "title": "Wiktionary — visita"
+      },
+      {
+        "n": 32,
+        "url": "https://en.wiktionary.org/wiki/durare",
+        "title": "Wiktionary — durare"
+      },
+      {
+        "n": 33,
+        "url": "https://en.wiktionary.org/wiki/quindici",
+        "title": "Wiktionary — quindici"
+      },
+      {
+        "n": 34,
+        "url": "https://en.wiktionary.org/wiki/minuto",
+        "title": "Wiktionary — minuto"
+      },
+      {
+        "n": 35,
+        "url": "https://en.wiktionary.org/wiki/prenotazione",
+        "title": "Wiktionary — prenotazione"
+      },
+      {
+        "n": 36,
+        "url": "https://en.wiktionary.org/wiki/obbligatorio",
+        "title": "Wiktionary — obbligatorio"
+      },
+      {
+        "n": 37,
+        "url": "https://en.wiktionary.org/wiki/nel",
+        "title": "Wiktionary — nel"
+      },
+      {
+        "n": 38,
+        "url": "https://en.wiktionary.org/wiki/sull%27",
+        "title": "Wiktionary — sull'"
+      },
+      {
+        "n": 39,
+        "url": "https://en.wiktionary.org/wiki/chiesa",
+        "title": "Wiktionary — chiesa"
+      },
+      {
+        "n": 40,
+        "url": "https://en.wiktionary.org/wiki/biblioteca",
+        "title": "Wiktionary — biblioteca"
+      },
+      {
+        "n": 41,
+        "url": "https://en.wiktionary.org/wiki/castello",
+        "title": "Wiktionary — castello"
+      },
+      {
+        "n": 42,
+        "url": "https://en.wiktionary.org/wiki/papa",
+        "title": "Wiktionary — papa"
+      },
+      {
+        "n": 43,
+        "url": "https://en.wiktionary.org/wiki/re",
+        "title": "Wiktionary — re"
+      },
+      {
+        "n": 44,
+        "url": "https://en.wiktionary.org/wiki/pittore",
+        "title": "Wiktionary — pittore"
+      },
+      {
+        "n": 45,
+        "url": "https://en.wiktionary.org/wiki/perch%C3%A9",
+        "title": "Wiktionary — perché"
+      },
+      {
+        "n": 46,
+        "url": "https://en.wiktionary.org/wiki/legno",
+        "title": "Wiktionary — legno"
+      },
+      {
+        "n": 47,
+        "url": "https://en.wiktionary.org/wiki/dieci",
+        "title": "Wiktionary — dieci"
+      },
+      {
+        "n": 48,
+        "url": "https://en.wiktionary.org/wiki/velocemente",
+        "title": "Wiktionary — velocemente"
+      },
+      {
+        "n": 49,
+        "url": "https://en.wiktionary.org/wiki/vero",
+        "title": "Wiktionary — vero"
+      }
+    ],
+    "written": "2027-01-01",
+    "checked": "2027-01-01"
   }
 ]
