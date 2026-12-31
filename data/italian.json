@@ -7221,5 +7221,806 @@
       "https://ssharoff.github.io/kelly/it_m3.xls"
     ],
     "checked": "2026-12-25"
+  },
+  {
+    "id": "banca",
+    "name": "banca",
+    "ipa": "ˈban.ka",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "banche",
+    "meanings": [
+      "은행"
+    ],
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A2",
+    "related": [
+      "conto",
+      "pagare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/banca/",
+      "https://en.wiktionary.org/wiki/banca",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "conto",
+    "name": "conto",
+    "ipa": "ˈkon.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "conti",
+    "meanings": [
+      "계산, 셈",
+      "(은행) 계좌",
+      "(식당·호텔 등의) 계산서, 청구액"
+    ],
+    "note": "Treccani는 \"aprire un conto\"(계좌를 열다), \"c. corrente\"(당좌·보통 계좌) 같은 은행 쓰임과, 일상에서 치러야 할 돈을 가리키는 쓰임을 따로 설명한다.",
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A1",
+    "related": [
+      "banca",
+      "pagare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/conto/",
+      "https://en.wiktionary.org/wiki/conto",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "pagare",
+    "name": "pagare",
+    "ipa": "paˈɡa.re",
+    "pos": "동사",
+    "meanings": [
+      "(돈·요금·세금·집세 등을) 내다, 지불하다"
+    ],
+    "note": "조동사는 avere(Wiktionary). Treccani는 \"pagare il conto\"(계산하다), \"pagare in contanti\"(현금으로 내다) 같은 쓰임을 든다.",
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A1",
+    "related": [
+      "pagamento",
+      "conto"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/pagare/",
+      "https://en.wiktionary.org/wiki/pagare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "pagamento",
+    "name": "pagamento",
+    "ipa": "pa.ɡaˈmen.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "pagamenti",
+    "meanings": [
+      "지불, 납부"
+    ],
+    "note": "Treccani는 \"a pagamento\"(유료로), \"pagamento in contanti\"(현금 지불) 같은 쓰임을 든다.",
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A2",
+    "related": [
+      "pagare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/pagamento/",
+      "https://en.wiktionary.org/wiki/pagamento",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "telefono",
+    "name": "telefono",
+    "ipa": "teˈlɛ.fo.no",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "telefoni",
+    "meanings": [
+      "전화, 전화기"
+    ],
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A2",
+    "related": [
+      "cellulare",
+      "numero",
+      "chiamare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/telefono/",
+      "https://en.wiktionary.org/wiki/telefono",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "numero",
+    "name": "numero",
+    "ipa": "ˈnu.me.ro",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "numeri",
+    "meanings": [
+      "수, 숫자",
+      "번호 (순서·전화 등)"
+    ],
+    "note": "Treccani는 전화번호를 말할 때 numero라는 낱말을 흔히 생략한다고 적는다(\"la parola numero è spesso sottintesa\").",
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A1",
+    "related": [
+      "telefono"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/numero/",
+      "https://en.wiktionary.org/wiki/numero",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "messaggio",
+    "name": "messaggio",
+    "ipa": "mesˈsad.d͡ʒo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "messaggi",
+    "meanings": [
+      "메시지, 전갈 (전하는 소식·알림)"
+    ],
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A1",
+    "related": [
+      "telefono",
+      "chiamare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/messaggio/",
+      "https://en.wiktionary.org/wiki/messaggio",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "chiamare",
+    "name": "chiamare",
+    "ipa": "kjaˈma.re",
+    "pos": "동사",
+    "meanings": [
+      "부르다"
+    ],
+    "note": "조동사는 avere(Wiktionary).",
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A1",
+    "related": [
+      "telefono",
+      "messaggio"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/chiamare/",
+      "https://en.wiktionary.org/wiki/chiamare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "versare",
+    "name": "versare",
+    "ipa": "verˈsa.re",
+    "pos": "동사",
+    "meanings": [
+      "(액체·알갱이 등을) 붓다, 쏟다",
+      "(돈을) 납입하다, 입금하다"
+    ],
+    "note": "조동사는 avere(Wiktionary). 돈을 내는 뜻은 Treccani와 it.wiktionary에 실려 있다.",
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "A2",
+    "related": [
+      "pagare",
+      "banca"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/versare1/",
+      "https://en.wiktionary.org/wiki/versare",
+      "https://it.wiktionary.org/wiki/versare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "cellulare",
+    "name": "cellulare",
+    "ipa": "t͡ʃel.luˈla.re",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "cellulari",
+    "meanings": [
+      "휴대전화"
+    ],
+    "note": "Treccani의 telefono 항목은 \"cellulare\"가 휴대 전화(telefonino)를 가리키는 말로 굳어졌다고 적는다. Wiktionary는 telefonino, telefono cellulare를 같은 뜻의 말로 든다.",
+    "topics": [
+      "은행과 휴대폰"
+    ],
+    "level": "B2",
+    "related": [
+      "telefono"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/telefono/",
+      "https://en.wiktionary.org/wiki/cellulare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "negozio",
+    "name": "negozio",
+    "ipa": "neˈɡɔt.t͡sjo",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "negozi",
+    "meanings": [
+      "가게, 상점"
+    ],
+    "note": "Treccani는 negozio가 bottega와 비슷한 말이며 bottega는 요즘 덜 쓴다고 설명한다.",
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A2",
+    "related": [
+      "mercato",
+      "comprare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/negozio/",
+      "https://en.wiktionary.org/wiki/negozio",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "mercato",
+    "name": "mercato",
+    "ipa": "merˈka.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "mercati",
+    "meanings": [
+      "시장 (물건을 사고파는 곳)",
+      "(경제) 시장"
+    ],
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A1",
+    "related": [
+      "negozio",
+      "prezzo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/mercato/",
+      "https://en.wiktionary.org/wiki/mercato",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "spesa",
+    "name": "spesa",
+    "ipa": "ˈspe.za",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "spese",
+    "meanings": [
+      "지출, 비용",
+      "장보기, 장 본 물건"
+    ],
+    "note": "Wiktionary는 전통 발음 ˈspe.sa도 적는다. Treccani는 \"fare la spesa\"를 식료품·생활용품을 사는 것으로 설명한다.",
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A1",
+    "related": [
+      "prezzo",
+      "comprare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/spesa/",
+      "https://en.wiktionary.org/wiki/spesa",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "prezzo",
+    "name": "prezzo",
+    "ipa": "ˈprɛt.t͡so",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "prezzi",
+    "meanings": [
+      "가격, 값"
+    ],
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A1",
+    "related": [
+      "costare",
+      "comprare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/prezzo/",
+      "https://en.wiktionary.org/wiki/prezzo",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "costare",
+    "name": "costare",
+    "ipa": "kosˈta.re",
+    "pos": "동사",
+    "meanings": [
+      "값이 나가다, 비용이 들다"
+    ],
+    "note": "조동사는 essere(Treccani, Wiktionary). 예: \"quanto costa?\"(얼마예요?)는 Treccani에 실린 쓰임이다.",
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A2",
+    "related": [
+      "prezzo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/costare/",
+      "https://en.wiktionary.org/wiki/costare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "comprare",
+    "name": "comprare",
+    "ipa": "komˈpra.re",
+    "pos": "동사",
+    "meanings": [
+      "사다, 구입하다"
+    ],
+    "note": "comperare로도 쓴다(Treccani, Wiktionary). 반대말은 vendere.",
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A2",
+    "related": [
+      "vendere",
+      "prezzo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/comprare/",
+      "https://en.wiktionary.org/wiki/comprare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "vendere",
+    "name": "vendere",
+    "ipa": "ˈven.de.re",
+    "pos": "동사",
+    "meanings": [
+      "팔다"
+    ],
+    "note": "반대말은 comprare(Treccani, Wiktionary).",
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A2",
+    "related": [
+      "comprare",
+      "prezzo"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/vendere/",
+      "https://en.wiktionary.org/wiki/vendere",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "mangiare",
+    "name": "mangiare",
+    "ipa": "manˈd͡ʒa.re",
+    "pos": "동사",
+    "meanings": [
+      "먹다"
+    ],
+    "note": "조동사는 avere(Wiktionary).",
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A2",
+    "related": [
+      "carne",
+      "acqua"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/mangiare/",
+      "https://en.wiktionary.org/wiki/mangiare",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "acqua",
+    "name": "acqua",
+    "ipa": "ˈak.kwa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "acque",
+    "meanings": [
+      "물"
+    ],
+    "examples": [
+      {
+        "it": "Molti pensano che in un impianto di trattamento delle acque reflue entra acqua sporca da una parte e come per magia esce acqua pulita dall’altra.",
+        "ko": "많은 사람들이 하수 처리 시설에서는 한쪽으로 더러운 물이 들어가고 다른 쪽으로는 마법처럼 깨끗한 물이 나온다고 생각한다."
+      }
+    ],
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A1",
+    "related": [
+      "carne"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/acqua/",
+      "https://en.wiktionary.org/wiki/acqua",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "carne",
+    "name": "carne",
+    "ipa": "ˈkar.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "carni",
+    "meanings": [
+      "고기, 살"
+    ],
+    "topics": [
+      "장보기와 식당"
+    ],
+    "level": "A2",
+    "related": [
+      "mangiare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/carne/",
+      "https://en.wiktionary.org/wiki/carne",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "errore",
+    "name": "errore",
+    "ipa": "erˈro.re",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "errori",
+    "meanings": [
+      "실수, 잘못, 오류"
+    ],
+    "topics": [
+      "시험"
+    ],
+    "level": "A2",
+    "related": [
+      "sbagliato",
+      "corretto"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/errore/",
+      "https://en.wiktionary.org/wiki/errore",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "corretto",
+    "name": "corretto",
+    "ipa": "korˈrɛt.to",
+    "pos": "형용사",
+    "meanings": [
+      "올바른, 틀린 데가 없는"
+    ],
+    "note": "여성형 corretta, 남성 복수 corretti, 여성 복수 corrette(Wiktionary). correggere의 과거분사(고친)로도 쓴다. 반대말은 incorretto(Wiktionary).",
+    "topics": [
+      "시험"
+    ],
+    "level": "B1",
+    "related": [
+      "sbagliato",
+      "errore",
+      "giusto"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/corretto/",
+      "https://en.wiktionary.org/wiki/corretto",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "giusto",
+    "name": "giusto",
+    "ipa": "ˈd͡ʒus.to",
+    "pos": "형용사",
+    "meanings": [
+      "정의로운, 공정한",
+      "옳은, 알맞은"
+    ],
+    "note": "여성형 giusta, 남성 복수 giusti, 여성 복수 giuste(Wiktionary). 반대말은 ingiusto(Wiktionary). 부사로도 쓴다(Wiktionary).",
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "sbagliato",
+      "corretto"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/giusto/",
+      "https://en.wiktionary.org/wiki/giusto",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "sbagliato",
+    "name": "sbagliato",
+    "ipa": "zbaʎˈʎa.to",
+    "pos": "형용사",
+    "meanings": [
+      "틀린, 잘못된"
+    ],
+    "note": "여성형 sbagliata, 남성 복수 sbagliati, 여성 복수 sbagliate(Wiktionary). 반대말로 giusto, corretto를 든다(Wiktionary). sbagliare의 과거분사로도 쓴다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "B2",
+    "related": [
+      "errore",
+      "giusto",
+      "corretto"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/sbagliato/",
+      "https://en.wiktionary.org/wiki/sbagliato",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "argomento",
+    "name": "argomento",
+    "ipa": "ar.ɡoˈmen.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "argomenti",
+    "meanings": [
+      "주제, 화제",
+      "논거, 근거"
+    ],
+    "examples": [
+      {
+        "it": "Ritorniamo sull’argomento.",
+        "ko": "그 주제로 다시 돌아가자."
+      },
+      {
+        "it": "Questo argomento è inconfutabile.",
+        "ko": "이 논거는 반박할 수 없다."
+      }
+    ],
+    "topics": [
+      "시험"
+    ],
+    "level": "A1",
+    "related": [
+      "domanda",
+      "risposta"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/argomento/",
+      "https://en.wiktionary.org/wiki/argomento",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "riga",
+    "name": "riga",
+    "ipa": "ˈri.ɡa",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "righe",
+    "meanings": [
+      "줄, 선",
+      "줄무늬"
+    ],
+    "note": "Wiktionary는 자(righello)라는 뜻도 적는다.",
+    "topics": [
+      "시험"
+    ],
+    "level": "B1",
+    "related": [
+      "righello",
+      "linea"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/riga/",
+      "https://en.wiktionary.org/wiki/riga",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "opzione",
+    "name": "opzione",
+    "ipa": "opˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "opzioni",
+    "meanings": [
+      "선택, 옵션"
+    ],
+    "topics": [
+      "시험"
+    ],
+    "level": "B1",
+    "related": [
+      "scegliere"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/opzione1/",
+      "https://en.wiktionary.org/wiki/opzione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "alternativa",
+    "name": "alternativa",
+    "ipa": "al.ter.naˈti.va",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "alternative",
+    "meanings": [
+      "대안, (둘 중 하나의) 선택지"
+    ],
+    "note": "형용사 alternativo의 여성 단수형으로도 쓴다(Wiktionary).",
+    "topics": [
+      "시험"
+    ],
+    "level": "A2",
+    "related": [
+      "scegliere",
+      "opzione"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/alternativa/",
+      "https://en.wiktionary.org/wiki/alternativa",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "affermazione",
+    "name": "affermazione",
+    "ipa": "af.fer.matˈt͡sjo.ne",
+    "pos": "명사",
+    "gender": "여성",
+    "plural": "affermazioni",
+    "meanings": [
+      "주장, 진술",
+      "성공, 두각을 나타냄"
+    ],
+    "note": "반대말로 negazione(부정) 등을 든다(Wiktionary).",
+    "topics": [
+      "시험"
+    ],
+    "level": "A2",
+    "related": [
+      "indicare"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/affermazione/",
+      "https://en.wiktionary.org/wiki/affermazione",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "significato",
+    "name": "significato",
+    "ipa": "siɲ.ɲi.fiˈka.to",
+    "pos": "명사",
+    "gender": "남성",
+    "plural": "significati",
+    "meanings": [
+      "의미, 뜻"
+    ],
+    "topics": [
+      "시험"
+    ],
+    "level": "A2",
+    "related": [
+      "parola",
+      "frase"
+    ],
+    "sources": [
+      "https://www.treccani.it/vocabolario/significato/",
+      "https://en.wiktionary.org/wiki/significato",
+      "https://ssharoff.github.io/kelly/",
+      "https://ssharoff.github.io/kelly/it_m3.xls"
+    ],
+    "checked": "2027-01-01"
   }
 ]
