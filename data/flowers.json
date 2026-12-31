@@ -1030,7 +1030,7 @@
     "pairs": ["narcissus", "prunus-serrulata", "rhododendron-mucronulatum", "magnolia-kobus"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/개나리", "https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794", "https://hananokotoba.com/rengyou/", "https://greensnap.co.jp/columns/forsythia_language"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/forsythia-koreana.jpg",
       "author": "용천(김성기)",
@@ -1057,12 +1057,17 @@
         "sources": ["https://ko.wikipedia.org/wiki/목련"]
       },
       {
-        "text": "고귀함",
+        "text": "숭고한 정신",
         "region": "한국",
         "sources": ["https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794"]
       },
       {
         "text": "고귀함",
+        "region": "한국",
+        "sources": ["https://namu.wiki/w/꽃말"]
+      },
+      {
+        "text": "자연애",
         "region": "영미권",
         "sources": ["https://www.almanac.com/flower-meanings-language-flowers"]
       }
@@ -1070,7 +1075,7 @@
     "pairs": ["prunus-serrulata", "forsythia-koreana", "camellia-japonica"],
     "scents": [],
     "sources": ["https://ko.wikipedia.org/wiki/목련", "https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794", "https://www.almanac.com/flower-meanings-language-flowers"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/magnolia-kobus.jpg",
       "author": "Bruce Marlin",
@@ -1114,18 +1119,18 @@
       {
         "text": "내 마음속의 불꽃 (빨강)",
         "region": "영미권",
-        "sources": ["https://www.almanac.com/flower-meanings-language-flowers", "https://hananokotoba.com/tsubaki/", "https://oggi.jp/6660048"]
+        "sources": ["https://hananokotoba.com/tsubaki/", "https://oggi.jp/6660048"]
       },
       {
         "text": "그리움 (분홍)",
         "region": "영미권",
-        "sources": ["https://www.almanac.com/flower-meanings-language-flowers", "https://hananokotoba.com/tsubaki/", "https://oggi.jp/6660048"]
+        "sources": ["https://hananokotoba.com/tsubaki/", "https://oggi.jp/6660048"]
       }
     ],
     "pairs": ["prunus-mume", "magnolia-kobus", "helleborus-niger"],
     "scents": [],
-    "sources": ["https://ko.wikipedia.org/wiki/동백나무", "https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794", "https://hananokotoba.com/tsubaki/", "https://oggi.jp/6660048", "https://www.almanac.com/flower-meanings-language-flowers"],
-    "checked": "2026-10-21",
+    "sources": ["https://ko.wikipedia.org/wiki/동백나무", "https://namu.wiki/w/꽃말", "https://www.incheon.go.kr/moo/MOO030101/1944794", "https://hananokotoba.com/tsubaki/", "https://oggi.jp/6660048"],
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/camellia-japonica.jpg",
       "author": "PumpkinSky",
@@ -1180,7 +1185,7 @@
     "pairs": ["cosmos-bipinnatus", "gerbera", "calendula", "dahlia"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Common_sunflower", "https://ko.wikipedia.org/wiki/해바라기", "https://namu.wiki/w/해바라기", "https://hananokotoba.com/himawari/", "https://oggi.jp/6761089"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/helianthus-annuus.jpg",
       "author": "böhringer friedrich",
@@ -1235,7 +1240,7 @@
     "pairs": ["hydrangea-serrata", "lavandula-angustifolia", "delphinium"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Hydrangea_macrophylla", "https://ko.wikipedia.org/wiki/수국", "https://namu.wiki/w/수국", "https://hananokotoba.com/ajisai/", "https://greensnap.co.jp/columns/hydrangea_language", "https://ja.wikipedia.org/wiki/アジサイ"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/hydrangea-macrophylla.jpg",
       "author": "belvedere04",
@@ -1253,7 +1258,7 @@
     "origin": "지중해 연안 원산",
     "note": "향이 강한 상록 관목으로, 가늘고 긴 줄기 끝에 이삭 모양으로 꽃이 핀다. 에센셜 오일과 허브, 향료로 쓰인다.",
     "colors": ["보라", "흰색", "분홍"],
-    "seasons": ["봄"],
+    "seasons": ["봄", "여름"],
     "moods": ["고요함", "위로", "신비"],
     "meanings": [
       {
@@ -1274,12 +1279,12 @@
       {
         "text": "의혹",
         "region": "일본",
-        "sources": ["https://hananokotoba.com/lavender/", "https://greensnap.co.jp/columns/lavender_language"]
+        "sources": ["https://hananokotoba.com/lavender/"]
       },
       {
         "text": "기대",
         "region": "일본",
-        "sources": ["https://hananokotoba.com/lavender/", "https://greensnap.co.jp/columns/lavender_language"]
+        "sources": ["https://hananokotoba.com/lavender/"]
       },
       {
         "text": "헌신적인 사랑",
@@ -1290,7 +1295,7 @@
     "pairs": ["rosa", "hydrangea-macrophylla", "eryngium", "scabiosa-atropurpurea"],
     "scents": ["lavender"],
     "sources": ["https://en.wikipedia.org/wiki/Lavandula_angustifolia", "https://ko.wikipedia.org/wiki/라벤더", "https://namu.wiki/w/라벤더", "https://hananokotoba.com/lavender/", "https://greensnap.co.jp/columns/lavender_language"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/lavandula-angustifolia.jpg",
       "author": "Norbert Nagel",
@@ -1345,7 +1350,7 @@
     "pairs": ["rosa", "lathyrus-odoratus", "convallaria-majalis", "aquilegia", "astilbe"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Paeonia_lactiflora", "https://ko.wikipedia.org/wiki/적작약", "https://namu.wiki/w/작약", "https://hananokotoba.com/shakuyaku/", "https://greensnap.co.jp/columns/chinese-peony_language"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/paeonia-lactiflora.jpg",
       "author": "Ulf Eliasson",
@@ -1400,7 +1405,7 @@
     "pairs": ["lilium", "gypsophila", "eustoma-grandiflorum"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Dianthus_caryophyllus", "https://ko.wikipedia.org/wiki/카네이션", "https://hananokotoba.com/carnation/", "https://greensnap.co.jp/columns/carnation_language", "https://ja.wikipedia.org/wiki/カーネーション"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/dianthus-caryophyllus.jpg",
       "author": "草花写真館",
@@ -1455,7 +1460,7 @@
     "pairs": ["rosa", "lilium", "lathyrus-odoratus", "dianthus-caryophyllus", "eustoma-grandiflorum", "limonium-sinuatum", "chrysanthemum-morifolium", "polianthes-tuberosa", "chamelaucium-uncinatum"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Gypsophila_paniculata", "https://ko.wikipedia.org/wiki/안개꽃", "https://namu.wiki/w/안개꽃", "https://hananokotoba.com/kasumisou/", "https://greensnap.co.jp/columns/gypsophila_language"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/gypsophila.jpg",
       "author": "Stefan.lefnaer",
@@ -1510,7 +1515,7 @@
     "pairs": ["helianthus-annuus", "bellis-perennis", "dahlia"],
     "scents": [],
     "sources": ["https://en.wikipedia.org/wiki/Gerbera", "https://ko.wikipedia.org/wiki/거베라", "https://namu.wiki/w/거베라", "https://hananokotoba.com/gerbera/", "https://greensnap.co.jp/columns/gerbera_language"],
-    "checked": "2026-10-21",
+    "checked": "2027-01-01",
     "photo": {
       "file": "images/flowers/gerbera.jpg",
       "author": "Dmitry Makeev",
