@@ -25116,5 +25116,784 @@
     ],
     "written": "2026-12-31",
     "checked": "2026-12-31"
+  },
+  {
+    "id": "gk-fascismo-liberazione",
+    "no": 9,
+    "subject": "일반 상식",
+    "stage": "입문",
+    "title": "파시즘과 해방 — marcia su Roma, Matteotti, leggi razziali, 8 settembre, 25 aprile",
+    "version": "TOLD 디자인 2027/28",
+    "needs": [
+      "gk-repubblica-1946",
+      "gk-costituzione-istituzioni"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "학교 페이지는 일반 상식(cultura generale) 문제가 학교에서 배우는 과목들과 함께 **우리 시대의 역사·기술·과학·정치·사회**에 대한 지식도 확인한다고 적었어요. 1강에서 1946년 공화국이 태어난 날을 봤으니, 이번에는 그 바로 앞 시기인 **1922년부터 1945년까지**를 **날짜 – 사건 – 사람**으로 짝지어 봐요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**파시즘**(fascismo)은 1919년 **베니토 무솔리니**(Benito Mussolini)가 이탈리아에서 시작한 정치 운동이에요. 무솔리니는 1922년에 정권을 잡은 뒤 자유주의 국가의 제도를 무너뜨리고 **독재 정권**(regime dittatoriale)을 세웠어요. 이 정권은 **1943년 7월**에 무너졌어요.",
+            "cites": [
+              2,
+              3,
+              4
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "La marcia su Roma — 로마 진군, 1922",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "무솔리니는 **1919년 3월 23일 밀라노**(Milano)에서 '전투 파쇼'(Fasci di combattimento)라는 단체를 만들었어요. 트레카니 백과사전에 따르면 이 운동은 **1921년 11월**에 **국가 파시스트당**(Partito nazionale fascista, 줄여서 PNF)이 되었어요.",
+            "cites": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**1922년 10월 28일** 파시스트들이 힘으로 정권을 잡겠다고 위협하며 수도로 향했어요. 이것이 **로마 진군**(marcia su Roma)이에요. 총리 팍타(Facta)의 정부가 계엄(stato d'assedio)을 선포하려 했지만, 왕 **비토리오 에마누엘레 3세**(Vittorio Emanuele III)는 서명하지 않고 무솔리니에게 새 정부를 맡겼어요.",
+            "cites": [
+              6,
+              7,
+              2,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il 28 ottobre 1922 i fascisti marciano su Roma.",
+            "ko": "1922년 10월 28일, 파시스트들이 로마로 진군해요.",
+            "cites": [
+              6,
+              2,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "왕이 정부를 맡긴 날은 자료마다 달라요. 트레카니 어린이 백과사전은 10월 28일, 이탈리아어 위키백과는 10월 30일로 적었어요. 무솔리니가 정부를 이끌기 시작한 날은 **10월 31일**이에요. 시험에는 해(1922)와 달(10월)을 먼저 기억해 두세요.",
+            "cites": [
+              2,
+              6,
+              3,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Il delitto Matteotti — 마테오티 살해 사건, 1924",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**자코모 마테오티**(Giacomo Matteotti)는 사회주의 계열의 하원 의원(deputato)이었어요. 1924년 선거에서 파시스트들이 저지른 폭력과 부정을 의회에서 고발했고, **1924년 6월 10일** 로마에서 파시스트들에게 납치되어 살해되었어요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel 1924 i fascisti uccidono il deputato socialista Giacomo Matteotti.",
+            "ko": "1924년에 파시스트들이 사회주의자 의원 자코모 마테오티를 죽여요.",
+            "cites": [
+              9,
+              10,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "항의하는 뜻으로 반파시스트 의원 대부분이 의회에서 물러났어요. 이것을 **아벤티노**(secessione dell'Aventino)라고 해요. 하지만 정권은 무너지지 않았고, 무솔리니는 **1925년 1월 3일** 하원 연설로 이 위기를 끝냈어요.",
+            "cites": [
+              11,
+              9,
+              10
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "La dittatura — 독재, 1925–1926",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**1925~1926년**에 나온 법들을 **leggi fascistissime**(파시즘 체제를 세운 특별법들)라고 불러요. 반대 정당들이 해산되어 파시스트당만 남았고, 정치범을 다루는 **특별 재판소**(Tribunale speciale)가 생겼어요. 트레카니 어린이 백과사전에 따르면 언론의 자유가 사라지고 파업(sciopero)도 금지되었어요.",
+            "cites": [
+              2,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel 1925 e nel 1926 le leggi fascistissime creano la dittatura.",
+            "ko": "1925년과 1926년에 '파시스티시메' 법들이 독재를 만들어요.",
+            "cites": [
+              2,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "무솔리니를 부르던 말 **두체**(duce)는 본디 '이끄는 사람, 우두머리'를 뜻하는 이탈리아어예요.",
+            "cites": [
+              13,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "I Patti lateranensi — 라테라노 조약, 1929",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**1929년 2월 11일** 이탈리아와 교황청(Santa Sede)이 **라테라노 조약**(Patti lateranensi)을 맺었어요. 이 조약으로 국가와 가톨릭교회의 오랜 다툼인 '로마 문제'(questione romana)가 끝났어요.",
+            "cites": [
+              14,
+              15,
+              2
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이 조약으로 **바티칸 시국**(Città del Vaticano)이 독립된 나라로 세워졌고, 이름은 서명한 곳인 로마의 라테라노 궁전에서 왔어요. 서명한 사람은 무솔리니와 추기경 **피에트로 가스파리**(Pietro Gasparri)예요.",
+            "cites": [
+              15
+            ]
+          },
+          {
+            "type": "p",
+            "text": "공화국 헌법 **제7조**(articolo 7)에도 이 조약의 이름이 나와요. 그 가운데 종교 협약(Concordato)은 **1984년**에 고쳤어요.",
+            "cites": [
+              14,
+              15
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le leggi razziali — 인종법, 1938",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**1938년** 파시스트 정권은 유대인(ebrei)을 차별하고 박해하는 **인종법**(leggi razziali)을 만들었어요. 이탈리아어 위키백과에 따르면 유대인은 공공 기관에서 일할 수 없었고, 유대인 아이들은 원칙적으로 공립 학교에 다닐 수 없었고, 유대인과 다른 이탈리아인의 결혼도 금지되었어요.",
+            "cites": [
+              2,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nel 1938 il regime fascista approva le leggi razziali contro gli ebrei.",
+            "ko": "1938년에 파시스트 정권이 유대인을 겨냥한 인종법을 통과시켜요.",
+            "cites": [
+              2,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "5강에서 만난 과학자 **리타 레비몬탈치니**(Rita Levi-Montalcini)도 이 법 때문에 대학에서 쫓겨나 이탈리아의 대학 실험실에서는 연구를 이어 갈 수 없었어요. 그래도 벨기에에서, 그리고 토리노 집의 작은 실험실에서 연구를 계속했어요.",
+            "cites": [
+              17,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "L'Italia in guerra — 전쟁 속의 이탈리아, 1940–1943",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아는 독일과 가까워져 1936년에 '로마–베를린 추축'(Asse Roma-Berlino)을 맺었어요. 2차 세계 대전은 1939년 9월에 시작되었지만, 이탈리아는 **1940년 6월 10일**에 독일 편으로 전쟁에 들어갔어요.",
+            "cites": [
+              2,
+              19,
+              20,
+              5
+            ]
+          },
+          {
+            "type": "it",
+            "it": "L'Italia entra in guerra il 10 giugno 1940.",
+            "ko": "이탈리아는 1940년 6월 10일에 전쟁에 들어가요.",
+            "cites": [
+              2,
+              20,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**1943년 7월 10일** 연합군(gli Alleati)이 **시칠리아**(Sicilia)에 상륙했어요.",
+            "cites": [
+              19,
+              21
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**1943년 7월 25일** 새벽, **파시즘 대평의회**(Gran Consiglio del fascismo)가 **디노 그란디**(Dino Grandi)의 안을 받아들여 무솔리니에게 등을 돌렸어요. 왕은 무솔리니를 체포하게 하고 **피에트로 바돌리오**(Pietro Badoglio) 원수에게 정부를 맡겼어요. 이탈리아어 위키백과에 따르면 표는 찬성 19, 반대 8, 기권 1이었어요.",
+            "cites": [
+              19,
+              4,
+              7
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "L'8 settembre — 휴전과 둘로 나뉜 나라, 1943",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "새 정부는 **1943년 9월 3일** 시칠리아의 **카시빌레**(Cassibile)에서 연합군과 **휴전**(armistizio)에 서명했어요. 이 사실이 알려진 날은 **9월 8일**이에요. 그래서 '**8 settembre**'라고 하면 이 휴전 발표를 가리켜요. 왕과 정부는 로마를 떠나 **브린디시**(Brindisi)로 갔어요.",
+            "cites": [
+              22,
+              23,
+              24
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "L'armistizio viene firmato il 3 settembre e diventa pubblico l'8 settembre 1943.",
+            "ko": "휴전은 1943년 9월 3일에 서명되고 9월 8일에 알려져요.",
+            "cites": [
+              22,
+              23
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "독일군은 무솔리니를 풀어 주었어요. 무솔리니는 **9월 23일** 독일군이 차지한 지역에 **이탈리아 사회 공화국**(Repubblica Sociale Italiana, 줄여서 RSI)을 세웠어요. 가르다 호수(Lago di Garda)에 있는 마을 이름을 따서 **살로 공화국**(Repubblica di Salò)이라고도 해요.",
+            "cites": [
+              25,
+              2,
+              26
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "La Resistenza e la Liberazione — 저항과 해방, 1943–1945",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "독일군과 살로 공화국에 맞선 싸움을 **레지스텐차**(Resistenza)라고 하고, 여기서 싸운 사람들을 **파르티자노**(partigiani)라고 해요. 반파시스트 정당들은 로마에서 **국민 해방 위원회**(Comitato di Liberazione Nazionale, 줄여서 **CLN**)를 만들어 저항을 이끌었어요. 이탈리아어 위키백과에 따르면 만든 날은 **1943년 9월 9일**이에요.",
+            "cites": [
+              27,
+              11,
+              28,
+              19
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "로마는 **1944년 6월 4일**에 해방되었어요.",
+            "cites": [
+              8,
+              29
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 **1945년 4월 25일** 북부 이탈리아의 해방 위원회(CLNAI)가 총봉기(insurrezione generale)를 선언했고, 이탈리아에서 전쟁이 실제로 끝난 날은 **5월 2일**이에요. 무솔리니는 달아나다가 붙잡혀 **4월 28일** 파르티자노들에게 처형되었어요.",
+            "cites": [
+              30,
+              2,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "오늘날 **4월 25일**은 **해방 기념일**(anniversario della Liberazione)로, 이탈리아의 공휴일이에요. **1949년 법 제260호**가 해마다 쉬는 공휴일로 정했어요.",
+            "cites": [
+              31,
+              32,
+              30
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il 25 aprile l'Italia festeggia la Liberazione.",
+            "ko": "4월 25일에 이탈리아는 해방을 기념해요.",
+            "cites": [
+              31,
+              32,
+              30
+            ],
+            "key": true
+          },
+          {
+            "type": "analogy",
+            "text": "달력의 날짜 셋으로 외워 봐요. **25 luglio**(1943)는 무솔리니가 권력을 잃은 날, **8 settembre**(1943)는 휴전이 알려진 날, **25 aprile**(1945)는 해방의 날이에요.",
+            "cites": [
+              4,
+              22,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "regime (남성)",
+                "ko": "정치 체제; (주로 독재적인) 정권"
+              },
+              {
+                "it": "dittatura (여성)",
+                "ko": "독재"
+              },
+              {
+                "it": "partito (남성)",
+                "ko": "정당"
+              },
+              {
+                "it": "deputato (남성)",
+                "ko": "하원 의원"
+              },
+              {
+                "it": "marcia (여성)",
+                "ko": "행진, 행군"
+              },
+              {
+                "it": "sciopero (남성)",
+                "ko": "파업"
+              },
+              {
+                "it": "discriminazione (여성)",
+                "ko": "차별, 구별"
+              }
+            ],
+            "cites": [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "armistizio (남성)",
+                "ko": "휴전, 휴전 협정"
+              },
+              {
+                "it": "alleato (남성)",
+                "ko": "동맹; gli Alleati는 연합국"
+              },
+              {
+                "it": "partigiano (남성)",
+                "ko": "파르티잔, 저항군 대원; 한쪽 편을 드는 사람"
+              },
+              {
+                "it": "resistenza (여성)",
+                "ko": "저항; la Resistenza는 2차 대전 때의 저항 운동"
+              },
+              {
+                "it": "insurrezione (여성)",
+                "ko": "봉기"
+              },
+              {
+                "it": "liberazione (여성)",
+                "ko": "해방"
+              }
+            ],
+            "cites": [
+              40,
+              41,
+              42,
+              43,
+              44,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "문제와 보기를 이탈리아어로 냈어요. 날짜와 사건, 사람을 짝지어 봐요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale anno avviene la marcia su Roma?",
+            "choices": [
+              "1915",
+              "1919",
+              "1922",
+              "1938",
+              "1943"
+            ],
+            "answer": 3,
+            "explain": "로마 진군(**marcia su Roma**)은 **1922년** 10월이에요. 1919년은 무솔리니가 Fasci di combattimento를 만든 해, 1938년은 인종법의 해예요.",
+            "cites": [
+              6,
+              2,
+              16
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi è il deputato socialista ucciso dai fascisti nel 1924?",
+            "choices": [
+              "Giacomo Matteotti",
+              "Pietro Badoglio",
+              "Dino Grandi",
+              "Pietro Gasparri",
+              "Vittorio Emanuele III"
+            ],
+            "answer": 1,
+            "explain": "1924년에 살해된 사회주의자 의원(**deputato socialista**)은 **자코모 마테오티**(Giacomo Matteotti)예요. 바돌리오는 1943년 무솔리니 다음에 정부를 맡은 사람이에요.",
+            "cites": [
+              9,
+              10,
+              24
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Con quale accordo del 1929 finisce il conflitto tra lo Stato italiano e la Chiesa cattolica?",
+            "choices": [
+              "L'armistizio di Cassibile",
+              "L'Asse Roma-Berlino",
+              "Le leggi razziali",
+              "Le leggi fascistissime",
+              "I Patti lateranensi"
+            ],
+            "answer": 5,
+            "explain": "1929년에 국가와 교회(**Chiesa**)의 다툼을 끝낸 약속(**accordo**)은 **라테라노 조약**(Patti lateranensi)이에요.",
+            "cites": [
+              14,
+              15,
+              2
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Che cosa succede l'8 settembre 1943?",
+            "choices": [
+              "L'Italia entra in guerra",
+              "Diventa pubblico l'armistizio con gli Alleati",
+              "Gli Alleati liberano Roma",
+              "Mussolini fonda il Partito nazionale fascista",
+              "Gli Alleati sbarcano in Sicilia"
+            ],
+            "answer": 2,
+            "explain": "1943년 9월 8일은 연합군과 맺은 **휴전**(armistizio)이 알려진 날이에요. 전쟁에 들어간 날은 1940년 6월 10일, 시칠리아 상륙은 1943년 7월 10일, 로마 해방은 1944년 6월 4일이에요.",
+            "cites": [
+              22,
+              23,
+              2,
+              19,
+              21,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale anniversario festeggia l'Italia il 25 aprile?",
+            "choices": [
+              "La nascita della Repubblica",
+              "L'entrata in vigore della Costituzione",
+              "L'Unità d'Italia",
+              "La Liberazione",
+              "La firma dei Patti lateranensi"
+            ],
+            "answer": 4,
+            "explain": "4월 25일은 **해방**(Liberazione) 기념일이에요. 공화국의 날(Festa della Repubblica)은 6월 2일이니 헷갈리지 마세요.",
+            "cites": [
+              31,
+              32,
+              30
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/told/materie-del-told",
+        "title": "Politecnico di Milano — Le materie del TOLD"
+      },
+      {
+        "n": 2,
+        "url": "https://www.treccani.it/enciclopedia/fascismo_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Fascismo"
+      },
+      {
+        "n": 3,
+        "url": "https://www.treccani.it/enciclopedia/benito-mussolini/",
+        "title": "Treccani Enciclopedia — Mussolini, Benito"
+      },
+      {
+        "n": 4,
+        "url": "https://it.wikipedia.org/wiki/Caduta_del_fascismo",
+        "title": "Wikipedia (italiano) — Caduta del fascismo"
+      },
+      {
+        "n": 5,
+        "url": "https://it.wikipedia.org/wiki/Benito_Mussolini",
+        "title": "Wikipedia (italiano) — Benito Mussolini"
+      },
+      {
+        "n": 6,
+        "url": "https://it.wikipedia.org/wiki/Marcia_su_Roma",
+        "title": "Wikipedia (italiano) — Marcia su Roma"
+      },
+      {
+        "n": 7,
+        "url": "https://www.treccani.it/enciclopedia/vittorio-emanuele-iii-re-d-italia_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Vittorio Emanuele III"
+      },
+      {
+        "n": 8,
+        "url": "https://www.treccani.it/enciclopedia/roma/",
+        "title": "Treccani Enciclopedia — Roma"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/enciclopedia/giacomo-matteotti/",
+        "title": "Treccani Enciclopedia — Matteotti, Giacomo"
+      },
+      {
+        "n": 10,
+        "url": "https://it.wikipedia.org/wiki/Delitto_Matteotti",
+        "title": "Wikipedia (italiano) — Delitto Matteotti"
+      },
+      {
+        "n": 11,
+        "url": "https://www.treccani.it/enciclopedia/antifascismo_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Antifascismo"
+      },
+      {
+        "n": 12,
+        "url": "https://it.wikipedia.org/wiki/Leggi_fascistissime",
+        "title": "Wikipedia (italiano) — Leggi fascistissime"
+      },
+      {
+        "n": 13,
+        "url": "https://www.treccani.it/vocabolario/duce/",
+        "title": "Treccani Vocabolario — duce"
+      },
+      {
+        "n": 14,
+        "url": "https://www.treccani.it/enciclopedia/patti-lateranensi/",
+        "title": "Treccani Enciclopedia — Patti lateranensi"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/Patti_Lateranensi",
+        "title": "Wikipedia (italiano) — Patti Lateranensi"
+      },
+      {
+        "n": 16,
+        "url": "https://it.wikipedia.org/wiki/Leggi_razziali_fasciste",
+        "title": "Wikipedia (italiano) — Leggi razziali fasciste"
+      },
+      {
+        "n": 17,
+        "url": "https://www.treccani.it/enciclopedia/rita-levi-montalcini/",
+        "title": "Treccani Enciclopedia — Levi-Montalcini, Rita"
+      },
+      {
+        "n": 18,
+        "url": "https://it.wikipedia.org/wiki/Rita_Levi-Montalcini",
+        "title": "Wikipedia (italiano) — Rita Levi-Montalcini"
+      },
+      {
+        "n": 19,
+        "url": "https://www.treccani.it/enciclopedia/italia_(Dizionario-di-Storia)/",
+        "title": "Treccani Dizionario di Storia — Italia"
+      },
+      {
+        "n": 20,
+        "url": "https://www.treccani.it/enciclopedia/seconda-guerra-mondiale_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Seconda guerra mondiale"
+      },
+      {
+        "n": 21,
+        "url": "https://it.wikipedia.org/wiki/Sbarco_in_Sicilia",
+        "title": "Wikipedia (italiano) — Sbarco in Sicilia"
+      },
+      {
+        "n": 22,
+        "url": "https://www.treccani.it/enciclopedia/armistizio-di-cassibile_(Dizionario-di-Storia)/",
+        "title": "Treccani Dizionario di Storia — Armistizio di Cassibile"
+      },
+      {
+        "n": 23,
+        "url": "https://it.wikipedia.org/wiki/Armistizio_di_Cassibile",
+        "title": "Wikipedia (italiano) — Armistizio di Cassibile"
+      },
+      {
+        "n": 24,
+        "url": "https://www.treccani.it/enciclopedia/pietro-badoglio/",
+        "title": "Treccani Enciclopedia — Badoglio, Pietro"
+      },
+      {
+        "n": 25,
+        "url": "https://www.treccani.it/enciclopedia/repubblica-sociale-italiana/",
+        "title": "Treccani Enciclopedia — Repubblica Sociale Italiana"
+      },
+      {
+        "n": 26,
+        "url": "https://it.wikipedia.org/wiki/Repubblica_Sociale_Italiana",
+        "title": "Wikipedia (italiano) — Repubblica Sociale Italiana"
+      },
+      {
+        "n": 27,
+        "url": "https://www.treccani.it/enciclopedia/resistenza_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Resistenza"
+      },
+      {
+        "n": 28,
+        "url": "https://it.wikipedia.org/wiki/Comitato_di_Liberazione_Nazionale",
+        "title": "Wikipedia (italiano) — Comitato di Liberazione Nazionale"
+      },
+      {
+        "n": 29,
+        "url": "https://it.wikipedia.org/wiki/Liberazione_di_Roma",
+        "title": "Wikipedia (italiano) — Liberazione di Roma"
+      },
+      {
+        "n": 30,
+        "url": "https://it.wikipedia.org/wiki/Anniversario_della_liberazione_d%27Italia",
+        "title": "Wikipedia (italiano) — Anniversario della liberazione d'Italia"
+      },
+      {
+        "n": 31,
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1949-05-27;260~art2",
+        "title": "Normattiva — Legge 27 maggio 1949, n. 260, art. 2"
+      },
+      {
+        "n": 32,
+        "url": "https://documenti.camera.it/Leg14/dossier/Testi/ac0715.htm",
+        "title": "Camera dei deputati — Celebrazione del 60° anniversario della Resistenza (dossier)"
+      },
+      {
+        "n": 33,
+        "url": "https://www.treccani.it/vocabolario/regime1/",
+        "title": "Treccani Vocabolario — regime"
+      },
+      {
+        "n": 34,
+        "url": "https://www.treccani.it/vocabolario/dittatura/",
+        "title": "Treccani Vocabolario — dittatura"
+      },
+      {
+        "n": 35,
+        "url": "https://www.treccani.it/vocabolario/partito2/",
+        "title": "Treccani Vocabolario — partito"
+      },
+      {
+        "n": 36,
+        "url": "https://www.treccani.it/vocabolario/deputato/",
+        "title": "Treccani Vocabolario — deputato"
+      },
+      {
+        "n": 37,
+        "url": "https://www.treccani.it/vocabolario/marcia2/",
+        "title": "Treccani Vocabolario — marcia"
+      },
+      {
+        "n": 38,
+        "url": "https://www.treccani.it/vocabolario/sciopero/",
+        "title": "Treccani Vocabolario — sciopero"
+      },
+      {
+        "n": 39,
+        "url": "https://www.treccani.it/vocabolario/discriminazione/",
+        "title": "Treccani Vocabolario — discriminazione"
+      },
+      {
+        "n": 40,
+        "url": "https://www.treccani.it/vocabolario/armistizio/",
+        "title": "Treccani Vocabolario — armistizio"
+      },
+      {
+        "n": 41,
+        "url": "https://www.treccani.it/vocabolario/alleato/",
+        "title": "Treccani Vocabolario — alleato"
+      },
+      {
+        "n": 42,
+        "url": "https://www.treccani.it/vocabolario/partigiano/",
+        "title": "Treccani Vocabolario — partigiano"
+      },
+      {
+        "n": 43,
+        "url": "https://www.treccani.it/vocabolario/resistenza/",
+        "title": "Treccani Vocabolario — resistenza"
+      },
+      {
+        "n": 44,
+        "url": "https://www.treccani.it/vocabolario/insurrezione/",
+        "title": "Treccani Vocabolario — insurrezione"
+      },
+      {
+        "n": 45,
+        "url": "https://www.treccani.it/vocabolario/liberazione/",
+        "title": "Treccani Vocabolario — liberazione"
+      }
+    ],
+    "written": "2027-01-02",
+    "checked": "2027-01-02"
   }
 ]
