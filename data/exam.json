@@ -25895,5 +25895,772 @@
     ],
     "written": "2027-01-02",
     "checked": "2027-01-02"
+  },
+  {
+    "id": "art-alto-rinascimento",
+    "no": 15,
+    "subject": "디자인사·미술사",
+    "stage": "입문",
+    "title": "전성기 르네상스 미술 — Leonardo, Michelangelo, Raffaello, Bramante, Giorgione, Tiziano",
+    "version": "TOLD 디자인 2027/28",
+    "needs": [
+      "art-primo-rinascimento"
+    ],
+    "sections": [
+      {
+        "heading": "Il Rinascimento maturo — 전성기 르네상스란",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "앞 글의 초기 르네상스 다음은 **전성기 르네상스**예요. 이탈리아어로는 **Rinascimento maturo**(무르익은 르네상스)나 **pieno Rinascimento**(한창때의 르네상스)라고 해요. 이탈리아어 위키백과는 이 시기를 **16세기 처음 몇십 년**으로 보고, **레오나르도 다 빈치·미켈란젤로·라파엘로**를 대표로 꼽아요. 바티칸 미술관은 라파엘로의 「서명의 방」 프레스코화가 pieno Rinascimento의 시작을 알린다고 적었어요.",
+            "cites": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Leonardo, Michelangelo e Raffaello sono i grandi maestri del Rinascimento maturo.",
+            "ko": "레오나르도, 미켈란젤로, 라파엘로는 전성기 르네상스의 거장들이에요.",
+            "cites": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "시작과 끝은 학자마다 다르게 잡아요. 영어 위키백과에 따르면 대부분의 미술사학자가 시작을 **1490~1500년** 사이, 끝을 라파엘로가 죽은 **1520년**으로 봐요. 군대가 로마를 약탈한 **1527년 「로마 약탈」**(Sacco di Roma)을 끝으로 보는 사람도 있어요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어의 **Cinquecento**는 \"500\"이라는 말이지만, 첫 글자를 크게 쓰면 보통 **16세기**(1500년대)를 가리켜요. 앞 글의 Quattrocento(15세기)와 짝을 지어 외워 두세요.",
+            "cites": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Leonardo da Vinci — 레오나르도 다 빈치",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**레오나르도 다 빈치**(Leonardo da Vinci)는 **1452년** 빈치에서 태어나 **1519년** 프랑스 앙부아즈 근처에서 죽었어요. 트레카니 어린이 백과사전은 그를 화가·조각가·건축가·기술자·과학자로 소개하고, 피렌체의 **베로키오**(Verrocchio) 공방에서 배운 뒤 서른 살에 **밀라노**의 스포르차 궁정으로 갔다고 적었어요.",
+            "cites": [
+              5,
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "레오나르도를 대표하는 기법은 **스푸마토**(sfumato)예요. 한 색조에서 다른 색조로 **뚜렷한 경계 없이 조금씩** 넘어가서 윤곽선이 부드럽게 풀리는 방법이에요. 이탈리아어 위키백과는 이 기법을 처음으로 널리 쓰고 퍼뜨린 사람이 레오나르도라고 설명해요.",
+            "cites": [
+              6,
+              11,
+              33
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Con lo sfumato i contorni delle figure non sono netti.",
+            "ko": "스푸마토를 쓰면 인물의 윤곽이 뚜렷하지 않아요.",
+            "cites": [
+              6,
+              11,
+              33
+            ],
+            "key": true
+          },
+          {
+            "type": "analogy",
+            "text": "안개 낀 날 멀리 있는 산을 떠올려 보세요. 산과 하늘 사이에 선이 없고 색이 조금씩 옅어지며 이어져요. 스푸마토는 그림 속 얼굴과 풍경의 가장자리를 그렇게 풀어 놓는 방법이에요.",
+            "cites": [
+              11,
+              33
+            ]
+          },
+          {
+            "type": "p",
+            "text": "「**최후의 만찬**」(Ultima Cena, 또는 **Cenacolo**)은 밀라노 **산타 마리아 델레 그라치에**(Santa Maria delle Grazie) 수도원의 **식당**(refettorio) 벽에 있어요. 공식 박물관 안내지와 이탈리아어 위키백과는 만든 때를 **1494~1498년 무렵**으로 적었어요. 작품을 맡긴 사람은 밀라노의 통치자 **루도비코 일 모로**(Ludovico il Moro)예요.",
+            "cites": [
+              6,
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이 벽화는 **프레스코가 아니에요**. 젖은 회반죽에 빨리 그려야 하는 프레스코(affresco)와 달리, 레오나르도는 천천히 고쳐 가며 그리려고 **마른 벽에 그리는 방법**(a secco)을 썼어요. 그 대신 그림이 습기에 약해서 일찍부터 상했어요. 시험에서 헷갈리기 쉬운 부분이에요.",
+            "cites": [
+              6,
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Cenacolo di Leonardo non è un affresco: è dipinto a secco.",
+            "ko": "레오나르도의 「최후의 만찬」은 프레스코가 아니라 마른 벽에 그린 그림이에요.",
+            "cites": [
+              7,
+              8
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "트레카니 어린이 백과사전에 따르면 그림은 예수가 \"너희 가운데 한 사람이 나를 배반할 것이다\"라고 말하는 듯한 순간을 보여 줘요. 가운데 예수의 양옆에 제자들이 **세 명씩 네 무리**로 나뉘어 저마다 다르게 놀라요. 엄격한 원근법 덕분에 그림 속 공간이 실제 식당과 이어진 것처럼 보여요.",
+            "cites": [
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "「**모나리자**」는 이탈리아어로 보통 **La Gioconda**라고 하고, 파리 **루브르 박물관**(Louvre)에 있어요. **포플러 나무판에 유화**로 그렸고, 루브르와 이탈리아어 위키백과 모두 **1503년 무렵** 시작한 것으로 봐요. 루브르는 모델을 **리사 게라르디니**(Lisa Gherardini), 곧 프란체스코 델 조콘도의 아내로 적지만, 트레카니 어린이 백과사전은 누구인지 확실하지 않다고 적어서 자료마다 달라요.",
+            "cites": [
+              6,
+              9,
+              10
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "La Gioconda è un dipinto a olio su tavola e si trova al Louvre di Parigi.",
+            "ko": "「모나리자」는 나무판에 그린 유화이고 파리 루브르에 있어요.",
+            "cites": [
+              9,
+              10
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Michelangelo Buonarroti — 미켈란젤로",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**미켈란젤로 부오나로티**(Michelangelo Buonarroti)는 **1475년** 아레초 근처 카프레세에서 태어나 **1564년** 로마에서 죽었어요. 트레카니 어린이 백과사전은 그가 **회화·조각·건축**을 모두 새롭게 바꾸었고, **움직이는 사람의 몸**을 작업의 중심에 두었다고 설명해요.",
+            "cites": [
+              12,
+              13
+            ]
+          },
+          {
+            "type": "p",
+            "text": "「**피에타**」(Pietà)는 죽은 예수를 안은 성모를 새긴 **대리석**(marmo) 조각이에요. 프랑스 추기경 장 드 빌레르(Jean de Bilhères)가 **1498년**에 맡겼고, 이탈리아어 위키백과에 따르면 1499년에 완성되어 지금은 바티칸의 **산 피에트로 대성당**에 있어요. 미켈란젤로가 **이름을 새겨 넣은 단 하나의 작품**이에요.",
+            "cites": [
+              12,
+              13,
+              14
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "대리석 「**다비드**」(David)는 **1501~1504년**에 만들었어요. 받침까지 높이가 **517cm**예요. 다른 조각가들이 손대다 포기한 대리석 덩어리로 만들었어요. 처음에는 **시뇨리아 광장**(Piazza della Signoria)에 세웠고, 지금은 피렌체 **아카데미아 미술관**(Galleria dell'Accademia)에 있어요.",
+            "cites": [
+              13,
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il David di Michelangelo è di marmo e si trova alla Galleria dell'Accademia di Firenze.",
+            "ko": "미켈란젤로의 다비드는 대리석이고 피렌체 아카데미아 미술관에 있어요.",
+            "cites": [
+              15,
+              16
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "앞 글에서 본 **도나텔로의 청동 다비드**(바르젤로 박물관)와 나눠서 외우세요. 미켈란젤로의 다비드는 골리앗을 이긴 뒤가 아니라 **싸우기 바로 전**의 모습이에요.",
+            "cites": [
+              13,
+              15,
+              42,
+              43
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "바티칸 **시스티나 예배당 천장화**(volta della Cappella Sistina)는 교황 **율리오 2세**(Giulio II)가 맡긴 **프레스코**예요. 바티칸 미술관에 따르면 **1508년 5월 8일**에 계약했고, **1512년 10월 31일**까지는 끝났어요. 가운데에는 구약 성서 「창세기」의 **아홉 장면**이 있고, 그 가운데 하나가 「**아담의 창조**」(Creazione di Adamo)예요. 둘레에는 **예언자**(Profeti)와 **시빌라**(Sibille, 고대의 여자 예언자)가 앉아 있어요.",
+            "cites": [
+              13,
+              17,
+              18
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Michelangelo ha dipinto la volta della Cappella Sistina tra il 1508 e il 1512.",
+            "ko": "미켈란젤로는 1508년에서 1512년 사이에 시스티나 예배당 천장을 그렸어요.",
+            "cites": [
+              17,
+              18
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Raffaello Sanzio — 라파엘로",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**라파엘로 산치오**(Raffaello Sanzio)는 **1483년** 우르비노에서 태어나 **1520년**에 서른일곱 살로 죽었어요. 트레카니 어린이 백과사전에 따르면 **페루지노**(Perugino)와 함께 일하며 배웠고, 피렌체에서 레오나르도와 미켈란젤로의 작품을 만난 뒤 **1508년**에 율리오 2세의 부름으로 로마에 갔어요.",
+            "cites": [
+              19
+            ]
+          },
+          {
+            "type": "p",
+            "text": "「**성모의 결혼**」(Sposalizio della Vergine)은 **1504년** 작품으로 밀라노 **브레라 미술관**(Pinacoteca di Brera)에 있어요. 브레라에 따르면 원근법의 선들이 뒤쪽 **신전의 문**으로 모여요. 앞 글에서 배운 소실점을 확인하기 좋은 그림이에요.",
+            "cites": [
+              20,
+              21
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "「**아테네 학당**」(Scuola di Atene)은 바티칸 궁전 「**서명의 방**」(Stanza della Segnatura)의 **프레스코**예요. 이 방의 프레스코화는 **1508~1511년**에 그렸어요. 바티칸 미술관에 따르면 이 방은 원래 교황의 **서재**였고, 「아테네 학당」은 **철학**을 나타내요.",
+            "cites": [
+              3,
+              20,
+              22
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "웅장한 건물 안에 고대 철학자들이 모여 있어요. 한가운데의 두 사람은 **플라톤**(Platone)과 **아리스토텔레스**(Aristotele)예요. 바티칸 미술관에 따르면 플라톤은 손가락으로 위를 가리키며 책 「티마이오스」를, 아리스토텔레스는 「윤리학」을 들고 있어요.",
+            "cites": [
+              22,
+              23
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Al centro della Scuola di Atene ci sono Platone e Aristotele.",
+            "ko": "「아테네 학당」의 한가운데에는 플라톤과 아리스토텔레스가 있어요.",
+            "cites": [
+              22,
+              23
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "라파엘로는 같은 시대 사람들의 얼굴도 넣었어요. 철학자 **헤라클레이토스**(Eraclito)는 **미켈란젤로**의 얼굴이고, **라파엘로 자신의 얼굴**도 있어요. 배경 건물은 **브라만테**가 설계한 새 산 피에트로 대성당에서 영감을 받았어요.",
+            "cites": [
+              19,
+              22,
+              23
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Bramante e la pianta centrale — 브라만테와 중앙 집중식 평면",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**도나토 브라만테**(Donato Bramante, **1444~1514년**)는 우르비노 근처에서 태어난 건축가예요. 트레카니에 따르면 밀라노에서 루도비코 일 모로를 위해 일했고, 1499년에 로마로 가서 율리오 2세의 새 **산 피에트로 대성당** 설계를 맡았어요.",
+            "cites": [
+              24,
+              25
+            ]
+          },
+          {
+            "type": "p",
+            "text": "로마의 「**템피에토**」(Tempietto di San Pietro in Montorio)는 성 베드로의 순교를 기리는 **둥근 모양의 작은 건물**이에요. 고대 로마의 둥근 신전을 본받았고, **중앙 집중식 평면**(pianta centrale)의 대표로 꼽혀요. 트레카니 어린이 백과사전은 **1502년**에 시작했다고 적었지만, 이탈리아어 위키백과는 1510년 무렵으로 늦춰 보는 의견도 있다고 해요.",
+            "cites": [
+              25,
+              26
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Il Tempietto di Bramante ha una pianta circolare e si ispira agli edifici dell'antica Roma.",
+            "ko": "브라만테의 템피에토는 평면이 둥글고 고대 로마의 건물에서 영감을 받았어요.",
+            "cites": [
+              25,
+              26
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Venezia: Giorgione e Tiziano — 베네치아의 조르조네와 티치아노",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "같은 시기 **베네치아**(Venezia)에서는 다른 길이 열렸어요. 이탈리아어 위키백과는 피렌체 그림이 **선과 밑그림**(disegno)을 앞세운 데 견주어, 베네치아 그림은 **색**(colore)으로 부피와 깊이를 만들었다고 설명해요. 색조를 겹겹이 쌓는 이 방법을 **토날리스모**(tonalismo)라고 해요.",
+            "cites": [
+              11,
+              32
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**조르조네**(Giorgione)는 **1510년**에 죽은 화가예요. 천에 그린 「**폭풍**」(La Tempesta)은 베네치아 **아카데미아 미술관**(Gallerie dell'Accademia)에 있어요. 번개 치는 하늘과 **풍경**(paesaggio)이 주인공이고, 무엇을 그린 것인지는 지금도 의견이 하나로 모이지 않았어요. 이탈리아어 위키백과 본문은 만든 때를 1506~1508년 무렵으로 적었어요.",
+            "cites": [
+              27,
+              28,
+              29
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "Nella Tempesta di Giorgione il paesaggio è il vero protagonista.",
+            "ko": "조르조네의 「폭풍」에서는 풍경이 진짜 주인공이에요.",
+            "cites": [
+              27,
+              29
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**티치아노**(Tiziano Vecellio)는 **1576년** 베네치아에서 죽었고, 태어난 해는 확실하지 않아요. 「**성모 승천**」(Assunta)은 **1516~1518년**에 그린 커다란 **제단화**(pala d'altare)로, 베네치아 **프라리 성당**(Santa Maria Gloriosa dei Frari)에 있어요.",
+            "cites": [
+              30,
+              31
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "이름이 비슷한 두 미술관을 조심하세요. 「다비드」가 있는 곳은 **피렌체**의 Galleria dell'Accademia, 「폭풍」이 있는 곳은 **베네치아**의 Gallerie dell'Accademia예요.",
+            "cites": [
+              15,
+              16,
+              27,
+              28
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "sfumato (남성)",
+                "ko": "스푸마토, 색조가 경계 없이 넘어가는 기법"
+              },
+              {
+                "it": "affresco (남성)",
+                "ko": "프레스코 (젖은 회반죽에 그리는 벽화)"
+              },
+              {
+                "it": "cenacolo (남성)",
+                "ko": "최후의 만찬을 그린 그림"
+              },
+              {
+                "it": "refettorio (남성)",
+                "ko": "(수도원·기숙사의) 공동 식당"
+              },
+              {
+                "it": "capolavoro (남성)",
+                "ko": "걸작, 대표작"
+              },
+              {
+                "it": "Cinquecento (남성)",
+                "ko": "16세기, 1500년대"
+              }
+            ],
+            "cites": [
+              4,
+              11,
+              33,
+              34,
+              35,
+              36,
+              37
+            ]
+          },
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "volta (여성)",
+                "ko": "둥근 천장"
+              },
+              {
+                "it": "marmo (남성)",
+                "ko": "대리석"
+              },
+              {
+                "it": "pala d'altare (여성)",
+                "ko": "제단화"
+              },
+              {
+                "it": "paesaggio (남성)",
+                "ko": "풍경"
+              },
+              {
+                "it": "pianta centrale (여성)",
+                "ko": "중앙 집중식 평면"
+              }
+            ],
+            "cites": [
+              24,
+              26,
+              38,
+              39,
+              40,
+              41,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Che cos'è lo sfumato?",
+            "choices": [
+              "Un tipo di marmo",
+              "Una tecnica pittorica con passaggi graduali di tono",
+              "Una chiesa a pianta centrale",
+              "Un dipinto su tre tavole",
+              "Una scultura in bronzo"
+            ],
+            "answer": 2,
+            "explain": "**스푸마토**(sfumato)는 색조가 뚜렷한 경계 없이 조금씩 넘어가는 **회화 기법**(tecnica pittorica)이에요. 레오나르도가 널리 썼어요.",
+            "cites": [
+              6,
+              11,
+              33
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "In quale città si trova il Cenacolo di Leonardo?",
+            "choices": [
+              "Roma",
+              "Firenze",
+              "Venezia",
+              "Urbino",
+              "Milano"
+            ],
+            "answer": 5,
+            "explain": "「최후의 만찬」(Cenacolo)은 **밀라노**(Milano)의 산타 마리아 델레 그라치에 수도원 식당(refettorio)에 있어요.",
+            "cites": [
+              7,
+              8,
+              36
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha dipinto la volta della Cappella Sistina?",
+            "choices": [
+              "Leonardo da Vinci",
+              "Raffaello Sanzio",
+              "Michelangelo Buonarroti",
+              "Tiziano Vecellio",
+              "Donato Bramante"
+            ],
+            "answer": 3,
+            "explain": "시스티나 예배당의 **천장**(volta)은 **미켈란젤로**가 율리오 2세의 주문으로 1508~1512년에 그렸어요. 라파엘로는 같은 때 가까운 「서명의 방」을 그렸어요.",
+            "cites": [
+              3,
+              17,
+              18,
+              23
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quali filosofi sono al centro della Scuola di Atene?",
+            "choices": [
+              "Platone e Aristotele",
+              "Eraclito e Diogene",
+              "Euclide e Tolomeo",
+              "Pitagora ed Eraclito",
+              "Diogene e Zoroastro"
+            ],
+            "answer": 1,
+            "explain": "**한가운데**(al centro)에는 **플라톤과 아리스토텔레스**가 있어요. 나머지 이름도 바티칸 미술관이 이 그림에서 알아볼 수 있다고 적은 사람들이지만 가운데는 아니에요.",
+            "cites": [
+              22,
+              23
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Chi ha progettato il Tempietto di San Pietro in Montorio a Roma?",
+            "choices": [
+              "Filippo Brunelleschi",
+              "Giorgione",
+              "Raffaello Sanzio",
+              "Donato Bramante",
+              "Leon Battista Alberti"
+            ],
+            "answer": 4,
+            "explain": "둥근 평면의 **템피에토**(Tempietto)는 **브라만테**(Donato Bramante)가 설계했어요.",
+            "cites": [
+              25,
+              26
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://it.wikipedia.org/wiki/Arte_del_Rinascimento",
+        "title": "Wikipedia (italiano) — Arte del Rinascimento"
+      },
+      {
+        "n": 2,
+        "url": "https://en.wikipedia.org/wiki/High_Renaissance",
+        "title": "Wikipedia (English) — High Renaissance"
+      },
+      {
+        "n": 3,
+        "url": "https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html",
+        "title": "Musei Vaticani (sito ufficiale) — Stanza della Segnatura"
+      },
+      {
+        "n": 4,
+        "url": "https://www.treccani.it/vocabolario/cinquecento/",
+        "title": "Treccani Vocabolario — cinquecento"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/enciclopedia/leonardo-da-vinci/",
+        "title": "Treccani Enciclopedia — Leonardo da Vinci"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/enciclopedia/leonardo-da-vinci_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Leonardo da Vinci"
+      },
+      {
+        "n": 7,
+        "url": "https://it.wikipedia.org/wiki/Ultima_Cena_(Leonardo)",
+        "title": "Wikipedia (italiano) — Ultima Cena (Leonardo)"
+      },
+      {
+        "n": 8,
+        "url": "https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-ITA.pdf",
+        "title": "Museo del Cenacolo Vinciano (sito ufficiale) — Depliant (PDF)"
+      },
+      {
+        "n": 9,
+        "url": "https://it.wikipedia.org/wiki/Gioconda",
+        "title": "Wikipedia (italiano) — Gioconda"
+      },
+      {
+        "n": 10,
+        "url": "https://collections.louvre.fr/ark:/53355/cl010062370",
+        "title": "Musée du Louvre (sito ufficiale) — La Joconde"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/Sfumato",
+        "title": "Wikipedia (italiano) — Sfumato"
+      },
+      {
+        "n": 12,
+        "url": "https://www.treccani.it/enciclopedia/michelangelo-buonarroti/",
+        "title": "Treccani Enciclopedia — Michelangelo Buonarroti"
+      },
+      {
+        "n": 13,
+        "url": "https://www.treccani.it/enciclopedia/michelangelo-buonarroti_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Michelangelo Buonarroti"
+      },
+      {
+        "n": 14,
+        "url": "https://it.wikipedia.org/wiki/Piet%C3%A0_vaticana",
+        "title": "Wikipedia (italiano) — Pietà vaticana"
+      },
+      {
+        "n": 15,
+        "url": "https://it.wikipedia.org/wiki/David_(Michelangelo)",
+        "title": "Wikipedia (italiano) — David (Michelangelo)"
+      },
+      {
+        "n": 16,
+        "url": "https://www.galleriaaccademiafirenze.it/opere/david-michelangelo/",
+        "title": "Galleria dell'Accademia di Firenze (sito ufficiale) — David"
+      },
+      {
+        "n": 17,
+        "url": "https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta.html",
+        "title": "Musei Vaticani (sito ufficiale) — Cappella Sistina, Volta"
+      },
+      {
+        "n": 18,
+        "url": "https://it.wikipedia.org/wiki/Volta_della_Cappella_Sistina",
+        "title": "Wikipedia (italiano) — Volta della Cappella Sistina"
+      },
+      {
+        "n": 19,
+        "url": "https://www.treccani.it/enciclopedia/raffaello-sanzio_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Raffaello Sanzio"
+      },
+      {
+        "n": 20,
+        "url": "https://www.treccani.it/enciclopedia/raffaello-sanzio/",
+        "title": "Treccani Enciclopedia — Raffaello Sanzio"
+      },
+      {
+        "n": 21,
+        "url": "https://pinacotecabrera.org/collezioni/collezione-on-line/sposalizio-della-vergine/",
+        "title": "Pinacoteca di Brera (sito ufficiale) — Sposalizio della Vergine"
+      },
+      {
+        "n": 22,
+        "url": "https://it.wikipedia.org/wiki/Scuola_di_Atene",
+        "title": "Wikipedia (italiano) — Scuola di Atene"
+      },
+      {
+        "n": 23,
+        "url": "https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html",
+        "title": "Musei Vaticani (sito ufficiale) — Scuola di Atene"
+      },
+      {
+        "n": 24,
+        "url": "https://www.treccani.it/enciclopedia/donato-bramante/",
+        "title": "Treccani Enciclopedia — Donato Bramante"
+      },
+      {
+        "n": 25,
+        "url": "https://www.treccani.it/enciclopedia/donato-bramante_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Donato Bramante"
+      },
+      {
+        "n": 26,
+        "url": "https://it.wikipedia.org/wiki/Tempietto_di_San_Pietro_in_Montorio",
+        "title": "Wikipedia (italiano) — Tempietto di San Pietro in Montorio"
+      },
+      {
+        "n": 27,
+        "url": "https://www.gallerieaccademia.it/opera/la-tempesta/",
+        "title": "Gallerie dell'Accademia di Venezia (sito ufficiale) — La Tempesta"
+      },
+      {
+        "n": 28,
+        "url": "https://it.wikipedia.org/wiki/Tempesta_(Giorgione)",
+        "title": "Wikipedia (italiano) — Tempesta (Giorgione)"
+      },
+      {
+        "n": 29,
+        "url": "https://www.treccani.it/enciclopedia/giorgione_(Enciclopedia-dei-ragazzi)/",
+        "title": "Treccani Enciclopedia dei ragazzi — Giorgione"
+      },
+      {
+        "n": 30,
+        "url": "https://www.treccani.it/enciclopedia/tiziano-vecellio/",
+        "title": "Treccani Enciclopedia — Tiziano Vecellio"
+      },
+      {
+        "n": 31,
+        "url": "https://it.wikipedia.org/wiki/Assunta_(Tiziano)",
+        "title": "Wikipedia (italiano) — Assunta (Tiziano)"
+      },
+      {
+        "n": 32,
+        "url": "https://it.wikipedia.org/wiki/Tonalismo",
+        "title": "Wikipedia (italiano) — Tonalismo"
+      },
+      {
+        "n": 33,
+        "url": "https://www.treccani.it/vocabolario/sfumato/",
+        "title": "Treccani Vocabolario — sfumato"
+      },
+      {
+        "n": 34,
+        "url": "https://www.treccani.it/vocabolario/affresco/",
+        "title": "Treccani Vocabolario — affresco"
+      },
+      {
+        "n": 35,
+        "url": "https://www.treccani.it/vocabolario/cenacolo/",
+        "title": "Treccani Vocabolario — cenacolo"
+      },
+      {
+        "n": 36,
+        "url": "https://www.treccani.it/vocabolario/refettorio/",
+        "title": "Treccani Vocabolario — refettorio"
+      },
+      {
+        "n": 37,
+        "url": "https://www.treccani.it/vocabolario/capolavoro/",
+        "title": "Treccani Vocabolario — capolavoro"
+      },
+      {
+        "n": 38,
+        "url": "https://www.treccani.it/vocabolario/volta2/",
+        "title": "Treccani Vocabolario — volta"
+      },
+      {
+        "n": 39,
+        "url": "https://www.treccani.it/vocabolario/pala1/",
+        "title": "Treccani Vocabolario — pala (pala d'altare)"
+      },
+      {
+        "n": 40,
+        "url": "https://www.treccani.it/vocabolario/paesaggio/",
+        "title": "Treccani Thesaurus — paesaggio"
+      },
+      {
+        "n": 41,
+        "url": "https://en.wiktionary.org/wiki/paesaggio",
+        "title": "Wiktionary — paesaggio"
+      },
+      {
+        "n": 42,
+        "url": "https://it.wikipedia.org/wiki/Donatello",
+        "title": "Wikipedia (italiano) — Donatello"
+      },
+      {
+        "n": 43,
+        "url": "https://www.treccani.it/enciclopedia/donato-di-niccolo-di-betto-bardi-detto-donatello/",
+        "title": "Treccani Enciclopedia — Donatello"
+      },
+      {
+        "n": 44,
+        "url": "https://www.treccani.it/vocabolario/marmo/",
+        "title": "Treccani Vocabolario — marmo"
+      }
+    ],
+    "written": "2027-01-02",
+    "checked": "2027-01-02"
   }
 ]
