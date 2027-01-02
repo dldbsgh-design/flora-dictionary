@@ -26662,5 +26662,528 @@
     ],
     "written": "2027-01-02",
     "checked": "2027-01-02"
+  },
+  {
+    "id": "logic-de-morgan",
+    "no": 8,
+    "subject": "논리",
+    "stage": "기초",
+    "title": "그리고·또는과 드 모르간의 법칙 — e, o, né, leggi di De Morgan",
+    "version": "TOLD 디자인 2027/28",
+    "needs": [
+      "logic-insiemi-venn",
+      "logic-proposizioni-negazione"
+    ],
+    "sections": [
+      {
+        "heading": "Che cosa chiede il test — 시험이 묻는 것",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "폴리테크니코 학교 페이지에 따르면 TOLD의 **논리**(Logica) 영역은 6문항이고 시간은 10분이에요. 말이나 기호로 된 문제로 추상 추론 능력을 보고, 집합을 다루는 능력과 추론의 잘못을 찾는 능력도 봐요. 드 모르간의 법칙이라는 이름이 페이지에 적혀 있지는 않아요. 2강에서 짧게 본 이 법칙을 이번에는 문장과 집합으로 연습해요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La sezione di logica ha 6 quesiti in 10 minuti.",
+            "ko": "논리 영역은 10분에 6문항이에요.",
+            "cites": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Quando è falsa «p e q»? — '그리고'는 언제 거짓일까",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "'p 그리고 q'(p ∧ q)는 둘 다 참일 때만 참이에요. 그래서 **둘 가운데 적어도 하나**(almeno una)만 거짓이어도 전체가 거짓이에요.",
+            "cites": [
+              2,
+              6,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "«p e q» è falsa quando almeno una delle due è falsa.",
+            "ko": "'p 그리고 q'는 둘 가운데 적어도 하나가 거짓일 때 거짓이에요.",
+            "cites": [
+              2,
+              12
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "나폴리 대학 쿠톨로(Cutolo)의 강의 자료는 가끔 나오는 오답을 하나 알려 줘요. '둘 다 거짓일 때 거짓'이라는 답이에요. 그때도 거짓인 것은 맞지만, 거짓이 되는 경우가 더 있어요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "같은 자료의 예로 '나는 기차를 탔고 피렌체에 도착했다'를 봐요. 기차를 탔지만 로마에서 내렸어도 거짓이고, 피렌체에 갔지만 자동차로 갔어도 거짓이에요.",
+            "cites": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Quando è falsa «p o q»? — '또는'은 언제 거짓일까",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "'p 또는 q'(p ∨ q)는 적어도 하나가 참이면 참이에요. 그래서 거짓이 되는 경우는 **둘 다**(entrambe) 거짓일 때 하나뿐이에요.",
+            "cites": [
+              2,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "«p o q» è falsa solo quando p e q sono entrambe false.",
+            "ko": "'p 또는 q'는 p와 q가 둘 다 거짓일 때만 거짓이에요.",
+            "cites": [
+              2,
+              11
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "쿠톨로의 자료에서 '자동차를 타거나 걸어간다'의 부정은 '자동차를 타지 않고, 걸어가지도 않는다'예요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La negazione di «Prendo l'auto o vado a piedi» è «Non prendo l'auto e non vado a piedi».",
+            "ko": "'자동차를 타거나 걸어간다'의 부정은 '자동차를 타지 않고 걸어가지도 않는다'예요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이때 자주 만나는 말이 **né**예요. 트레카니 사전에 따르면 né는 'e non'(그리고 ~ 않다)에 해당하는 접속사예요. 그래서 'né A né B'는 'A도 아니고 B도 아니다'라는 뜻이에요.",
+            "cites": [
+              8
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Non prendo l'auto né vado a piedi.",
+            "ko": "자동차를 타지도 않고 걸어가지도 않아요.",
+            "cites": [
+              2,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Le leggi di De Morgan — 드 모르간의 법칙",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "위의 두 가지를 법칙으로 적은 것이 **드 모르간의 법칙**(leggi di De Morgan)이에요. 부정이 괄호 안으로 들어가면 두 명제가 **각각 부정**되고, '그리고'(∧)와 '또는'(∨)이 **서로 바뀌어요**.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "¬(p ∧ q) equivale a ¬p ∨ ¬q",
+            "ko": "'p 그리고 q'의 부정은 'p가 아니다 또는 q가 아니다'와 같아요.",
+            "cites": [
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "¬(p ∨ q) equivale a ¬p ∧ ¬q",
+            "ko": "'p 또는 q'의 부정은 'p가 아니다 그리고 q가 아니다'와 같아요.",
+            "cites": [
+              3,
+              4
+            ],
+            "key": true
+          },
+          {
+            "type": "steps",
+            "items": [
+              "문장을 잇는 말이 **e**(그리고)인지 **o**(또는)인지 찾아요.",
+              "이어진 두 부분을 각각 부정해요 (**non**을 붙이거나, 이미 있으면 떼요).",
+              "**e**는 **o**로, **o**는 **e**로 바꿔요."
+            ],
+            "cites": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "p",
+            "text": "2번에서 non을 떼어도 되는 까닭은 **이중 부정**(doppia negazione) 때문이에요. 두 번 부정한 명제 ¬(¬p)는 처음의 p와 같아요.",
+            "cites": [
+              2,
+              3
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "문장으로 볼게요. 첫 번째는 이탈리아 수학 학습 사이트 matematika.it의 예문이고 'e'가 'o'로 바뀌어요. 두 번째는 이 책이 만든 예문이고 'o'가 'e'로 바뀌어요.",
+            "cites": [
+              3,
+              4
+            ]
+          },
+          {
+            "type": "it",
+            "it": "«Non è vero che Lia ama le viole e le rose» equivale a «Lia non ama le viole o non ama le rose».",
+            "ko": "'리아가 제비꽃과 장미를 (둘 다) 좋아한다는 것은 사실이 아니다'는 '리아는 제비꽃을 좋아하지 않거나 장미를 좋아하지 않는다'와 같아요.",
+            "cites": [
+              4
+            ]
+          },
+          {
+            "type": "it",
+            "it": "La negazione di «Anna canta o balla» è «Anna non canta e non balla».",
+            "ko": "'안나는 노래하거나 춤춘다'의 부정은 '안나는 노래하지 않고 춤추지도 않는다'예요.",
+            "cites": [
+              3,
+              4
+            ]
+          },
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 이 법칙은 명제가 셋, 넷으로 늘어나도 그대로 통해요. 모두 부정하고 잇는 말을 모두 바꾸면 돼요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "De Morgan con gli insiemi — 집합으로 보기",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아어 위키백과에 따르면 집합에도 같은 법칙이 있어요. **합집합**(A ∪ B)에 들지 않는 원소는 A에도 B에도 들지 않아요. **교집합**(A ∩ B)에 들지 않는 원소는 A에 들지 않거나, B에 들지 않거나, 둘 다에 들지 않아요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Se un elemento non appartiene ad A ∪ B, allora non appartiene ad A e non appartiene a B.",
+            "ko": "어떤 원소가 A ∪ B에 속하지 않으면, A에 속하지 않고 B에도 속하지 않아요.",
+            "cites": [
+              3
+            ]
+          },
+          {
+            "type": "it",
+            "it": "Se un elemento non appartiene ad A ∩ B, allora non appartiene ad A o non appartiene a B.",
+            "ko": "어떤 원소가 A ∩ B에 속하지 않으면, A에 속하지 않거나 B에 속하지 않아요.",
+            "cites": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "«O» inclusivo e «o» esclusivo — 두 가지 '또는'",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "이탈리아어 'o'에는 두 뜻이 있어요. **포함하는 또는**(라틴어 vel)은 둘 다 참이어도 참이고, **배타적인 또는**(라틴어 aut)은 둘 가운데 하나만 참일 때만 참이에요.",
+            "cites": [
+              2,
+              5,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "쿠톨로의 자료에 나온 식당 메뉴의 예가 쉬워요. '고기 요리 또는 생선 요리'라고 적혀 있으면 둘 가운데 하나만 고를 수 있으니 배타적인 또는이에요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "논리학에서 'o'라고 하면 보통 **포함하는** 또는이에요. 위에서 배운 드 모르간의 법칙도 이 뜻의 '또는'(∨)에 대한 법칙이에요.",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "it": "In logica la «o» è inclusiva: «p o q» è vera anche quando p e q sono entrambe vere.",
+            "ko": "논리학에서 'o'는 포함하는 뜻이에요. 'p 또는 q'는 p와 q가 둘 다 참일 때도 참이에요.",
+            "cites": [
+              2,
+              7
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Le parole — 오늘의 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "items": [
+              {
+                "it": "e",
+                "ko": "그리고 (∧)"
+              },
+              {
+                "it": "o / oppure",
+                "ko": "또는 (∨). oppure는 o를 강하게 한 말"
+              },
+              {
+                "it": "né … né …",
+                "ko": "~도 아니고 ~도 아니다"
+              },
+              {
+                "it": "almeno uno",
+                "ko": "적어도 하나"
+              },
+              {
+                "it": "entrambi / entrambe",
+                "ko": "둘 다 (남성 / 여성)"
+              },
+              {
+                "it": "leggi di De Morgan",
+                "ko": "드 모르간의 법칙"
+              },
+              {
+                "it": "doppia negazione",
+                "ko": "이중 부정"
+              },
+              {
+                "it": "disgiunzione inclusiva",
+                "ko": "포함하는 또는 (vel)"
+              },
+              {
+                "it": "disgiunzione esclusiva",
+                "ko": "배타적인 또는 (aut)"
+              },
+              {
+                "it": "appartenere a",
+                "ko": "~에 속하다"
+              }
+            ],
+            "cites": [
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Esercizi — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "문제와 보기는 이탈리아어이고 정답은 하나예요. 아래 문제의 'o'와 'oppure'는 모두 **포함하는** 또는(inclusiva)이에요.",
+            "cites": [
+              2,
+              7
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quando è falsa la proposizione «p ∧ q»?",
+            "choices": [
+              "Solo quando p e q sono entrambe false",
+              "Quando almeno una tra p e q è falsa",
+              "Solo quando p è falsa",
+              "Solo quando p e q sono entrambe vere",
+              "Mai"
+            ],
+            "answer": 2,
+            "explain": "∧는 '그리고'라서 둘 다 참일 때만 참이에요. 그래서 **적어도 하나**(almeno una)가 거짓이면 전체가 거짓이에요. A는 쿠톨로의 자료가 알려 준, 가끔 나오는 오답이에요. p만 거짓이어도 전체가 거짓이니 'Solo'(~만)가 틀려요. C도 q만 거짓인 경우를 빠뜨려서 틀려요. D는 전체가 참이 되는 경우이고, E는 '절대 거짓이 아니다'라는 뜻이라 틀려요.",
+            "cites": [
+              2,
+              12
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Qual è la negazione della proposizione «La bottiglia è vuota oppure tappata»?",
+            "choices": [
+              "La bottiglia non è vuota oppure non è tappata",
+              "La bottiglia è vuota e tappata",
+              "La bottiglia non è vuota e non è tappata",
+              "La bottiglia non è vuota ma è tappata",
+              "La bottiglia è vuota ma non è tappata"
+            ],
+            "answer": 3,
+            "explain": "원래 문장은 '병이 비어 있거나 마개로 막혀 있다'예요. **oppure**(또는)를 부정하면 두 부분을 각각 부정하고 **e**(그리고)로 바꿔요. 그래서 '비어 있지 않고 막혀 있지도 않다'인 C가 정답이에요. A는 잇는 말을 바꾸지 않았어요. B, D, E는 원래 문장이 참인 경우라서 부정이 될 수 없어요.",
+            "cites": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "La proposizione «Mario corre e Maria nuota» è falsa. Che cosa è sicuramente vero?",
+            "choices": [
+              "Mario non corre e Maria non nuota",
+              "Mario non corre",
+              "Maria non nuota",
+              "Mario non corre o Maria non nuota",
+              "Mario corre o Maria nuota"
+            ],
+            "answer": 4,
+            "explain": "'마리오는 달리고 마리아는 수영한다'가 거짓이면, 드 모르간의 법칙(**leggi di De Morgan**)에 따라 '마리오가 달리지 않거나 마리아가 수영하지 않는다'가 참이에요. 그래서 D예요. A와 B는 마리오만 달리는 경우에 거짓이고, C는 마리아만 수영하는 경우에 거짓이에요. E는 둘 다 안 하는 경우에 거짓이에요. 그러니 이 넷은 확실하지 않아요.",
+            "cites": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Nell'insieme U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, A è l'insieme dei numeri pari e B è l'insieme dei multipli di 3. Quanti elementi di U non appartengono né ad A né a B?",
+            "choices": [
+              "Tre",
+              "Quattro",
+              "Sette",
+              "Otto",
+              "Nove"
+            ],
+            "answer": 1,
+            "explain": "**né ad A né a B**는 'A에도 B에도 속하지 않는다'예요. A = {2, 4, 6, 8, 10}, B = {3, 6, 9}이고, 합집합 A ∪ B = {2, 3, 4, 6, 8, 9, 10}은 7개예요. 6은 두 집합에 다 있으니 한 번만 세요. 남는 것은 {1, 5, 7}, 곧 **3개**(tre)예요. C의 7은 합집합의 개수, D의 8은 6을 두 번 센 개수(5 + 3)이고, E의 9는 교집합 {6}에 들지 않는 원소의 개수예요.",
+            "cites": [
+              3,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "it",
+            "q": "Quale proposizione è equivalente a ¬(p ∨ ¬q)?",
+            "choices": [
+              "¬p ∨ q",
+              "¬p ∧ ¬q",
+              "p ∧ ¬q",
+              "¬p ∨ ¬q",
+              "¬p ∧ q"
+            ],
+            "answer": 5,
+            "explain": "괄호 안의 두 부분을 각각 부정하고 ∨를 ∧로 바꾸면 ¬p ∧ ¬(¬q)예요. **이중 부정**(doppia negazione)이라 ¬(¬q)는 q와 같으니 ¬p ∧ q, 곧 E예요. A는 ∨를 그대로 둔 실수이고, B는 ¬q를 다시 부정하지 않은 실수예요. C는 p를 부정하지 않았고, D는 ∨와 ¬q를 모두 그대로 두었어요. 확인해 보면 원래 식은 p가 거짓이고 q가 참일 때만 참인데, E도 똑같아요.",
+            "cites": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/design/told/materie-del-told",
+        "title": "Politecnico di Milano — Le materie del TOLD (Test di Design)"
+      },
+      {
+        "n": 2,
+        "url": "https://www.dma.unina.it/cutolo/didattica/note/logica_rudimentale.pdf",
+        "title": "Giovanni Cutolo, Università di Napoli Federico II — Logica rudimentale (PDF)"
+      },
+      {
+        "n": 3,
+        "url": "https://it.wikipedia.org/wiki/Leggi_di_De_Morgan",
+        "title": "Wikipedia (italiano) — Leggi di De Morgan"
+      },
+      {
+        "n": 4,
+        "url": "https://www.matematika.it/public/allegati/44/13_02_Elementi_logica_proposizioni_3_1.pdf",
+        "title": "matematika.it — Elementi di logica delle proposizioni (PDF)"
+      },
+      {
+        "n": 5,
+        "url": "https://www.treccani.it/vocabolario/disgiunzione/",
+        "title": "Treccani Vocabolario — disgiunzione"
+      },
+      {
+        "n": 6,
+        "url": "https://www.treccani.it/vocabolario/congiunzione/",
+        "title": "Treccani Vocabolario — congiunzione"
+      },
+      {
+        "n": 7,
+        "url": "https://it.wikipedia.org/wiki/Disgiunzione_esclusiva",
+        "title": "Wikipedia (italiano) — Disgiunzione esclusiva"
+      },
+      {
+        "n": 8,
+        "url": "https://www.treccani.it/vocabolario/ne/",
+        "title": "Treccani Vocabolario — né"
+      },
+      {
+        "n": 9,
+        "url": "https://www.treccani.it/vocabolario/entrambi/",
+        "title": "Treccani Vocabolario — entrambi"
+      },
+      {
+        "n": 10,
+        "url": "https://www.treccani.it/vocabolario/almeno/",
+        "title": "Treccani Vocabolario — almeno"
+      },
+      {
+        "n": 11,
+        "url": "https://it.wikipedia.org/wiki/Disgiunzione_logica",
+        "title": "Wikipedia (italiano) — Disgiunzione logica"
+      },
+      {
+        "n": 12,
+        "url": "https://it.wikipedia.org/wiki/Congiunzione_logica",
+        "title": "Wikipedia (italiano) — Congiunzione logica"
+      },
+      {
+        "n": 13,
+        "url": "https://www.treccani.it/vocabolario/oppure/",
+        "title": "Treccani Vocabolario — oppure"
+      },
+      {
+        "n": 14,
+        "url": "https://www.treccani.it/vocabolario/appartenere/",
+        "title": "Treccani Vocabolario — appartenere"
+      }
+    ],
+    "written": "2027-01-03",
+    "checked": "2027-01-03"
   }
 ]
