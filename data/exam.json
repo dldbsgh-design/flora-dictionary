@@ -27185,5 +27185,502 @@
     ],
     "written": "2027-01-03",
     "checked": "2027-01-03"
+  },
+  {
+    "id": "eng-present-perfect-past-simple",
+    "no": 3,
+    "subject": "영어",
+    "stage": "기초",
+    "title": "현재 완료와 과거형 — present perfect, past simple",
+    "version": "TOLD 디자인 2027/28",
+    "needs": [
+      "eng-present-simple-continuous",
+      "eng-past-simple-continuous"
+    ],
+    "sections": [
+      {
+        "heading": "Form — 현재 완료 모양 만들기",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**현재 완료**(present perfect)는 **have/has + 과거 분사**(past participle) 모양이에요. 주어가 he, she, it이면 **has**를 쓰고, I, you, we, they이면 **have**를 써요.",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "**과거 분사**는 규칙 동사라면 -ed를 붙인 모양이에요. 불규칙 동사는 모양이 따로 있어요. 퍼펙트 잉글리시 그래머의 표에 따르면 see는 see – saw – **seen**, eat은 eat – ate – **eaten**, lose는 lose – lost – **lost**예요. 셋째 모양이 과거 분사예요.",
+            "cites": [
+              5,
+              8
+            ]
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "We **have finished** the project.",
+            "ko": "우리는 그 프로젝트를 끝냈어요.",
+            "cites": [
+              3,
+              5
+            ]
+          },
+          {
+            "type": "p",
+            "text": "부정문은 **haven't / hasn't + 과거 분사**예요. 질문은 have나 has를 **주어 앞**에 놓아요.",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "She **hasn't seen** the new film.",
+            "ko": "그 사람은 새 영화를 아직 보지 않았어요.",
+            "cites": [
+              3,
+              5,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Present perfect — 과거의 일이 지금과 이어질 때",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "현재 완료는 과거의 일이지만 **지금과 이어지는 일**에 써요. 쓰는 경우가 더 있지만, 여기서는 세 가지를 볼게요.",
+            "cites": [
+              2,
+              3,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "p",
+            "text": "첫째, 지금까지 살면서 해 본 **경험**이에요. 언제 했는지는 말하지 않아요. **ever**(지금까지 한 번이라도)와 **never**(한 번도 ~ 않다)를 자주 함께 써요.",
+            "cites": [
+              3,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "**Have** you **ever eaten** Korean food?",
+            "ko": "한국 음식을 먹어 본 적 있어요?",
+            "cites": [
+              3,
+              7,
+              8
+            ]
+          },
+          {
+            "type": "p",
+            "text": "둘째, 과거에 한 일의 **결과가 지금 남아 있을 때**예요.",
+            "cites": [
+              3,
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "I**'ve lost** my key, so I can't open the door.",
+            "ko": "열쇠를 잃어버려서 문을 열 수 없어요.",
+            "cites": [
+              6,
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "셋째, today(오늘)나 this week(이번 주)처럼 **아직 끝나지 않은 때**와 함께 쓸 때예요.",
+            "cites": [
+              2,
+              6,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "I**'ve drunk** two cups of tea today.",
+            "ko": "오늘 차를 두 잔 마셨어요.",
+            "cites": [
+              2,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Past simple — 끝난 때를 말할 때",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "yesterday(어제), last year(작년), two weeks ago(2주 전), in 1995(1995년에)처럼 **끝난 때**를 말하면 **과거형**을 써요. 이런 말과 현재 완료는 함께 쓰지 않아요.",
+            "cites": [
+              2,
+              6
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "I **saw** Marco yesterday.",
+            "ko": "저는 어제 마르코를 봤어요.",
+            "cites": [
+              2,
+              6
+            ]
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "I**'ve seen** Marco this week.",
+            "ko": "저는 이번 주에 마르코를 봤어요.",
+            "cites": [
+              2,
+              6
+            ]
+          },
+          {
+            "type": "analogy",
+            "text": "과거형은 **뚜껑을 닫은 상자**예요. 그 안의 일은 끝났어요. 현재 완료는 과거에서 지금까지 놓인 **다리**예요. 과거의 일이 지금과 이어져 있어요.",
+            "cites": [
+              2,
+              6
+            ]
+          },
+          {
+            "type": "p",
+            "text": "today가 있다고 늘 현재 완료만 쓰는 것은 아니에요. 캠브리지 문법은 점심때가 지나 하루가 거의 끝났을 때는 I didn't have any lunch today, 아직 점심을 먹을 수 있을 때는 I haven't had any lunch today라고 견주어 보여 줘요.",
+            "cites": [
+              2
+            ]
+          },
+          {
+            "type": "p",
+            "text": "미국 영어에서는 현재 완료를 쓸 자리에 **과거형을 쓰기도 해요**. 캠브리지 문법은 미국 영어의 Did you eat (yet)?과 영국 영어의 Have you eaten (yet)?을 나란히 보여 줘요.",
+            "cites": [
+              3,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Been or gone — 다녀왔어요, 가고 없어요",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**have been to**는 갔다가 **돌아온** 것이고, **have gone to**는 가서 **아직 돌아오지 않은** 것이에요.",
+            "cites": [
+              4,
+              7
+            ],
+            "key": true
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "Anna **has been** to Spain twice.",
+            "ko": "안나는 스페인에 두 번 다녀왔어요.",
+            "cites": [
+              4,
+              7
+            ]
+          },
+          {
+            "type": "it",
+            "lang": "en",
+            "it": "Anna isn't here. She**'s gone** to the bank.",
+            "ko": "안나는 여기 없어요. 은행에 갔어요.",
+            "cites": [
+              4,
+              7
+            ]
+          },
+          {
+            "type": "p",
+            "text": "여기서 She's는 She **has**를 줄인 말이에요. 현재 완료에서는 he has를 he's, she has를 she's로 줄여요.",
+            "cites": [
+              3,
+              5
+            ],
+            "key": true
+          }
+        ]
+      },
+      {
+        "heading": "Words — 경험과 결과를 말하는 낱말",
+        "blocks": [
+          {
+            "type": "terms",
+            "lang": "en",
+            "items": [
+              {
+                "it": "experience",
+                "ko": "경험"
+              },
+              {
+                "it": "result",
+                "ko": "결과"
+              },
+              {
+                "it": "recently",
+                "ko": "최근에"
+              },
+              {
+                "it": "already",
+                "ko": "이미, 벌써"
+              },
+              {
+                "it": "abroad",
+                "ko": "외국에"
+              },
+              {
+                "it": "decade",
+                "ko": "10년"
+              }
+            ],
+            "cites": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "type": "p",
+            "text": "문제를 풀 때는 이 순서로 보세요. 먼저 yesterday, last week, two weeks ago, in 2019 같은 **끝난 때**를 찾아요. 있으면 **과거형**을 골라요. 다만 in the last six months(지난 여섯 달 동안)는 last가 있어도 지금까지 이어지는 때라서 현재 완료와 자주 써요. 끝난 때가 없으면 **경험, 지금 남은 결과, 아직 끝나지 않은 때**인지 생각해요. 그렇다면 현재 완료를 고르고, 주어에 맞는 **have나 has**와 **과거 분사**인지 확인해요.",
+            "cites": [
+              2,
+              3,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Exercises — 연습 문제",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "시험과 같은 형식의 빈칸 문제를 직접 만들었어요. 여섯 문제를 **3분** 안에 풀어 보세요. 정답은 하나예요.",
+            "cites": [
+              1
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "en",
+            "q": "I ______ Anna at the station yesterday.",
+            "choices": [
+              "have met",
+              "met",
+              "has met",
+              "meets",
+              "meeting"
+            ],
+            "answer": 2,
+            "explain": "yesterday는 끝난 때라 **과거형**을 써요. meet의 과거형은 **met**이에요. have met은 yesterday와 함께 쓰지 않아요.",
+            "cites": [
+              2,
+              6,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "en",
+            "q": "My parents ______ to Japan three times, and they want to go again next year.",
+            "choices": [
+              "has been",
+              "have be",
+              "was",
+              "have been",
+              "being"
+            ],
+            "answer": 4,
+            "explain": "언제인지 말하지 않고 지금까지의 **경험**을 말해요. my parents는 they이니까 have를 쓰고, be의 과거 분사는 been이에요. 그래서 **have been**이 정답이에요.",
+            "cites": [
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "en",
+            "q": "Sara ______ to Paris in 2019, when she was at university.",
+            "choices": [
+              "has gone",
+              "has been",
+              "have gone",
+              "goes",
+              "went"
+            ],
+            "answer": 5,
+            "explain": "in 2019는 **끝난 때**라 과거형을 써요. go의 과거형은 **went**예요.",
+            "cites": [
+              2,
+              6,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "en",
+            "q": "This is the best pizza I have ever ______.",
+            "choices": [
+              "ate",
+              "eat",
+              "eaten",
+              "eating",
+              "eats"
+            ],
+            "answer": 3,
+            "explain": "앞에 have가 있으니까 **과거 분사**가 필요해요. eat – ate – **eaten**에서 셋째 모양이 정답이에요.",
+            "cites": [
+              3,
+              5,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "en",
+            "q": "My brother has ______ lost his phone, so I can't call him.",
+            "choices": [
+              "-------------",
+              "been",
+              "did",
+              "was",
+              "is"
+            ],
+            "answer": 1,
+            "explain": "has 뒤에 과거 분사 **lost**가 이미 있어요. 현재 완료가 완성되어 있으니까 **점선**이 정답이에요.",
+            "cites": [
+              1,
+              3,
+              5,
+              8
+            ]
+          },
+          {
+            "type": "quiz",
+            "lang": "en",
+            "q": "Paolo isn't at home. He has ______ to the supermarket, but he will be back in an hour.",
+            "choices": [
+              "went",
+              "gone",
+              "been",
+              "go",
+              "going"
+            ],
+            "answer": 2,
+            "explain": "파올로는 아직 돌아오지 않았어요. 그래서 been이 아니라 **gone**을 써요. went는 과거형이라 has 뒤에 올 수 없어요.",
+            "cites": [
+              4,
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Guida_test_told_27_ita.pdf",
+        "title": "Politecnico di Milano — Guida test TOLD (2026-11-17)"
+      },
+      {
+        "n": 2,
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-present-perfect",
+        "title": "Cambridge Grammar — Past simple or present perfect?"
+      },
+      {
+        "n": 3,
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "title": "Cambridge Grammar — Present perfect simple (I have worked)"
+      },
+      {
+        "n": 4,
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/been-or-gone",
+        "title": "Cambridge Grammar — Been or gone?"
+      },
+      {
+        "n": 5,
+        "url": "https://www.perfect-english-grammar.com/present-perfect.html",
+        "title": "Perfect English Grammar — How to make the present perfect simple"
+      },
+      {
+        "n": 6,
+        "url": "https://www.perfect-english-grammar.com/present-perfect-or-past-simple.html",
+        "title": "Perfect English Grammar — Present perfect or past simple?"
+      },
+      {
+        "n": 7,
+        "url": "https://www.perfect-english-grammar.com/present-perfect-use.html",
+        "title": "Perfect English Grammar — How to use the present perfect simple"
+      },
+      {
+        "n": 8,
+        "url": "https://www.perfect-english-grammar.com/irregular-verbs.html",
+        "title": "Perfect English Grammar — Irregular verbs"
+      },
+      {
+        "n": 9,
+        "url": "https://dictionary.cambridge.org/dictionary/english-korean/experience",
+        "title": "Cambridge English–Korean Dictionary — experience"
+      },
+      {
+        "n": 10,
+        "url": "https://dictionary.cambridge.org/dictionary/english-korean/result",
+        "title": "Cambridge English–Korean Dictionary — result"
+      },
+      {
+        "n": 11,
+        "url": "https://dictionary.cambridge.org/dictionary/english-korean/recently",
+        "title": "Cambridge English–Korean Dictionary — recently"
+      },
+      {
+        "n": 12,
+        "url": "https://dictionary.cambridge.org/dictionary/english-korean/already",
+        "title": "Cambridge English–Korean Dictionary — already"
+      },
+      {
+        "n": 13,
+        "url": "https://dictionary.cambridge.org/dictionary/english-korean/abroad",
+        "title": "Cambridge English–Korean Dictionary — abroad"
+      },
+      {
+        "n": 14,
+        "url": "https://dictionary.cambridge.org/dictionary/english-korean/decade",
+        "title": "Cambridge English–Korean Dictionary — decade"
+      }
+    ],
+    "written": "2027-01-03",
+    "checked": "2027-01-03"
   }
 ]
